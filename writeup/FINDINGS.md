@@ -53,6 +53,8 @@ Tackles ≥40 snaps, n=30: burst vs sack ρ ≈ −0.41, p≈0.025. Guards n=32:
 
 Detector check, OL ≥40, n=73: 0.8 s burst vs sack ρ ≈ −0.42; locked 1.0 s burst ρ ≈ −0.41; 1.2 s burst ρ ≈ −0.33. The three windows correlate above 0.90. All three keep a negative sack sign in every class. 2025 stays short of p=0.05 on every window. Tackle sack rho is −0.41 on the locked 1.0 s window and about −0.29 on the 0.8 s and 1.2 s windows. Do not switch the locked 1.0 s window after seeing these companions.
 
+Leave-one-player, same n=73 board: sack rho stays between −0.46 and −0.40. Dropping Zach Frazier leaves ρ ≈ −0.40. Dropping Roger Rosengarten leaves ρ ≈ −0.46. Pressure leave-one stays between −0.39 and −0.31. Year leave-one stays negative, but 2025 can weaken to ρ ≈ −0.21. Tackle leave-one stays between −0.52 and −0.35. Guard leave-one stays between −0.33 and −0.20. Center leave-one reaches ρ ≈ 0.00 after dropping Jon Gaines. After subtracting the team-season sack rate, burst vs adjusted sack is ρ ≈ −0.19, n=73, p≈0.11. Named sense stays mixed: Zach Frazier is high-burst and low-sack, and Tate Ratledge is low-burst and low-sack. The pooled leave-one check holds. The team-adjusted check, guard ranking, and 2025 sign do not. Do not freeze.
+
 Sunday OL first-second displacement on pass-block snaps is a distress signal, not a clean set skill: more movement tracks higher pressure and sack rates (OL ≥80, ρ ≈ 0.34 / 0.37). Combine wave burst does not translate to that Sunday quantity.
 
 ## Interior wave
@@ -274,7 +276,7 @@ Corners overlapping the pedal board, n=40: LINE time-to-5 vs coverage EPA ρ ≈
 
 `BACK_PEDAL_AND_90_DEGREE_BREAK_TO_BALL` time-to-5 is early (median 2.3 s). Almost every player has one attempt.
 
-Corners ≥40, n=41: time-to-5 vs coverage EPA ρ ≈ −0.44, p≈0.004, independent of forty (ρ ≈ 0.07). All three classes keep the negative sign: 2023 ρ ≈ −0.43, 2024 ρ ≈ −0.14, 2025 ρ ≈ −0.28. Sunday translation is ρ ≈ −0.31, p≈0.050. Completion allowed is weaker (ρ ≈ −0.29, p≈0.066). 2023 leave-one-out keeps a negative career sign, ρ from −0.56 to −0.33.
+Corners ≥40, n=41: time-to-5 vs coverage EPA ρ ≈ −0.44, p≈0.004, independent of forty (ρ ≈ 0.07). All three classes keep the negative sign: 2023 ρ ≈ −0.43, 2024 ρ ≈ −0.14, 2025 ρ ≈ −0.28. Sunday translation is ρ ≈ −0.31, p≈0.050. Completion allowed is weaker (ρ ≈ −0.29, p≈0.066). Career leave-one-out EPA rho stays between −0.50 and −0.40. Dropping Nohl Williams leaves ρ ≈ −0.40. Dropping Maxwell Hairston leaves ρ ≈ −0.50. 2023 leave-one-out keeps a negative career sign, ρ from −0.56 to −0.33. 2024 leave-one can weaken to ρ ≈ −0.01. 2025 leave-one can weaken to ρ ≈ −0.02 after dropping Dorian Strong.
 
 Complete cases with forty, size, and draft, n=36: residual time-to-5 vs EPA ρ ≈ −0.45, p≈0.006. Adding the clock raises EPA R² from 0.128 to 0.328, time-to-5 p≈0.005. That career increment is the strongest remaining CB result.
 
@@ -473,7 +475,7 @@ Sunday DL get-off is the board a scout can use today, including inside EDGE and 
 
 ## Next work
 
-1. Keep reporting the pooled OL career and rookie sack links, and state that tackle rookies do not carry that ranking.
+1. Keep reporting the pooled OL career and rookie sack links, and state that tackle rookies do not carry that ranking. Career leave-one-player stays negative. Team-adjusted sack is ρ ≈ −0.19 and does not clear. Center leave-one can reach zero.
 2. Keep pass-pro time-to-2 unfrozen. In 62% of events the clock waits for a later shuffle cycle after speed drops below 1 yd/s. Do not use PASS_RUSH_DROP brake while attempt reliability is zero. BODY_CONTROL, FOUR_BAG, long-pull, and RUN_AND_CLUB peaks or time-to-5 clocks are late finishes, not first steps.
 3. Treat the 2024 CB career link as year-2. Do not rescue 2023 with a different clock. The 45-degree time-to-5 clock is stem acceleration; the later break clocks do not rank coverage EPA.
 4. Keep BODY_CONTROL displacement vs pressure unfrozen. The pooled increment is interior-led and 2025 fails. Sunday translation exists and still does not create a 2025 ranking.
