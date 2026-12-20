@@ -318,6 +318,16 @@ Short-shuttle tracking does not reconstruct the official 20-yard shuttle. Median
 
 DL ≥40, n=29: displacement vs get-off ρ ≈ −0.47; vs pressure ρ ≈ 0.44; vs forty ρ ≈ 0.03; vs Sunday first-second displacement ρ ≈ 0.52. EDGE, n=27: get-off ρ ≈ −0.45, pressure ρ ≈ 0.42. After forty, weight, height, and draft, n=24: get-off residual ρ ≈ −0.34, p≈0.11; pressure residual ρ ≈ 0.52, p≈0.009. Get-off keeps a negative sign in 2023 (ρ ≈ −0.44, n=16) and 2024 (ρ ≈ −0.50, n=13). Pressure misses 2023 (ρ ≈ 0.11) and holds in 2024 (ρ ≈ 0.69). Leave-one-out pressure rho stays between 0.39 and 0.53. Season pressure: 2023 class ρ ≈ 0.10 in 2023, 0.18 in 2024, and −0.30 in 2025. 2024 class ρ ≈ 0.65 in 2024 and 0.48 in 2025. Get-off is more stable for the 2023 class: 2024 ρ ≈ −0.55, n=13; 2025 ρ ≈ −0.72, n=13. 2025 inside, n=10: get-off ρ ≈ −0.42; pressure ρ ≈ 0.24. 2025 forward is a separate first-step clock and misses both (get-off ρ ≈ 0.06, pressure ρ ≈ −0.13, n=11). Three events start already above 2 yd/s. A gather-aligned repair, onset after the first frame below 1 yd/s, keeps get-off ρ ≈ −0.51 and pressure ρ ≈ 0.39. Gather-aligned attempt reliability is ρ ≈ 0.41, n=35. 2023 gather-aligned pressure is ρ ≈ −0.10. The 2025 inside and forward holdouts are unchanged after the same repair. Do not freeze.
 
+## Official stopwatch baselines
+
+Locked boards:
+
+- OL ≥40 pass-block snaps, n=73: official forty vs sack ρ ≈ −0.25, n=59, p≈0.061. 2024 reverses (ρ ≈ 0.10, n=21). Shuttle and three-cone do not rank OL sack or pressure. Wave burst vs sack remains ρ ≈ −0.41 and is nearly independent of forty.
+- DL ≥40 rush snaps, n=85: official forty vs get-off ρ ≈ 0.71, n=69, and every class keeps that sign. Forty vs pressure ρ ≈ −0.48, n=69; 2025 is ρ ≈ −0.10, n=18. Three-cone vs pressure is ρ ≈ −0.65, n=31.
+- CB ≥40 coverage pass snaps, n=41: official forty vs coverage EPA ρ ≈ 0.16, n=36. The stopwatch does not rank the CB board.
+
+A Combine tracking claim has to beat these stopwatches. The DL forty already ranks get-off. The OL and CB stopwatches leave more room, and those tracking clocks are still unfrozen.
+
 ## Next work
 
 1. Keep reporting the pooled OL career and rookie sack links, and state that tackle rookies do not carry that ranking.
@@ -327,4 +337,5 @@ DL ≥40, n=29: displacement vs get-off ρ ≈ −0.47; vs pressure ρ ≈ 0.44;
 5. Keep long-pull time-to-5 vs pressure unfrozen. 2025 carries the pooled hit, and sack does not follow.
 6. Keep DL short-zone displacement unfrozen. Pressure residual holds, 2023 pressure misses, and the 2025 inside analogue is n=10 with a weak pressure link. Coverage EPA is a thin football-sense check (n=13).
 7. Remaining WR/TE routes and the 2025 flat-wheel clock do not create a freeze.
-8. Freeze the writeup only after a holdout that survives year, detector, leave-one-player, position, and football-sense checks.
+8. Keep stopwatch baselines in the writeup. A tracking claim has to beat forty, and DL get-off is already a forty ranking.
+9. Freeze the writeup only after a holdout that survives year, detector, leave-one-player, position, and football-sense checks.
