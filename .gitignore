@@ -43,9 +43,12 @@ Thumbs.db
 
 # Large generated artifacts
 figures/tmp/
+figures/dl_first_step_panel.png
+figures/dl_pressure_board.png
 *.log
 kaggle_publish/
 outputs/kaggle_kernel/
 outputs/kaggle_kernel_v2/
+outputs/kaggle_kernel_v3/
 outputs/post_corner_holdouts.json
 outputs/ol_run_board.json
