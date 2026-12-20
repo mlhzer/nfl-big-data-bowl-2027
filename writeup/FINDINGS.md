@@ -354,6 +354,12 @@ WR targets ≥20: fade time-to-5 vs mean separation is ρ ≈ −0.13, n=54. 202
 
 2023 is the only class with `SKILL_DRILLS_LB` tracking. Four players appear. Drill samples are 3–4 players, except short-zone with 14 events from those same four players. Do not rank linebackers from those boards.
 
+## CB run-support companion
+
+Run snaps are regular-season coverage-position snaps with no pass result, after dropping nullified plays. Locked outcomes are tackle rate and assist rate. Coverage EPA stays the CB primary.
+
+Corners with ≥40 run snaps, n=38: median first-second displacement is 0.92 yd. Displacement vs tackle rate is ρ ≈ 0.15. 2023 tackle reverses (ρ ≈ −0.05, n=11). Displacement vs assist rate is ρ ≈ 0.36, p≈0.028. Assist IQR is 0.020. Year assist signs stay positive: 2023 ρ ≈ 0.40 n=11; 2024 ρ ≈ 0.41 n=18; 2025 ρ ≈ 0.17 n=9. None of those year cells clear p=0.05. After forty, size, and draft, residual ρ ≈ 0.46, n=33. After subtracting the team-season assist rate, ρ ≈ 0.24, p≈0.15. Named sense is mixed: Cameron Mitchell is high-displacement with assist rate 0.026, near the median 0.030, and Quinyon Mitchell is low-displacement with assist rate 0.011. Do not switch the CB primary. Do not freeze.
+
 ## Sunday DL run-snap companion
 
 Run snaps are regular-season DL snaps with no pass result, after dropping nullified plays. Locked outcomes are tackle rate and tackle-for-loss rate. The locked movement clock is Sunday first-second displacement on those run snaps. Get-off stays the primary Sunday DL board.
