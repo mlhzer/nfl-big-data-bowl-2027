@@ -9,7 +9,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from _bootstrap import ROOT  # noqa: E402
 
-from bdb.headline import recompute  # noqa: E402
+from bdb2027.headline import recompute  # noqa: E402
 
 
 def main() -> None:

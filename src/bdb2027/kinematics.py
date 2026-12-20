@@ -5,7 +5,7 @@ from __future__ import annotations
 import numpy as np
 import pandas as pd
 
-from bdb.angles import heading_change_deg
+from bdb2027.angles import heading_change_deg
 
 DT = 0.1  # 10 Hz
 

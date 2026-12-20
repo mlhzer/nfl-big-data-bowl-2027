@@ -1,0 +1,16 @@
+{
+  "id": "mlhzer/nfl-big-data-bowl-2027-public",
+  "title": "NFL Big Data Bowl 2027 public notebook",
+  "code_file": "notebooks/bdb2027_public.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [],
+  "dataset_sources": [],
+  "kernel_sources": [],
+  "competition_sources": ["nfl-big-data-bowl-2027"],
+  "model_sources": []
+}

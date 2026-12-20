@@ -26,17 +26,37 @@ EDGE = {"DE", "OLB"}
 FIVE = "FIVE_YARD_WAVE_DRILL_SLIDE_AND_SHUFFLE"
 
 
+def _candidate_csvs(stem: str) -> list[Path]:
+    names = [RAW, KAGGLE, Path("/kaggle/input"), Path("/kaggle/input/competitions/nfl-big-data-bowl-2027")]
+    found: list[Path] = []
+    for folder in names:
+        if not folder.exists():
+            continue
+        direct = folder / f"{stem}.csv"
+        if direct.exists():
+            found.append(direct)
+        nested = folder / "nfl-big-data-bowl-2027" / f"{stem}.csv"
+        if nested.exists():
+            found.append(nested)
+        if folder == Path("/kaggle/input"):
+            found.extend(sorted(folder.rglob(f"{stem}.csv")))
+    # Keep order, drop duplicates.
+    out = []
+    seen = set()
+    for path in found:
+        key = str(path.resolve()) if path.exists() else str(path)
+        if key not in seen:
+            seen.add(key)
+            out.append(path)
+    return out
+
+
 def _read_table(stem: str) -> pd.DataFrame:
     parquet = PROC / f"{stem}.parquet"
     if parquet.exists():
         return pd.read_parquet(parquet)
-    for folder in (RAW, KAGGLE, Path("/kaggle/input")):
-        csv = folder / f"{stem}.csv"
-        if csv.exists():
-            return pd.read_csv(csv, na_values=["NA"])
-        nested = folder / "nfl-big-data-bowl-2027" / f"{stem}.csv"
-        if nested.exists():
-            return pd.read_csv(nested, na_values=["NA"])
+    for csv in _candidate_csvs(stem):
+        return pd.read_csv(csv, na_values=["NA"])
     raise FileNotFoundError(stem)
 
 
@@ -147,10 +167,8 @@ def _game_tracking(season: int) -> pd.DataFrame | None:
     parquet = PROC / f"game_tracking_{season}.parquet"
     if parquet.exists():
         return pd.read_parquet(parquet, columns=["game_id", "play_id", "nfl_id", "x", "y", "event"])
-    for folder in (RAW, KAGGLE, Path("/kaggle/input"), Path("/kaggle/input/nfl-big-data-bowl-2027")):
-        csv = folder / f"game_tracking_{season}.csv"
-        if csv.exists():
-            return pd.read_csv(csv, usecols=["game_id", "play_id", "nfl_id", "x", "y", "event"], na_values=["NA"])
+    for csv in _candidate_csvs(f"game_tracking_{season}"):
+        return pd.read_csv(csv, usecols=["game_id", "play_id", "nfl_id", "x", "y", "event"], na_values=["NA"])
     return None
 
 

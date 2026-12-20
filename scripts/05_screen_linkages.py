@@ -14,7 +14,7 @@ from scipy.stats import spearmanr
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from _bootstrap import ROOT  # noqa: E402
 
-from bdb.positions import group_combine_position
+from bdb2027.positions import group_combine_position
 
 OUT = ROOT / "outputs"
 FIG = ROOT / "figures"

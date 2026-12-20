@@ -12,8 +12,8 @@ from tqdm import tqdm
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from _bootstrap import ROOT  # noqa: E402
 
-from bdb.kinematics import summarize_trace
-from bdb.positions import group_combine_position
+from bdb2027.kinematics import summarize_trace
+from bdb2027.positions import group_combine_position
 
 PROCESSED = ROOT / "data" / "processed"
 OUT = ROOT / "outputs"

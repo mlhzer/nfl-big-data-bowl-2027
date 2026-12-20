@@ -20,7 +20,7 @@ This repository builds a **drill-to-Sunday translation** framework:
 ## Repository layout
 
 ```
-src/bdb/           Reusable analysis library
+src/bdb2027/       Reusable analysis library
 scripts/           Download, convert, feature, model, and figure pipelines
 notebooks/         Public Kaggle notebook source
 writeup/           Competition writeup (≤ 2,000 words, < 10 figures/tables)
