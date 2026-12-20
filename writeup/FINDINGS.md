@@ -152,7 +152,7 @@ Career rates, OL ≥40 snaps, n=73:
 - Snap-weighted rank correlation: ρ ≈ −0.38
 - Snap-weighted pressure: ρ ≈ −0.33
 
-Rookie-season outcomes only, n=61: burst vs sack ρ ≈ −0.36, p≈0.005. All three draft classes keep the negative sign: 2023 ρ ≈ −0.32, 2024 ρ ≈ −0.43, 2025 ρ ≈ −0.29.
+Rookie-season outcomes only, n=61: burst vs sack ρ ≈ −0.36, p≈0.005. All three draft classes keep the negative sign: 2023 ρ ≈ −0.32, 2024 ρ ≈ −0.43, 2025 ρ ≈ −0.29. That rookie-season OL result is not a tackle ranking: rookie tackles, n=24, burst vs sack ρ ≈ −0.20, p≈0.36, and burst vs pressure ρ ≈ −0.01.
 
 Same NFL season 2025, all draft classes with ≥40 snaps, n=62: ρ ≈ −0.31, p≈0.014. Inside that season the 2024 class fades to ρ ≈ −0.12, n=20.
 
@@ -184,6 +184,14 @@ The 2024 class career EPA link is a year-2 result. 2024 CBs with ≥40 coverage 
 
 2023 time-to-5 is not reliable across attempts: attempt-1 vs attempt-2 ρ ≈ −0.30, n=12. 2024 reliability is ρ ≈ 0.66; 2025 is ρ ≈ 0.64. Median absolute attempt difference is 0.25 s in 2023, larger than the 2023 mean time-to-5 IQR of 0.11 s. That measurement failure is enough to block a CB freeze even before the outcome checks.
 
+## Tackle season split
+
+Career tackles ≥40, n=30: burst vs sack ρ ≈ −0.41. Among existing wave features, burst_1s is the strongest tackle sack link; finish peak is ρ ≈ −0.31.
+
+The career tackle link is not a rookie-year ranking. Rookie tackles: 2023 ρ ≈ 0.09 n=6; 2024 ρ ≈ 0.10 n=9; 2025 ρ ≈ −0.70 n=9. 2023 tackles strengthen later: 2024 ρ ≈ −0.39 n=7; 2025 ρ ≈ −0.71 n=7. 2024 tackles miss both seasons: 2024 ρ ≈ 0.10 n=9; 2025 ρ ≈ 0.07 n=12. Same 8 players with ≥40 snaps in both years keep a positive sack link in 2024 (ρ ≈ 0.31) and 2025 (ρ ≈ 0.36). 2024 tackle sack rates themselves reverse year to year (ρ ≈ −0.36, n=8).
+
+NFL 2025 tackles, all classes, n=28: ρ ≈ −0.45, p≈0.016, carried by 2023 and 2025 draftees. Do not freeze a tackle board.
+
 Sunday translation for the 2024 class is already negative in 2024 (time-to-5 vs first-second displacement ρ ≈ −0.44, n=17) and stronger in 2025 (ρ ≈ −0.62, n=17). Movement translation is not the same as a stable EPA ranking.
 
 Do not freeze. CB time-to-5 stays unfrozen.
@@ -198,6 +206,7 @@ Do not freeze. CB time-to-5 stays unfrozen.
 
 ## Next work
 
-1. Keep sack rate as the OL primary, and report the tackle/guard year swap instead of a pooled freeze.
-2. Treat the 2024 CB career link as year-2. Do not rescue 2023 with a different clock.
-3. Freeze the writeup only after a holdout that survives year, detector, leave-one-player, position, and football-sense checks.
+1. Keep reporting the pooled OL career and rookie sack links, and state that tackle rookies do not carry that ranking.
+2. Search remaining Combine drills only with pre-specified clocks and the same holdout rules.
+3. Treat the 2024 CB career link as year-2. Do not rescue 2023 with a different clock.
+4. Freeze the writeup only after a holdout that survives year, detector, leave-one-player, position, and football-sense checks.
