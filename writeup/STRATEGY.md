@@ -12,6 +12,7 @@ The stopwatch records that a drill happened. Tracking records *how*. The useful 
 - Do not treat Sunday OL first-second displacement as a clean pass-set skill; more movement currently tracks distress
 - WR curl throttle vs break separation is year-unstable; comeback-brake claims that depend on clip tails are withdrawn
 - DB coverage links need a pre-specified family and a 2025 sign check, not a kitchen-sink screen
+- CB 45-degree time-to-5 is an early backpedal/transition clock; slower arrival currently tracks better coverage EPA, and that sign still needs a football explanation
 
 ## What judges need to see
 

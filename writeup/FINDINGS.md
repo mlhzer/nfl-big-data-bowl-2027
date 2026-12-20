@@ -71,8 +71,31 @@ A pre-specified 26-test family found year-unstable or detector-sensitive hits:
 - Curl speed-drop vs break separation survives increment (ρ ≈ 0.39, p≈0.004) and 2025 (ρ ≈ 0.65, n=13), but 2023 and 2024 do not. Year-centering does not rescue 2023–2024. Curl throttle does not translate to Sunday break speed or Sunday brake. Not frozen.
 - Slant path efficiency fails the 2025 sign check.
 
+## 2025 OL wave clips
+
+2025 five-yard wave clips are shorter (median 12.1 s vs 15.8–16.0 s). Burst still starts before the finish in 84% of 2025 clips, versus 100% in 2023–2024. 2025 OL ≥40 snaps keep the sack-rate sign (ρ ≈ −0.29, n=22) without clearing p=0.05.
+
+## CB 45-degree transition
+
+On `BACK_PEDAL_AND_TRANSITION_45_DEGREE_REACTION`, time-to-5 is an early event: median 2.0 s, 99% before 3 s. It is not a late-finish threshold.
+
+Coverage outcomes here are regular-season pass snaps with a coverage assignment.
+
+Corners with ≥40 coverage pass snaps, n=41:
+
+- Time-to-5 vs coverage EPA: ρ ≈ −0.53, p≈0.0003
+- Time-to-5 vs official forty: ρ ≈ −0.09
+- Leave-one-out EPA rho stays between −0.59 and −0.50
+- Adding time-to-5 to forty + size + draft: EPA R² 0.128 → 0.269, time-to-5 p≈0.022
+- Residual time-to-5 vs EPA after those controls: ρ ≈ −0.35, p≈0.038
+- 2025 feature holdout: ρ ≈ −0.57, n=10, p≈0.085
+- Train 2023–24 / test 2025 model: plus test ρ ≈ 0.62, p≈0.054
+- Year split: 2024 ρ ≈ −0.69, n=18; 2025 ρ ≈ −0.50, n=11; 2023 ρ ≈ −0.06, n=12
+
+The sign is not “faster is better.” Slower time-to-5 currently tracks lower, better coverage EPA. Fast-half mean EPA is +0.054; slow-half mean EPA is −0.081. Time-to-5 is almost the same measure as speed at 2.0 s (ρ ≈ −0.94). Speed at 2.0 s vs coverage EPA is ρ ≈ 0.53. Safeties do not show the link. 2023 corners still show no link. Do not freeze until the 2023 miss and a Sunday pedal translation are resolved.
+
 ## Next work
 
-1. Recheck 2025 OL wave clips, which are shorter than 2023–2024, against sack and pressure.
-2. Build better DB coverage outcomes than mean EPA and tackle rate.
-3. Freeze the writeup only after a holdout that survives year, detector, and leave-one-player checks.
+1. Translate CB Combine pedal speed to Sunday coverage movement.
+2. Test whether the 2023 CB miss is sample, scheme, or tracking.
+3. Freeze the writeup only after a holdout that survives year, detector, leave-one-player, and football-sense checks.

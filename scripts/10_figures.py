@@ -125,6 +125,32 @@ def main() -> None:
     fig.tight_layout()
     fig.savefig(FIG / "tackle_wave_burst.png", dpi=180)
     plt.close(fig)
+
+    cb_path = OUT / "cb_transition_players.csv"
+    if cb_path.exists():
+        cb = pd.read_csv(cb_path)
+        fig, axes = plt.subplots(1, 2, figsize=(11.0, 4.8))
+        scatter(
+            axes[0],
+            cb,
+            "time_to_5yds",
+            "coverage_epa",
+            "CB 45-degree drill time-to-5 vs coverage EPA",
+            "Time to 5 yd/s on 45-degree transition (s)",
+            "Mean EPA on coverage pass snaps",
+        )
+        scatter(
+            axes[1],
+            cb,
+            "forty",
+            "coverage_epa",
+            "CB official forty vs coverage EPA",
+            "Official 40-yard dash (s)",
+            "Mean EPA on coverage pass snaps",
+        )
+        fig.tight_layout()
+        fig.savefig(FIG / "cb_transition_epa.png", dpi=180)
+        plt.close(fig)
     print("wrote figures")
 
 
