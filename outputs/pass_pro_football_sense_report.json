@@ -1,0 +1,58 @@
+{
+  "n_events": 121,
+  "median_x_range": 5.833333330000002,
+  "median_y_range": 3.8333333299999985,
+  "share_late_peak": 1.0,
+  "share_dropped_before_t2": 0.6198347107438017,
+  "share_first_kick_reaches_2": 0.38016528925619836,
+  "median_time_to_2": 1.4000000000000001,
+  "median_time_to_2_if_dropped": 1.5,
+  "median_time_to_2_if_clean": 0.4,
+  "share_t2_after_2s": 0.0743801652892562,
+  "years_drop_share": {
+    "2023": 0.7297297297297297,
+    "2024": 0.5652173913043478,
+    "2025": 0.5789473684210527
+  },
+  "n": 73,
+  "t2_sack": {
+    "n": 73,
+    "rho": -0.23220287086719088,
+    "p": 0.04806320532718709
+  },
+  "first_peak_sack": {
+    "n": 73,
+    "rho": 0.22543794016452717,
+    "p": 0.05515379537144035
+  },
+  "clean_n": 27,
+  "dirty_n": 46,
+  "clean_t2_sack": {
+    "n": 27,
+    "rho": -0.03818498454743051,
+    "p": 0.8500184509269811
+  },
+  "dirty_t2_sack": {
+    "n": 46,
+    "rho": 0.03166830490252057,
+    "p": 0.8345058428335941
+  },
+  "years_t2_sack": {
+    "2023": {
+      "n": 24,
+      "rho": -0.147434643703422,
+      "p": 0.49177201880517707
+    },
+    "2024": {
+      "n": 27,
+      "rho": -0.2820900102866365,
+      "p": 0.153993805499902
+    },
+    "2025": {
+      "n": 22,
+      "rho": -0.3159144307414293,
+      "p": 0.15206911364320294
+    }
+  },
+  "note": "A drop below 1 yd/s before time-to-2 means the clock is waiting on a later shuffle cycle. Do not recut the locked board after seeing outcomes."
+}

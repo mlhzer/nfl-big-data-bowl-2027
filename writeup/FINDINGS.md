@@ -212,6 +212,8 @@ Do not freeze. CB time-to-5 stays unfrozen.
 
 `PASS_PRO_MIRROR_DRILL` and `PASS_PRO-MIRROR_DRILL` are the same drill under two names. 121 OL players have one attempt each. Clocks are onset-aligned at the first frame ≥1.0 yd/s.
 
+Football sense: every clip peaks in the last 2 seconds, so peak speed is a finish sprint. Median x-range is 5.8 yd and median y-range is 3.8 yd. Time-to-2 is a clean first-kick clock only when speed stays at or above 1 yd/s from onset until 2 yd/s. In 62% of events, speed falls back below 1 yd/s before the first 2 yd/s frame, so the clock waits for a later shuffle cycle. Only 38% of first-second peaks reach 2 yd/s. Median time-to-2 is 0.4 s on the clean events and 1.5 s on the events that drop first. 2023 drop share is 73%. The locked OL ≥40 sack link remains ρ ≈ −0.23, n=73. On the clean subset it is ρ ≈ −0.04, n=27; on the dropped subset it is ρ ≈ 0.03, n=46. That split is a measurement diagnosis. It is not a recut of the locked board.
+
 OL ≥40, n=73:
 
 - First-second displacement vs sack ρ ≈ 0.23; vs pressure ρ ≈ 0.26. More early movement tracks worse outcomes. 2023 sack sign reverses (ρ ≈ −0.18).
@@ -360,7 +362,7 @@ Sunday DL get-off is the board a scout can use today, including inside EDGE and 
 ## Next work
 
 1. Keep reporting the pooled OL career and rookie sack links, and state that tackle rookies do not carry that ranking.
-2. Keep pass-pro time-to-2 unfrozen. Do not use PASS_RUSH_DROP brake while attempt reliability is zero.
+2. Keep pass-pro time-to-2 unfrozen. In 62% of events the clock waits for a later shuffle cycle after speed drops below 1 yd/s. Do not use PASS_RUSH_DROP brake while attempt reliability is zero.
 3. Treat the 2024 CB career link as year-2. Do not rescue 2023 with a different clock. The 45-degree time-to-5 clock is stem acceleration; the later break clocks do not rank coverage EPA.
 4. Keep BODY_CONTROL displacement vs pressure unfrozen. The pooled increment is interior-led and 2025 fails. Sunday translation exists and still does not create a 2025 ranking.
 5. Keep long-pull time-to-5 vs pressure unfrozen. 2025 carries the pooled hit, and sack does not follow.
