@@ -1,0 +1,13 @@
+{
+  "n_events": 93,
+  "median_duration_s": 4.9,
+  "median_time_to_5": 3.1,
+  "share_late_peak": 1.0,
+  "share_t5_after_3s": 0.6559139784946236,
+  "share_found_turn": 1.0,
+  "share_turn_before_t5": 1.0,
+  "median_turn_s": 1.9000000000000001,
+  "median_min_speed_before_t5": 2.545822938,
+  "median_t5_minus_turn": 1.6,
+  "note": "Long-pull time-to-5 is a finish clock after the pull turn, not the pull itself."
+}
