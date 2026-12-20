@@ -260,6 +260,10 @@ Complete cases with forty, size, and draft, n=36: residual time-to-5 vs EPA ρ �
 
 Season splits still fail the freeze: 2023 rookies ρ ≈ 0.22, n=9; 2024 rookies ρ ≈ −0.04, n=17; 2025 ρ ≈ −0.28, n=11. 2025 time-to-5 IQR is 0.15 s. Named sense is mixed: Kamari Lassiter is slow-clock and negative-EPA, and Maxwell Hairston is fast-clock and still negative-EPA. Slow-half mean EPA is −0.049; fast-half mean EPA is +0.034. Do not freeze.
 
+Onset-aligned football sense: every 90-degree event reaches 5 yd/s after the 1.0-yard y-break. Median onset is 0.4 s; 8% of events stay below 1 yd/s for more than 1.0 s. Median break is 1.8 s, median time-to-5 is 2.3 s, and median break-to-5 is 0.4 s. Time-to-5 tracks break time at ρ ≈ 0.91 and onset-aligned speed at 2.0 s at ρ ≈ −0.98. Break-to-5 vs EPA is ρ ≈ −0.05. After residualizing on break time, time-to-5 vs EPA is ρ ≈ 0.05. The career EPA link lives in when the corner leaves the stem, not in how quickly he reaches 5 yd/s after the break. Clip-start break times mix setup delay with the pedal and are not used.
+
+Onset-aligned break time vs career EPA is ρ ≈ −0.48, n=41. Year signs stay negative: 2023 ρ ≈ −0.55, 2024 ρ ≈ −0.16, 2025 ρ ≈ −0.47. Residual after forty, size, and draft is ρ ≈ −0.53, n=36. Detector checks at 0.75, 1.0, and 1.5 yards keep the career sign. Season splits still fail: 2023 rookies reverse (ρ ≈ 0.40, n=9), 2024 rookies are ρ ≈ −0.19, n=17, and 2024 year-2 is ρ ≈ −0.11. 2023 break IQR is 0.10 s. Attempt reliability is unavailable: only two players have two attempts. Sunday translation is ρ ≈ −0.31, the same as time-to-5. Named sense remains mixed: Lassiter, Abrams-Draine, and Hart are slow-break and negative-EPA, while Quinyon Mitchell and Hairston are fast-break and still negative-EPA. Slow-half mean EPA is −0.047; fast-half mean EPA is +0.065. Do not switch the locked primary from time-to-5 to break time after seeing these outcomes. Do not freeze.
+
 ## Remaining CB and OL drills
 
 W_DRILL and BOX_DRILL reach 5 yd/s only after the last plant in 98% of clips, so time-to-5 is a finish clock. The locked clock is 1-second recovery burst after the last plant. Corners ≥40: W recovery vs coverage EPA ρ ≈ −0.24, n=41, p≈0.12; 2023 ρ ≈ 0.04. BOX recovery is ρ ≈ 0.04. Almost every player has one attempt.
@@ -360,4 +364,5 @@ Sunday DL get-off is the board a scout can use today, including inside EDGE and 
 7. Remaining WR/TE routes and the 2025 flat-wheel clock do not create a freeze.
 8. Keep stopwatch baselines in the writeup. A tracking claim has to beat forty, and DL get-off is already a forty ranking.
 9. Keep Sunday DL first-second displacement as the usable get-off and pressure board. Do not treat Sunday OL displacement as a set skill.
-10. Freeze the writeup only after a holdout that survives year, detector, leave-one-player, position, and football-sense checks.
+10. Keep CB 90 time-to-5 as the locked primary. The onset-aligned break clock explains that primary and still fails 2023 rookie and 2024 season checks. Do not switch clocks after seeing outcomes.
+11. Freeze the writeup only after a holdout that survives year, detector, leave-one-player, position, and football-sense checks.

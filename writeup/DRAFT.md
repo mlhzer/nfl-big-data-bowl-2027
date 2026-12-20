@@ -52,7 +52,9 @@ The 2024 class career link is a year-2 result: 2024-season EPA ρ ≈ −0.01, n
 
 LINE / LINE_DRILL time-to-5 is more reliable (attempt ρ ≈ 0.50) and tracks career EPA at ρ ≈ −0.46, n=40. 2024 rookies show ρ ≈ −0.42, unlike the pedal clock. 2023 still misses. Unfrozen.
 
-The 90-degree break clock keeps a negative career sign in every class, including 2023 (ρ ≈ −0.43, n=12). Complete cases, n=36: residual after forty, size, and draft ρ ≈ −0.45; EPA R² 0.128 → 0.328. Season splits still fail: 2023 rookies reverse and 2024 rookies are near zero. Unfrozen.
+The 90-degree break clock keeps a negative career sign in every class, including 2023 (ρ ≈ −0.43, n=12). Complete cases, n=36: residual after forty, size, and draft ρ ≈ −0.45; EPA R² 0.128 → 0.328. Season splits still fail: 2023 rookies reverse and 2024 rookies are near zero.
+
+Onset-aligned football sense: every event reaches 5 yd/s after the 1.0-yard y-break. Median break is 1.8 s and median break-to-5 is 0.4 s. Time-to-5 tracks break time at ρ ≈ 0.91. Break-to-5 vs EPA is near zero, and time-to-5 vs EPA after break time is ρ ≈ 0.05. The career link lives in when the corner leaves the stem. Break time vs career EPA is ρ ≈ −0.48, with a negative sign in every class, including 2024 at only ρ ≈ −0.16. 2023 rookies reverse. 2023 break IQR is 0.10 s. Named sense stays mixed: Quinyon Mitchell is fast-break and negative-EPA. Do not switch the locked primary after seeing these outcomes. Unfrozen.
 
 ## Remaining position drills
 
