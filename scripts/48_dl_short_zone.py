@@ -60,12 +60,20 @@ def main() -> None:
         if hit.size:
             onset = int(hit[0])
         end = min(onset + 10, len(s) - 1)
+        # Gather-aligned onset: first rise through 1 yd/s after the first frame below 1 yd/s.
+        gather = np.where(s < 1.0)[0]
+        g0 = int(gather[0]) if gather.size else 0
+        ghit = np.where(s[g0:] >= 1.0)[0]
+        gonset = g0 + int(ghit[0]) if ghit.size else g0
+        gend = min(gonset + 10, len(s) - 1)
         recs.append(
             {
                 "nfl_id": int(d.nfl_id.iloc[0]),
                 "draft_year": int(d.draft_year.iloc[0]),
                 "attempt": int(pd.to_numeric(d.attempt.iloc[0], errors="coerce") or 1),
                 "disp_1s": float(np.hypot(x[end] - x[onset], y[end] - y[onset])) if end > onset else np.nan,
+                "disp_gather": float(np.hypot(x[gend] - x[gonset], y[gend] - y[gonset])) if gend > gonset else np.nan,
+                "start_speed": float(s[0]),
                 "peak": float(np.nanmax(s)),
             }
         )
@@ -74,7 +82,7 @@ def main() -> None:
     for _, g in events.sort_values("attempt").groupby("nfl_id"):
         if len(g) >= 2:
             rel.append({"a": float(g.disp_1s.iloc[0]), "b": float(g.disp_1s.iloc[1])})
-    player = events.groupby("nfl_id")[["disp_1s", "peak"]].mean().reset_index()
+    player = events.groupby("nfl_id")[["disp_1s", "disp_gather", "peak"]].mean().reset_index()
 
     outcomes = pd.read_parquet(OUT / "player_outcomes.parquet")
     board = outcomes.merge(player, on="nfl_id")
@@ -124,6 +132,19 @@ def main() -> None:
                 "disp_pressure": pair(g, "disp_1s", "pressure_rate_def", min_n=6),
             }
             for y, g in dl.groupby("draft_year")
+        },
+        "n_events_start_ge_2": int((events.start_speed >= 2.0).sum()),
+        "gather_repair": {
+            "disp_get_off": pair(dl, "disp_gather", "mean_get_off"),
+            "disp_pressure": pair(dl, "disp_gather", "pressure_rate_def"),
+            "disp_forty": pair(dl, "disp_gather", "forty"),
+            "years": {
+                str(int(y)): {
+                    "disp_get_off": pair(g, "disp_gather", "mean_get_off", min_n=6),
+                    "disp_pressure": pair(g, "disp_gather", "pressure_rate_def", min_n=6),
+                }
+                for y, g in dl.groupby("draft_year")
+            },
         },
         "holdout_2025": {},
         "loo_disp_pressure": {},
