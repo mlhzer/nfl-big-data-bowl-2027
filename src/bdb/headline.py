@@ -143,6 +143,59 @@ def outcome_boards(frames: dict[str, pd.DataFrame]) -> dict[str, pd.DataFrame]:
     return {"reg": reg, "ol": ol_board, "dl": dl_board, "cb": cb_board}
 
 
+def _game_tracking(season: int) -> pd.DataFrame | None:
+    parquet = PROC / f"game_tracking_{season}.parquet"
+    if parquet.exists():
+        return pd.read_parquet(parquet, columns=["game_id", "play_id", "nfl_id", "x", "y", "event"])
+    for folder in (RAW, KAGGLE, Path("/kaggle/input"), Path("/kaggle/input/nfl-big-data-bowl-2027")):
+        csv = folder / f"game_tracking_{season}.csv"
+        if csv.exists():
+            return pd.read_csv(csv, usecols=["game_id", "play_id", "nfl_id", "x", "y", "event"], na_values=["NA"])
+    return None
+
+
+def _disp_1s(tr: pd.DataFrame) -> float:
+    d = tr.reset_index(drop=True)
+    events = d.event.astype(str).to_numpy()
+    snap_idx = np.where(events == "ball_snap")[0]
+    snap = int(snap_idx[0]) if snap_idx.size else 0
+    x = d.x.to_numpy(float)
+    y = d.y.to_numpy(float)
+    post_x = x[snap:]
+    post_y = y[snap:]
+    if len(post_x) < 2:
+        return np.nan
+    step = np.clip(np.hypot(np.diff(post_x, prepend=post_x[0]), np.diff(post_y, prepend=post_y[0])), 0, 2.5)
+    step[0] = 0.0
+    dist = np.cumsum(step)
+    return float(dist[min(10, len(dist) - 1)])
+
+
+def sunday_dl_disp(rush: pd.DataFrame) -> pd.DataFrame | None:
+    kin_path = OUT / "game_play_kinematics.parquet"
+    keys = rush[["game_id", "play_id", "nfl_id"]].drop_duplicates()
+    if kin_path.exists():
+        kin = pd.read_parquet(kin_path, columns=["game_id", "play_id", "nfl_id", "disp_1s"])
+        merged = kin.merge(keys, on=["game_id", "play_id", "nfl_id"])
+        return merged.groupby("nfl_id").disp_1s.mean().rename("sunday_disp").reset_index()
+
+    parts = []
+    for season in (2023, 2024, 2025):
+        tr = _game_tracking(season)
+        if tr is None:
+            continue
+        season_keys = keys.merge(rush.loc[rush.season == season, ["game_id"]].drop_duplicates(), on="game_id")
+        tr = tr.merge(season_keys, on=["game_id", "play_id", "nfl_id"])
+        rows = []
+        for (game_id, play_id, nfl_id), g in tr.groupby(["game_id", "play_id", "nfl_id"], sort=False):
+            rows.append({"nfl_id": int(nfl_id), "disp_1s": _disp_1s(g)})
+        if rows:
+            parts.append(pd.DataFrame(rows))
+    if not parts:
+        return None
+    return pd.concat(parts, ignore_index=True).groupby("nfl_id").disp_1s.mean().rename("sunday_disp").reset_index()
+
+
 def recompute() -> dict:
     frames = load_frames()
     boards = outcome_boards(frames)
@@ -191,19 +244,11 @@ def recompute() -> dict:
         "cb_years_t90_epa": {str(int(y)): pair(g, "t90", "coverage_epa", min_n=6) for y, g in cb40.groupby("draft_year")},
     }
 
-    kin_path = OUT / "game_play_kinematics.parquet"
-    if kin_path.exists():
-        kin = pd.read_parquet(kin_path)
-        rush = boards["reg"][
-            boards["reg"].player_get_off.notna() & boards["reg"].lined_up_position.astype(str).isin(DL_POS)
-        ]
-        sunday = (
-            kin.merge(rush[["game_id", "play_id", "nfl_id"]], on=["game_id", "play_id", "nfl_id"])
-            .groupby("nfl_id")
-            .disp_1s.mean()
-            .rename("sunday_disp")
-            .reset_index()
-        )
+    rush = boards["reg"][
+        boards["reg"].player_get_off.notna() & boards["reg"].lined_up_position.astype(str).isin(DL_POS)
+    ]
+    sunday = sunday_dl_disp(rush)
+    if sunday is not None:
         dl = (
             players.merge(combine[["nfl_id", "combine_position", "forty"]], on="nfl_id", how="left")
             .merge(boards["dl"], on="nfl_id", how="left")
