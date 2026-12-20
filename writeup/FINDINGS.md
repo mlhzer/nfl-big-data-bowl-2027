@@ -51,6 +51,8 @@ Year split, OL ≥40 snaps:
 
 Tackles ≥40 snaps, n=30: burst vs sack ρ ≈ −0.41, p≈0.025. Guards n=32: ρ ≈ −0.24, p≈0.19. Centers n=11: ρ ≈ −0.23. The career OL link is tackle-led. Year-by-position signs are not stable: 2023 tackles ρ ≈ −0.67 n=8; 2024 tackles ρ ≈ 0.05 n=13; 2024 guards ρ ≈ −0.79 n=8; 2025 tackles ρ ≈ −0.70 n=9; 2025 guards ρ ≈ 0.09 n=12; 2024 centers ρ ≈ 0.71 n=6. The five-yard wave drill has one attempt per player, so attempt reliability is unavailable. The 2025 tackle p-value is fragile: dropping Ozzy Trapilo, Anthony Belton, Aireontae Ersery, or Jalen Travis leaves ρ between −0.60 and −0.57 with p≥0.12. The 2025 multivariate holdout still ranks backward. Do not freeze this metric.
 
+Detector check, OL ≥40, n=73: 0.8 s burst vs sack ρ ≈ −0.42; locked 1.0 s burst ρ ≈ −0.41; 1.2 s burst ρ ≈ −0.33. The three windows correlate above 0.90. All three keep a negative sack sign in every class. 2025 stays short of p=0.05 on every window. Tackle sack rho is −0.41 on the locked 1.0 s window and about −0.29 on the 0.8 s and 1.2 s windows. Do not switch the locked 1.0 s window after seeing these companions.
+
 Sunday OL first-second displacement on pass-block snaps is a distress signal, not a clean set skill: more movement tracks higher pressure and sack rates (OL ≥80, ρ ≈ 0.34 / 0.37). Combine wave burst does not translate to that Sunday quantity.
 
 ## Interior wave
@@ -247,6 +249,8 @@ Run snaps are regular-season T/G/C snaps with no pass result and no pressure fla
 OL with ≥40 run snaps, n=69. Official forty vs mean yards is ρ ≈ −0.26, n=56. Wave burst vs success rate is ρ ≈ 0.25, p≈0.040. After forty, weight, height, and draft, residual ρ ≈ 0.30, n=56. All three classes keep a positive success sign: 2023 ρ ≈ 0.25 n=24; 2024 ρ ≈ 0.33 n=25; 2025 ρ ≈ 0.20 n=20. Stuff rate and mean yards do not follow. Long-pull time-to-5, fold-pull first-second displacement, and deep-short first-second displacement do not rank the three locked run outcomes.
 
 That success link does not survive the next cuts. After subtracting the team-season success rate on the same OL run snaps, wave burst vs adjusted success is ρ ≈ 0.10, n=69. Tackles carry the raw link (ρ ≈ 0.45, n=29). Guards are ρ ≈ 0.07, n=31. Centers are ρ ≈ 0.07, n=9. 2024 guards reverse (ρ ≈ −0.57, n=8). Leave-one-out raw rho stays between 0.22 and 0.29. Named sense is mixed: Christian Haynes is high-burst and still at a 0.39 success rate; Tate Ratledge is low-burst and at 0.41. Sack rate stays the OL primary. Do not switch that primary after seeing the run board. Do not freeze.
+
+Sunday first-second displacement on those same run snaps does not repair the board. OL ≥40 run snaps, n=69: Sunday displacement vs success rate is ρ ≈ 0.03; vs team-adjusted success ρ ≈ 0.09. 2025 reverses (ρ ≈ −0.14, n=20). Play-level displacement vs yards gained is ρ ≈ 0.08, n=32,991. Combine wave burst vs Sunday run displacement is ρ ≈ −0.06. The Combine success companion is not a Sunday movement ranking.
 
 ## OL wave burst by NFL season
 

@@ -2,7 +2,7 @@
 
 - Competition entered: yes (`mlhzer`)
 - Kaggle writeup submitted: no
-- Public notebook: published and rerun on Kaggle at https://www.kaggle.com/code/mlhzer/nfl-big-data-bowl-2027-public-notebook. Version 1 recomputed the locked headlines from competition CSVs, including Sunday DL first-second displacement vs get-off ρ ≈ −0.89, n=85
+- Public notebook: published and rerun on Kaggle at https://www.kaggle.com/code/mlhzer/nfl-big-data-bowl-2027-public-notebook. Version 2 recomputed the locked headlines from competition CSVs, including Sunday DL first-second displacement vs get-off ρ ≈ −0.89, n=85
 - GitHub: https://github.com/mlhzer/nfl-big-data-bowl-2027
 - Local data downloaded and converted
 - Current research focus: Sunday DL get-off is the usable board; CB clocks fail football-sense or season checks; pass-rush time-to-5 fails EDGE and the forty residual; WR stem clocks, slot-strike year mix, and post-corner stem clocks stay unfrozen; OL run-success companion fails the team-adjustment check; no Combine clock is frozen

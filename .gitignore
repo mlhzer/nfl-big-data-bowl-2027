@@ -46,5 +46,6 @@ figures/tmp/
 *.log
 kaggle_publish/
 outputs/kaggle_kernel/
+outputs/kaggle_kernel_v2/
 outputs/post_corner_holdouts.json
 outputs/ol_run_board.json
