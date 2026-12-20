@@ -216,9 +216,17 @@ OL ≥40, n=73:
 
 Time-to-2 has the same “slower clock, fewer sacks” shape as the CB pedal clock, and 2025 does not clear p=0.05. 2023 time-to-2 IQR is 0.40 s versus 1.15–1.20 s later. One attempt means no reliability check. Do not freeze.
 
+## PASS_RUSH_DROP clocks
+
+120 OL players, usually two attempts. The clip is a short first move, a redirect, then a finish sprint. Median duration is 4.2–4.5 s.
+
+OL ≥40, n=72: brake drop vs pressure ρ ≈ 0.35, p≈0.003, independent of forty and wave burst. All three classes keep the positive pressure sign: 2023 ρ ≈ 0.50, 2024 ρ ≈ 0.45, 2025 ρ ≈ 0.32, p≈0.15.
+
+That pooled hit fails the detector check. Attempt-1 vs attempt-2 brake drop is ρ ≈ 0.00, n=118. First-second displacement reliability is ρ ≈ 0.04. Only finish peak is reliable (ρ ≈ 0.59), and finish peak tracks forty (ρ ≈ −0.32) rather than sack or pressure. Do not freeze.
+
 ## Next work
 
 1. Keep reporting the pooled OL career and rookie sack links, and state that tackle rookies do not carry that ranking.
-2. Recheck PASS_RUSH_DROP brake with year and position holdouts. Keep pass-pro time-to-2 unfrozen.
+2. Keep pass-pro time-to-2 unfrozen. Do not use PASS_RUSH_DROP brake while attempt reliability is zero.
 3. Treat the 2024 CB career link as year-2. Do not rescue 2023 with a different clock.
 4. Freeze the writeup only after a holdout that survives year, detector, leave-one-player, position, and football-sense checks.
