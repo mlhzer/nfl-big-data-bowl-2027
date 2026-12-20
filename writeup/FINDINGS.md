@@ -294,6 +294,12 @@ TE hook speed-drop vs mean separation is ρ ≈ 0.40, n=18. Year cells are n≤7
 
 DB gauntlet peak vs coverage EPA is ρ ≈ −0.05, n=41. DL back-pedal time-to-5 vs get-off is ρ ≈ 0.12, n=41, and the year signs reverse.
 
+## DL short-zone breaks
+
+`SHORT_ZONE_BREAKS` tracking exists for 2023–2024 only. Most players have two or more attempts. First-second displacement attempt reliability is ρ ≈ 0.38, n=35.
+
+DL ≥40, n=29: displacement vs get-off ρ ≈ −0.47; vs pressure ρ ≈ 0.44; vs forty ρ ≈ 0.03; vs Sunday first-second displacement ρ ≈ 0.52. EDGE, n=27: get-off ρ ≈ −0.45, pressure ρ ≈ 0.42. After forty, weight, height, and draft, n=24: get-off residual ρ ≈ −0.34, p≈0.11; pressure residual ρ ≈ 0.52, p≈0.009. Get-off keeps a negative sign in 2023 (ρ ≈ −0.44, n=16) and 2024 (ρ ≈ −0.50, n=13). Pressure misses 2023 (ρ ≈ 0.11) and holds in 2024 (ρ ≈ 0.69). There is no 2025 tracking, so a 2025 holdout is unavailable. Do not freeze.
+
 ## Next work
 
 1. Keep reporting the pooled OL career and rookie sack links, and state that tackle rookies do not carry that ranking.
@@ -301,4 +307,5 @@ DB gauntlet peak vs coverage EPA is ρ ≈ −0.05, n=41. DL back-pedal time-to-
 3. Treat the 2024 CB career link as year-2. Do not rescue 2023 with a different clock.
 4. Keep BODY_CONTROL displacement vs pressure unfrozen. The pooled increment is interior-led and 2025 fails. Sunday translation exists and still does not create a 2025 ranking.
 5. Keep long-pull time-to-5 vs pressure unfrozen. 2025 carries the pooled hit, and sack does not follow.
-6. Freeze the writeup only after a holdout that survives year, detector, leave-one-player, position, and football-sense checks.
+6. Keep DL short-zone displacement unfrozen. Pressure residual holds, 2023 pressure misses, and 2025 tracking is unavailable.
+7. Freeze the writeup only after a holdout that survives year, detector, leave-one-player, position, and football-sense checks.
