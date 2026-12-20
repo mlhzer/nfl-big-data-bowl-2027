@@ -1,0 +1,114 @@
+{
+  "n": 29,
+  "disp_iqr": 0.2341881566207631,
+  "n_abs_z_gt_2": 3,
+  "high_disp": [
+    {
+      "display_name": "Chop Robinson",
+      "draft_year": 2024,
+      "nfl_position": "OLB",
+      "disp_gather": 3.5888931567185183,
+      "mean_get_off": 0.8450223466162908,
+      "pressure_rate_def": 0.11871508379888268,
+      "start_speed": 0.237777778
+    },
+    {
+      "display_name": "Isaiah McGuire",
+      "draft_year": 2023,
+      "nfl_position": "DE",
+      "disp_gather": 3.510537876523882,
+      "mean_get_off": 0.9003118940999787,
+      "pressure_rate_def": 0.0703883495145631,
+      "start_speed": 0.7033333335
+    },
+    {
+      "display_name": "Laiatu Latu",
+      "draft_year": 2024,
+      "nfl_position": "DE",
+      "disp_gather": 3.3567681688298503,
+      "mean_get_off": 0.9376827845605706,
+      "pressure_rate_def": 0.09671179883945841,
+      "start_speed": 0.17777777766666666
+    },
+    {
+      "display_name": "Isaiah Land",
+      "draft_year": 2023,
+      "nfl_position": "DE",
+      "disp_gather": 3.3499415342480745,
+      "mean_get_off": 0.8324239150337551,
+      "pressure_rate_def": 0.07608695652173914,
+      "start_speed": 0.6699999999999999
+    },
+    {
+      "display_name": "YaYa Diaby",
+      "draft_year": 2023,
+      "nfl_position": "OLB",
+      "disp_gather": 3.323231375969035,
+      "mean_get_off": 0.9502628966320188,
+      "pressure_rate_def": 0.10459363957597173,
+      "start_speed": 0.3944444446666666
+    }
+  ],
+  "low_disp": [
+    {
+      "display_name": "Darius Robinson",
+      "draft_year": 2024,
+      "nfl_position": "DT",
+      "disp_gather": 2.7736697429430652,
+      "mean_get_off": 1.0344749451462738,
+      "pressure_rate_def": 0.023965141612200435,
+      "start_speed": 0.21111111100000002
+    },
+    {
+      "display_name": "Jaylen Harrell",
+      "draft_year": 2024,
+      "nfl_position": "OLB",
+      "disp_gather": 2.9045708583667023,
+      "mean_get_off": 0.9898625303001996,
+      "pressure_rate_def": 0.04656319290465632,
+      "start_speed": 0.20333333333333334
+    },
+    {
+      "display_name": "Byron Young",
+      "draft_year": 2023,
+      "nfl_position": "OLB",
+      "disp_gather": 2.9279387399111876,
+      "mean_get_off": 0.983602295527178,
+      "pressure_rate_def": 0.10938555030384875,
+      "start_speed": 0.148888889
+    },
+    {
+      "display_name": "Tuli Tuipulotu",
+      "draft_year": 2023,
+      "nfl_position": "OLB",
+      "disp_gather": 2.98213457764519,
+      "mean_get_off": 0.9860331756324484,
+      "pressure_rate_def": 0.0941096817874069,
+      "start_speed": 0.4655555553333333
+    },
+    {
+      "display_name": "Adetomiwa Adebawore",
+      "draft_year": 2023,
+      "nfl_position": "DT",
+      "disp_gather": 2.9900504114631272,
+      "mean_get_off": 0.9863679065513051,
+      "pressure_rate_def": 0.08610567514677103,
+      "start_speed": 0.16777777766666666
+    }
+  ],
+  "pressure_without_abs_z_gt_2": {
+    "n": 26,
+    "rho": 0.28888888888888886,
+    "p": 0.15233504377885265
+  },
+  "get_off_without_abs_z_gt_2": {
+    "n": 26,
+    "rho": -0.37025641025641026,
+    "p": 0.06261847425231815
+  },
+  "start_speed_vs_disp": {
+    "n": 29,
+    "rho": 0.26206896551724135,
+    "p": 0.16964389470940772
+  }
+}
