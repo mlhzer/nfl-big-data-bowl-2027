@@ -1,0 +1,14 @@
+{
+  "n_events": 113,
+  "n_players": 111,
+  "median_duration_s": 5.6000000000000005,
+  "median_disp_1s": 2.630038766988487,
+  "median_time_to_5": 3.2,
+  "median_x_range": 20.3,
+  "median_y_range": 5.300000000000004,
+  "share_late_peak": 0.9911504424778761,
+  "share_t5_before_2s": 0.12389380530973451,
+  "share_dropped_in_first_second": 0.0,
+  "median_first_second_peak": 3.253333333,
+  "note": "BODY_CONTROL first-second displacement is early movement before a late finish sprint."
+}

@@ -60,7 +60,7 @@ Onset-aligned football sense: every event reaches 5 yd/s after the 1.0-yard y-br
 
 Safeties do not show the CB pedal link (45-degree ρ ≈ −0.02, n=31). Remaining WR break routes do not produce a year-stable speed-drop ranking. TE block-explosion samples are too small.
 
-DL body-control first-second displacement vs pressure keeps a pooled increment after forty, weight, height, and draft (residual ρ ≈ 0.25, n=66). EDGE does not carry that link (ρ ≈ 0.08, n=44). Interior 2025 reverses (ρ ≈ −0.04, n=17). Get-off does not survive the same controls. Combine displacement vs Sunday first-second rush displacement is ρ ≈ 0.32, n=81. Translation is not a 2025 ranking. Unfrozen.
+DL body-control first-second displacement vs pressure keeps a pooled increment after forty, weight, height, and draft (residual ρ ≈ 0.25, n=66). 99% of clips peak in the last 2 seconds, and median time-to-5 is 3.2 s, so the locked clock is early controlled movement before a late finish. EDGE does not carry that link (ρ ≈ 0.08, n=44). Interior 2025 reverses (ρ ≈ −0.04, n=17). Get-off does not survive the same controls. Combine displacement vs Sunday first-second rush displacement is ρ ≈ 0.32, n=81. Translation is not a 2025 ranking. Unfrozen.
 
 Long-pull time-to-5 vs pressure is ρ ≈ −0.29, n=60, with a negative sign in every class. 2025 carries the hit, and sack is near zero. Unfrozen.
 
