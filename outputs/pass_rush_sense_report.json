@@ -1,0 +1,52 @@
+{
+  "n_events": 217,
+  "n_players": 114,
+  "median_duration_s": 4.4,
+  "median_start_speed": 0.466666667,
+  "median_onset_s": 0.30000000000000004,
+  "median_disp_1s": 3.00296150106672,
+  "median_onset_time_to_5": 1.9000000000000001,
+  "share_hit_5": 1.0,
+  "share_late_peak": 0.9953917050691244,
+  "median_x_range": 6.69265747,
+  "median_y_range": 17.233333339999998,
+  "median_path_yd": 21.932642954653048,
+  "median_peak_speed": 7.650038401,
+  "attempt_reliability_time_to_5": {
+    "n": 102,
+    "rho": 0.3229584651953796,
+    "p": 0.0009306041550488359
+  },
+  "attempt_reliability_disp_1s": {
+    "n": 102,
+    "rho": 0.4545081862947588,
+    "p": 1.5975991902747705e-06
+  },
+  "years": {
+    "2023": {
+      "n": 61,
+      "median_duration_s": 4.1000000000000005,
+      "median_onset_s": 0.2,
+      "median_onset_time_to_5": 1.8,
+      "median_disp_1s": 3.2395129916221808,
+      "median_path_yd": 21.90744867392193
+    },
+    "2024": {
+      "n": 67,
+      "median_duration_s": 4.4,
+      "median_onset_s": 0.2,
+      "median_onset_time_to_5": 2.0,
+      "median_disp_1s": 2.912234727413906,
+      "median_path_yd": 22.46288952501149
+    },
+    "2025": {
+      "n": 89,
+      "median_duration_s": 4.6000000000000005,
+      "median_onset_s": 0.5,
+      "median_onset_time_to_5": 2.0,
+      "median_disp_1s": 2.879410898409646,
+      "median_path_yd": 21.733279595315793
+    }
+  },
+  "note": "PASS_RUSH_DRILL is a short curved rush from rest. Time-to-5 is an early rush clock. Late-peak share is high because clips last about 4.4 s."
+}

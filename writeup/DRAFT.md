@@ -17,7 +17,7 @@ EDGE players with at least 40 rush snaps, n=48:
 - First-second displacement vs official get-off: ρ ≈ −0.84
 - First-second displacement vs quick pressure: ρ ≈ 0.48
 
-That is the clean translation result. EDGE get-off holds in every class: 2023 ρ ≈ −0.92, 2024 ρ ≈ −0.76, 2025 ρ ≈ −0.73. DL ≥40 rush snaps, n=85: Sunday first-second displacement vs get-off is ρ ≈ −0.89 and vs pressure is ρ ≈ 0.55. Get-off holds inside EDGE (ρ ≈ −0.84, n=48) and interior (ρ ≈ −0.77, n=37). Pressure is weaker inside position, and 2025 EDGE is ρ ≈ 0.16, n=12. Combine EDGE hoop and pass-rush features do not currently beat forty, weight, and draft slot. Hoop time-to-5 is a late-finish threshold, not a first-step clock. Thomas Incoom is the only DL who reaches 5 yd/s in the first 4 seconds of the hoop drill; his trace is continuous, and the drill itself is setup plus finish.
+That is the clean translation result. EDGE get-off holds in every class: 2023 ρ ≈ −0.92, 2024 ρ ≈ −0.76, 2025 ρ ≈ −0.73. DL ≥40 rush snaps, n=85: Sunday first-second displacement vs get-off is ρ ≈ −0.89 and vs pressure is ρ ≈ 0.55. Get-off holds inside EDGE (ρ ≈ −0.84, n=48) and interior (ρ ≈ −0.77, n=37). Pressure is weaker inside position, and 2025 EDGE is ρ ≈ 0.16, n=12. Combine EDGE hoop and pass-rush features do not currently beat forty, weight, and draft slot. Hoop time-to-5 is a late-finish threshold, not a first-step clock. Thomas Incoom is the only DL who reaches 5 yd/s in the first 4 seconds of the hoop drill; his trace is continuous, and the drill itself is setup plus finish. Pass-rush time-to-5 is a real curved rush clock (median 1.9 s) and still fails EDGE, 2024, reliability, and the residual after forty.
 
 ## OL wave plant-burst is a real but unstable lead
 

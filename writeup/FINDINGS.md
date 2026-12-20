@@ -18,6 +18,8 @@ This is a judged writeup contest. There is no live numeric leaderboard to climb.
 
 Thomas Incoom is the only DL who reaches 5 yd/s in the first 4 seconds of `RUN_THE_HOOP_DRILL`. His trace is continuous. The hoop drill itself is a setup-plus-finish pattern. After burst-window features, Combine EDGE measures do **not** add reliable get-off or pressure signal beyond forty, weight, and draft slot.
 
+`PASS_RUSH_DRILL` is a short curved rush from rest. SKILL_DRILLS_DL, n=217: every clip reaches 5 yd/s, median onset time-to-5 is 1.9 s, median path is 21.9 yd, and median duration is 4.4 s. Late-peak share is 99.5% because the clips are short, not because the rush is a late finish. Time-to-5 attempt reliability is only ρ ≈ 0.32, n=102. DL ≥40, n=82: time-to-5 vs get-off ρ ≈ 0.26; vs forty ρ ≈ 0.39. After forty, weight, height, and draft, the get-off residual reverses (ρ ≈ −0.13, n=66). EDGE time-to-5 vs get-off is ρ ≈ −0.05, n=45. 2024 reverses (ρ ≈ −0.03, n=25). Do not freeze.
+
 Sunday tracking still validates inside EDGE (≥40 rush snaps, n=48):
 
 - First-second displacement vs official get-off: ρ ≈ −0.84
@@ -369,7 +371,7 @@ Sunday DL get-off is the board a scout can use today, including inside EDGE and 
 4. Keep BODY_CONTROL displacement vs pressure unfrozen. The pooled increment is interior-led and 2025 fails. Sunday translation exists and still does not create a 2025 ranking.
 5. Keep long-pull time-to-5 vs pressure unfrozen. 2025 carries the pooled hit, and sack does not follow.
 6. Keep DL short-zone displacement unfrozen. Pressure residual holds, 2023 pressure misses, the 2025 inside analogue is n=10 with a weak pressure link, and the pressure link weakens after the |z|>2 sensitivity check. Coverage EPA is a thin football-sense check (n=13). 2023–2024 traces mix one-way and return paths; 31 of 36 players mix both. Do not switch the locked 2025 INSIDE analogue after seeing outcomes.
-7. Remaining WR/TE routes, the 2025 flat-wheel clock, and DL back-pedal clocks do not create a freeze. Interior front-start early peak stays unfrozen after the 2025 miss. 2025 clips rarely reach 5 yd/s in the first 4 seconds, so that year is a different speed pattern.
+7. Remaining WR/TE routes, the 2025 flat-wheel clock, and DL back-pedal clocks do not create a freeze. Interior front-start early peak stays unfrozen after the 2025 miss. 2025 clips rarely reach 5 yd/s in the first 4 seconds, so that year is a different speed pattern. PASS_RUSH_DRILL time-to-5 is a real rush clock and still fails EDGE, 2024, reliability, and the residual after forty.
 8. Keep stopwatch baselines in the writeup. A tracking claim has to beat forty, and DL get-off is already a forty ranking.
 9. Keep Sunday DL first-second displacement as the usable get-off and pressure board. Do not treat Sunday OL displacement as a set skill.
 10. Keep CB 90 time-to-5 as the locked primary. The onset-aligned break clock explains that primary and still fails 2023 rookie and 2024 season checks. Do not switch clocks after seeing outcomes.
