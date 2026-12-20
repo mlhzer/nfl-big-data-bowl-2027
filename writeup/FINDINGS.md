@@ -354,6 +354,10 @@ WR targets ≥20: fade time-to-5 vs mean separation is ρ ≈ −0.13, n=54. 202
 
 2023 is the only class with `SKILL_DRILLS_LB` tracking. Four players appear. Drill samples are 3–4 players, except short-zone with 14 events from those same four players. Do not rank linebackers from those boards.
 
+## WR and TE run-snap availability
+
+WR and SLOT_WR regular-season snaps with missing `pass_result` are rare: 11 rows. That is too few for a ≥40 run board. TE-alignment run snaps with kinematics, n=538, belong mostly to Combine OL: 47 of 48 matched players have combine position OL. Combine TE, ≥40 run snaps, n=0. Do not rank receivers or tight ends from those run snaps.
+
 ## CB run-support companion
 
 Run snaps are regular-season coverage-position snaps with no pass result, after dropping nullified plays. Locked outcomes are tackle rate and assist rate. Coverage EPA stays the CB primary.
