@@ -50,7 +50,13 @@ The 2024 class career link is a year-2 result: 2024-season EPA ρ ≈ −0.01, n
 
 LINE / LINE_DRILL time-to-5 is more reliable (attempt ρ ≈ 0.50) and tracks career EPA at ρ ≈ −0.46, n=40. 2024 rookies show ρ ≈ −0.42, unlike the pedal clock. 2023 still misses. Unfrozen.
 
-The 90-degree break clock keeps a negative career sign in every class, including 2023 (ρ ≈ −0.43, n=12). Season splits fail: 2023 rookies reverse and 2024 rookies are near zero. Unfrozen.
+The 90-degree break clock keeps a negative career sign in every class, including 2023 (ρ ≈ −0.43, n=12). Complete cases, n=36: residual after forty, size, and draft ρ ≈ −0.45; EPA R² 0.128 → 0.328. Season splits still fail: 2023 rookies reverse and 2024 rookies are near zero. Unfrozen.
+
+## Remaining position drills
+
+Safeties do not show the CB pedal link (45-degree ρ ≈ −0.02, n=31). Remaining WR break routes do not produce a year-stable speed-drop ranking. TE block-explosion samples are too small.
+
+DL body-control first-second displacement vs pressure keeps a pooled increment after forty, weight, height, and draft (residual ρ ≈ 0.25, n=66). EDGE does not carry that link (ρ ≈ 0.08, n=44). Interior 2025 reverses (ρ ≈ −0.04, n=17). Get-off does not survive the same controls. Unfrozen.
 
 ## WR / DB screens
 
@@ -62,4 +68,4 @@ Use Sunday EDGE first-second displacement as a validated get-off and pressure tr
 
 ## Next work
 
-Keep sack rate as the OL primary and report the tackle/guard and rookie-tackle failures. Treat pass-pro time-to-2 as a 2025-season pattern only. Do not freeze the writeup.
+Keep sack rate as the OL primary and report the tackle/guard and rookie-tackle failures. Treat pass-pro time-to-2 as a 2025-season pattern only. Keep BODY_CONTROL pressure unfrozen after the EDGE and 2025 interior misses. Do not freeze the writeup.

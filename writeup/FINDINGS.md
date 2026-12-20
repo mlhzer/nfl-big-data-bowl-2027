@@ -252,13 +252,40 @@ Corners overlapping the pedal board, n=40: LINE time-to-5 vs coverage EPA ρ ≈
 
 `BACK_PEDAL_AND_90_DEGREE_BREAK_TO_BALL` time-to-5 is early (median 2.3 s). Almost every player has one attempt.
 
-Corners ≥40, n=41: time-to-5 vs coverage EPA ρ ≈ −0.44, p≈0.004, independent of forty (ρ ≈ 0.07). All three classes keep the negative sign: 2023 ρ ≈ −0.43, 2024 ρ ≈ −0.14, 2025 ρ ≈ −0.28. Sunday translation is ρ ≈ −0.31, p≈0.050.
+Corners ≥40, n=41: time-to-5 vs coverage EPA ρ ≈ −0.44, p≈0.004, independent of forty (ρ ≈ 0.07). All three classes keep the negative sign: 2023 ρ ≈ −0.43, 2024 ρ ≈ −0.14, 2025 ρ ≈ −0.28. Sunday translation is ρ ≈ −0.31, p≈0.050. Completion allowed is weaker (ρ ≈ −0.29, p≈0.066). 2023 leave-one-out keeps a negative career sign, ρ from −0.56 to −0.33.
 
-Season splits fail the freeze: 2023 rookies ρ ≈ 0.22, n=9; 2024 rookies ρ ≈ −0.04, n=17; 2025 ρ ≈ −0.28, n=11. 2025 time-to-5 IQR is 0.15 s. Do not freeze.
+Complete cases with forty, size, and draft, n=36: residual time-to-5 vs EPA ρ ≈ −0.45, p≈0.006. Adding the clock raises EPA R² from 0.128 to 0.328, time-to-5 p≈0.005. That career increment is the strongest remaining CB result.
+
+Season splits still fail the freeze: 2023 rookies ρ ≈ 0.22, n=9; 2024 rookies ρ ≈ −0.04, n=17; 2025 ρ ≈ −0.28, n=11. 2025 time-to-5 IQR is 0.15 s. Do not freeze.
+
+## Remaining CB and OL drills
+
+W_DRILL and BOX_DRILL reach 5 yd/s only after the last plant in 98% of clips, so time-to-5 is a finish clock. The locked clock is 1-second recovery burst after the last plant. Corners ≥40: W recovery vs coverage EPA ρ ≈ −0.24, n=41, p≈0.12; 2023 ρ ≈ 0.04. BOX recovery is ρ ≈ 0.04. Almost every player has one attempt.
+
+TERYL_AUSTIN_DRILL_1 recovery vs EPA is ρ ≈ −0.06, n=39. TERYL_AUSTIN_DRILL_2 recovery vs EPA is ρ ≈ 0.13, n=36.
+
+SCREEN_DRILL onset time-to-5 vs sack is ρ ≈ 0.10, n=71. 2023 is ρ ≈ −0.38; 2024 reverses to ρ ≈ 0.73, n=27. 2025 clips often skip the earlier plant. Peak screen speed tracks forty. Do not freeze.
+
+## Safeties, remaining WR routes, TE, and DL drills
+
+Safeties with ≥40 coverage pass snaps, n=31: 45-degree time-to-5 vs coverage EPA ρ ≈ −0.02; 90-degree ρ ≈ 0.09. The CB pedal clocks do not rank safeties.
+
+Remaining WR break routes use the locked stem-plant speed-drop clock vs break separation. Dagger ρ ≈ −0.13, n=62; post-corner speed-drop median is 0.06, so the detector does not find a plant; speed-out ρ ≈ 0.13, n=42; slot strike ρ ≈ 0.07; slot sail ρ ≈ 0.02; red-zone fade ρ ≈ −0.21. Go-route peak vs mean separation is ρ ≈ −0.11, n=53. None of these clear a year holdout.
+
+TE `BLOCK_EXPLOSION` is a short clip (median 5.0 s, median peak 2.2 yd/s). TE pass-block snaps with pressure flags are too rare for a ≥40 ranking. Targets ≥20, n=16: first-second displacement vs mean separation ρ ≈ −0.58. Year cells are n≤6. Do not rank TEs from that sample.
+
+DL ≥40 rush snaps, n=81:
+
+- `BODY_CONTROL_DRILL` first-second displacement vs get-off ρ ≈ −0.29; vs pressure ρ ≈ 0.31. Peak speed tracks forty (ρ ≈ −0.77). After forty, weight, height, and draft, displacement vs get-off residual is ρ ≈ −0.07. Displacement vs pressure residual is ρ ≈ 0.25, p≈0.039, R² 0.328 → 0.388. EDGE displacement vs pressure is ρ ≈ 0.08, n=44. Interior is ρ ≈ 0.35, n=37; interior residual ρ ≈ 0.41, n=31. Interior years: 2023 ρ ≈ 0.23 n=9; 2024 ρ ≈ 0.74 n=11; 2025 ρ ≈ −0.04 n=17. Pooled 2025 pressure is ρ ≈ 0.13. Almost every player has one attempt.
+- `RUN_AND_CLUB_DRILL` displacement vs get-off ρ ≈ −0.31. Residual after controls is ρ ≈ 0.06. Interior displacement vs get-off reverses (ρ ≈ 0.20).
+- `FOUR_BAG_AGILITY_DRILL` peak speed tracks forty (ρ ≈ −0.76). Peak vs get-off residual reverses to ρ ≈ 0.25.
+
+Do not freeze a remaining DL clock.
 
 ## Next work
 
 1. Keep reporting the pooled OL career and rookie sack links, and state that tackle rookies do not carry that ranking.
 2. Keep pass-pro time-to-2 unfrozen. Do not use PASS_RUSH_DROP brake while attempt reliability is zero.
 3. Treat the 2024 CB career link as year-2. Do not rescue 2023 with a different clock.
-4. Freeze the writeup only after a holdout that survives year, detector, leave-one-player, position, and football-sense checks.
+4. Keep BODY_CONTROL displacement vs pressure unfrozen. The pooled increment is interior-led and 2025 fails.
+5. Freeze the writeup only after a holdout that survives year, detector, leave-one-player, position, and football-sense checks.
