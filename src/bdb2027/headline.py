@@ -93,6 +93,52 @@ def pair(df, a, b, min_n=8):
     return {"n": int(len(d)), "rho": float(rho), "p": float(p)}
 
 
+def ols_resid(y, X):
+    y = np.asarray(y, dtype=float)
+    X = np.asarray(X, dtype=float)
+    if X.ndim == 1:
+        X = X[:, None]
+    design = np.column_stack([np.ones(len(y)), X])
+    beta, *_ = np.linalg.lstsq(design, y, rcond=None)
+    return y - design @ beta
+
+
+def residual_pair(df, feat, y, controls, min_n=15):
+    cols = [feat, y, *controls]
+    d = df[cols].apply(num).dropna()
+    if len(d) < min_n or d[feat].nunique() < 3 or d[y].nunique() < 3:
+        return {"n": int(len(d)), "rho": None, "p": None}
+    rx = ols_resid(d[feat].to_numpy(), d[controls].to_numpy())
+    ry = ols_resid(d[y].to_numpy(), d[controls].to_numpy())
+    rho, p = spearmanr(rx, ry)
+    return {"n": int(len(d)), "rho": float(rho), "p": float(p)}
+
+
+def leftover_names(df, n=2):
+    rows = []
+    for edge_flag, role in ((1, "EDGE"), (0, "Interior")):
+        g = df[df.edge == edge_flag].copy()
+        if g.empty:
+            continue
+        med = float(g.forty.median())
+        hidden = g[(g.forty > med) & (g.get_off_resid < 0)].sort_values("get_off_resid")
+        slow = g[(g.forty < med) & (g.get_off_resid > 0)].sort_values("get_off_resid", ascending=False)
+        for kind, board in (("leftover-fast", hidden), ("leftover-slow", slow)):
+            for _, row in board.head(n).iterrows():
+                rows.append(
+                    {
+                        "display_name": str(row.display_name),
+                        "role": role,
+                        "kind": kind,
+                        "forty": round(float(row.forty), 2),
+                        "mean_get_off": round(float(row.mean_get_off), 3),
+                        "sunday_disp": round(float(row.sunday_disp), 2),
+                        "get_off_resid": round(float(row.get_off_resid), 3),
+                    }
+                )
+    return rows
+
+
 def as_bool(s: pd.Series) -> pd.Series:
     if s.dtype == bool:
         return s.fillna(False)
@@ -309,4 +355,26 @@ def recompute() -> dict:
         report["sunday_edge_years_get_off"] = {
             str(int(y)): pair(g, "sunday_disp", "mean_get_off", min_n=6) for y, g in edge.groupby("draft_year")
         }
+        complete = dl40.dropna(subset=["sunday_disp", "mean_get_off", "forty"]).copy()
+        complete["forty"] = num(complete["forty"])
+        complete["sunday_disp"] = num(complete["sunday_disp"])
+        complete["mean_get_off"] = num(complete["mean_get_off"])
+        complete["edge"] = complete.nfl_position.isin(EDGE).astype(int)
+        complete["get_off_resid"] = np.nan
+        for edge_flag, g in complete.groupby("edge"):
+            if len(g) < 8:
+                continue
+            complete.loc[g.index, "get_off_resid"] = ols_resid(g["mean_get_off"], g[["forty"]])
+        report["dl_complete_forty_n"] = int(len(complete))
+        report["sunday_leftover_get_off_after_forty"] = residual_pair(
+            complete, "sunday_disp", "mean_get_off", ["forty"]
+        )
+        report["sunday_leftover_get_off_after_forty_pos"] = residual_pair(
+            complete, "sunday_disp", "mean_get_off", ["forty", "edge"]
+        )
+        report["sunday_leftover_years"] = {
+            str(int(y)): residual_pair(g, "sunday_disp", "mean_get_off", ["forty", "edge"], min_n=10)
+            for y, g in complete.groupby("draft_year")
+        }
+        report["sunday_leftover_names"] = leftover_names(complete.dropna(subset=["get_off_resid"]))
     return report

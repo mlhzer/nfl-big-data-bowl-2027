@@ -2,6 +2,7 @@
 
 - Competition entered: yes (`mlhzer`)
 - Kaggle writeup submitted: no
+- Kaggle writeup draft: saved, Ready to Submit, cover image uploaded
 - Competition writeup: `writeup/WRITEUP.md` — match the clock to the drill, 8 figures, 1 named leftover table, under 2,000 words
 - Public notebook: https://www.kaggle.com/code/mlhzer/nfl-big-data-bowl-2027-public-notebook
 - GitHub: https://github.com/mlhzer/nfl-big-data-bowl-2027

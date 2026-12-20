@@ -54,5 +54,9 @@ outputs/kaggle_kernel_v4/
 outputs/kaggle_kernel_v5/
 outputs/kaggle_kernel_v6/
 outputs/kaggle_kernel_v7/
+outputs/kaggle_kernel_v8/
+outputs/kaggle_kernel_v9/
+outputs/writeup_card.b64
+outputs/writeup_card_chunks/
 outputs/post_corner_holdouts.json
 outputs/ol_run_board.json

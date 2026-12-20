@@ -149,69 +149,87 @@ def main() -> None:
     fig, axes = plt.subplots(1, 2, figsize=(11.2, 4.8))
     rho = report["disp_get_off_after_forty_pos"]["rho"]
     n = report["disp_get_off_after_forty_pos"]["n"]
-    axes[0].scatter(
-        complete.disp_resid_pos,
-        complete.get_off_resid_pos,
-        s=38,
-        c="#0B3D5C",
-        alpha=0.85,
-        linewidths=0,
-    )
+    colors = {"EDGE": "#0B3D5C", "INTERIOR": "#C45C26"}
+    for label, mask in (("EDGE", complete.edge == 1), ("INTERIOR", complete.edge == 0)):
+        g = complete[mask]
+        axes[0].scatter(
+            g.disp_resid_pos,
+            g.get_off_resid_pos,
+            s=42,
+            c=colors[label],
+            alpha=0.88,
+            linewidths=0,
+            label=label,
+        )
     axes[0].axhline(0, color="0.7", lw=0.8)
     axes[0].axvline(0, color="0.7", lw=0.8)
     axes[0].set_title(f"Sunday tracking still ranks leftover get-off\nSpearman ρ = {rho:.2f}, n = {n}")
     axes[0].set_xlabel("Displacement residual after forty and position (yd)")
     axes[0].set_ylabel("Get-off residual after forty and position (s)")
-    named_left = [
-        "Isaiah McGuire",
-        "Tyrus Wheat",
-        "Zeek Biggers",
-        "Byron Murphy",
-    ]
+    axes[0].legend(frameon=False, loc="upper right")
+    axes[0].set_xlim(float(complete.disp_resid_pos.min()) - 0.04, float(complete.disp_resid_pos.max()) + 0.10)
+    named_left = {
+        "Isaiah McGuire": "McGuire",
+        "Tyrus Wheat": "Wheat",
+        "Zeek Biggers": "Biggers",
+        "Byron Murphy": "Murphy",
+    }
     offsets = {
-        "Isaiah McGuire": (6, -12),
-        "Tyrus Wheat": (6, 6),
-        "Zeek Biggers": (6, -12),
-        "Byron Murphy": (6, 6),
+        "Isaiah McGuire": (-58, -14),
+        "Tyrus Wheat": (6, 8),
+        "Zeek Biggers": (8, -16),
+        "Byron Murphy": (8, 8),
     }
     for _, row in complete[complete.display_name.isin(named_left)].iterrows():
         name = str(row.display_name)
         axes[0].annotate(
-            name,
+            named_left[name],
             (row.disp_resid_pos, row.get_off_resid_pos),
             fontsize=8,
             xytext=offsets.get(name, (4, 4)),
             textcoords="offset points",
         )
 
-    colors = {"EDGE": "#0B3D5C", "INTERIOR": "#C45C26"}
     for label, mask in (("EDGE", complete.edge == 1), ("INTERIOR", complete.edge == 0)):
         g = complete[mask]
         axes[1].scatter(
             g.forty,
             g.get_off_resid,
-            s=38,
+            s=42,
             c=colors[label],
-            alpha=0.85,
+            alpha=0.88,
             linewidths=0,
             label=label,
         )
     axes[1].axhline(0, color="0.7", lw=0.8)
     axes[1].set_title("Get-off leftovers, ranked inside position")
     axes[1].set_xlabel("Official forty (s)")
-    axes[1].set_ylabel("Get-off residual after forty, within the DL board (s)")
-    axes[1].legend(frameon=False)
+    axes[1].set_ylabel("Get-off residual after forty (s)")
+    axes[1].legend(frameon=False, loc="upper right")
     named = []
     for group in ("EDGE", "INTERIOR"):
         named.extend(report[group]["hidden_get_off_slow_forty"][:1])
         named.extend(report[group]["fast_forty_slow_get_off"][:1])
+    last = {
+        "Isaiah McGuire": "McGuire",
+        "Tyrus Wheat": "Wheat",
+        "Zeek Biggers": "Biggers",
+        "Byron Murphy": "Murphy",
+    }
+    right_offsets = {
+        "Isaiah McGuire": (6, -12),
+        "Tyrus Wheat": (6, 8),
+        "Zeek Biggers": (6, -12),
+        "Byron Murphy": (6, 8),
+    }
     names = {row["display_name"] for row in named}
     for _, row in complete[complete.display_name.isin(names)].iterrows():
+        name = str(row.display_name)
         axes[1].annotate(
-            str(row.display_name),
+            last.get(name, name),
             (row.forty, row.get_off_resid),
             fontsize=8,
-            xytext=(4, 4),
+            xytext=right_offsets.get(name, (4, 4)),
             textcoords="offset points",
         )
     fig.tight_layout()

@@ -64,8 +64,19 @@ def main() -> None:
             "Combine hoop time-to-5",
         ),
     ]
+    colors = {1: "#0B3D5C", 0: "#C45C26"}
     for ax, df, x, rec, title in panels:
-        ax.scatter(df[x], df.get_off_resid, s=36, c="#0B3D5C", alpha=0.85, linewidths=0)
+        for edge_flag, label in ((1, "EDGE"), (0, "INTERIOR")):
+            g = df[df.edge == edge_flag]
+            ax.scatter(
+                g[x],
+                g.get_off_resid,
+                s=36,
+                c=colors[edge_flag],
+                alpha=0.85,
+                linewidths=0,
+                label=label if ax is axes[0] else None,
+            )
         ax.axhline(0, color="0.7", lw=0.8)
         rho = rec["rho"]
         n = rec["n"]
@@ -83,6 +94,7 @@ def main() -> None:
                     textcoords="offset points",
                 )
     axes[0].set_ylabel("Get-off residual after forty and position (s)")
+    axes[0].legend(frameon=False, loc="upper right")
     fig.suptitle("Sunday tracking recovers leftover get-off; locked Combine clocks do not", y=1.03)
     fig.tight_layout()
     fig.savefig(FIG / "combine_leftover_get_off.png", dpi=180, bbox_inches="tight")
