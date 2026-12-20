@@ -214,7 +214,9 @@ OL ≥40, n=73:
 - Time-to-2 vs sack ρ ≈ −0.23, p≈0.048. All three classes keep the negative sign: 2023 ρ ≈ −0.15, 2024 ρ ≈ −0.28, 2025 ρ ≈ −0.32. Time-to-2 is independent of start speed (ρ ≈ 0.01) and of wave burst (ρ ≈ −0.11).
 - Brake drop vs pressure ρ ≈ 0.28, but 2025 is near zero.
 
-Time-to-2 has the same “slower clock, fewer sacks” shape as the CB pedal clock, and 2025 does not clear p=0.05. 2023 time-to-2 IQR is 0.40 s versus 1.15–1.20 s later. One attempt means no reliability check. Do not freeze.
+Time-to-2 has the same “slower clock, fewer sacks” shape as the CB pedal clock, and 2025 does not clear p=0.05. 2023 time-to-2 IQR is 0.40 s versus 1.15–1.20 s later. One attempt means no reliability check.
+
+Rookie-season outcomes weaken the career clock. Rookie OL, n=61: time-to-2 vs sack ρ ≈ −0.13, p≈0.33. 2023 rookies reverse (ρ ≈ +0.10). Rookie tackles are ρ ≈ 0.01, n=24. Same NFL season 2025, n=62: ρ ≈ −0.36, p≈0.004, with every class negative. That 2025-season link is not a rookie ranking. Do not freeze.
 
 ## PASS_RUSH_DROP clocks
 
