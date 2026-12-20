@@ -188,8 +188,16 @@ Sunday translation for the 2024 class is already negative in 2024 (time-to-5 vs 
 
 Do not freeze. CB time-to-5 stays unfrozen.
 
+## Follow-up holdout diagnosis
+
+2023 OL rookies, n=18: burst vs pressure ρ ≈ +0.02, burst vs sack ρ ≈ −0.32. Guards keep the sack sign (ρ ≈ −0.42, n=10) and miss pressure (ρ ≈ +0.18). Tackles miss both (n=6). Pressure IQR is 0.034, so the miss is not a collapsed outcome scale.
+
+2024 CB rookies: EPA IQR is 0.098 in 2024 and 0.244 in 2025. Outside corners only, 2024 season ρ ≈ −0.26, n=12; 2025 season ρ ≈ −0.65, n=11. Dropping slot corners does not create a 2024 EPA holdout. Speed at 2.0 s also misses 2024 EPA (ρ ≈ −0.05, n=17) and holds in 2025 (ρ ≈ 0.65).
+
+2023 CB clocks fail every variant against career EPA: first attempt ρ ≈ −0.03, second ρ ≈ −0.20, mean ρ ≈ −0.06, min ρ ≈ +0.08, max ρ ≈ −0.24, speed-at-2 s ρ ≈ −0.03. Speed at 2.0 s is also unreliable in 2023 (attempt ρ ≈ −0.30; median absdiff 0.48 yd/s versus mean-speed IQR 0.22). 2024 and 2025 speed reliability stays above 0.67.
+
 ## Next work
 
 1. Keep sack rate as the OL primary. Use pressure and multi-season rates as robustness, including the 2023 rookie pressure miss and the surviving 2024 tackle miss.
-2. Treat the 2024 CB career link as year-2 until a rookie-season EPA check survives.
+2. Treat the 2024 CB career link as year-2. Do not rescue 2023 with a different clock.
 3. Freeze the writeup only after a holdout that survives year, detector, leave-one-player, and football-sense checks.
