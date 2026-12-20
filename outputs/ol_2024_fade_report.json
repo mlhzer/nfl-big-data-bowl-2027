@@ -1,0 +1,359 @@
+{
+  "n_2024_class_wave": 46,
+  "n_both_seasons_40": 15,
+  "burst_sack_2024": {
+    "n": 21,
+    "rho": -0.4324675324675325,
+    "p": 0.05022991747689417
+  },
+  "burst_sack_2025": {
+    "n": 20,
+    "rho": -0.12481203007518797,
+    "p": 0.6000744184144978
+  },
+  "burst_sack_2025_same_players": {
+    "n": 15,
+    "rho": -0.024999999999999998,
+    "p": 0.9295289708192378
+  },
+  "burst_sack_2024_same_players": {
+    "n": 15,
+    "rho": -0.38214285714285706,
+    "p": 0.15982362998696723
+  },
+  "outcome_stability_sack": {
+    "n": 15,
+    "rho": -0.049999999999999996,
+    "p": 0.859540943467457
+  },
+  "outcome_stability_pressure": {
+    "n": 15,
+    "rho": 0.35,
+    "p": 0.2009453508162933
+  },
+  "by_position_2025": {
+    "C": {
+      "n": 3,
+      "rho": null,
+      "p": null
+    },
+    "G": {
+      "n": 5,
+      "rho": null,
+      "p": null
+    },
+    "T": {
+      "n": 12,
+      "rho": 0.06993006993006995,
+      "p": 0.8290236405313092
+    }
+  },
+  "loo_2025": [
+    {
+      "n": 19,
+      "rho": -0.10701754385964912,
+      "p": 0.6627888858333019,
+      "dropped": "Kingsley Suamataia"
+    },
+    {
+      "n": 19,
+      "rho": -0.11929824561403508,
+      "p": 0.6266484588490692,
+      "dropped": "Mason McCormick"
+    },
+    {
+      "n": 19,
+      "rho": -0.13684210526315788,
+      "p": 0.5764173798364026,
+      "dropped": "Cooper Beebe"
+    },
+    {
+      "n": 19,
+      "rho": -0.1824561403508772,
+      "p": 0.4546861307191131,
+      "dropped": "Taliese Fuaga"
+    },
+    {
+      "n": 19,
+      "rho": -0.13157894736842105,
+      "p": 0.5913047122717006,
+      "dropped": "Tanor Bortolini"
+    },
+    {
+      "n": 19,
+      "rho": -0.19824561403508772,
+      "p": 0.41587984219447305,
+      "dropped": "Roger Rosengarten"
+    },
+    {
+      "n": 19,
+      "rho": -0.07894736842105264,
+      "p": 0.7480109342989422,
+      "dropped": "Walter Rouse"
+    },
+    {
+      "n": 19,
+      "rho": -0.15438596491228068,
+      "p": 0.5279958428489308,
+      "dropped": "Christian Mahogany"
+    },
+    {
+      "n": 19,
+      "rho": -0.12631578947368421,
+      "p": 0.6063502472896752,
+      "dropped": "Tyler Guyton"
+    },
+    {
+      "n": 19,
+      "rho": -0.08596491228070174,
+      "p": 0.7263970439793996,
+      "dropped": "Nathan Thomas"
+    },
+    {
+      "n": 19,
+      "rho": -0.19824561403508772,
+      "p": 0.41587984219447305,
+      "dropped": "Joe Alt"
+    },
+    {
+      "n": 19,
+      "rho": -0.12982456140350876,
+      "p": 0.5963025541504444,
+      "dropped": "Troy Fautanu"
+    },
+    {
+      "n": 19,
+      "rho": -0.057894736842105256,
+      "p": 0.8138813182743414,
+      "dropped": "Dominick Puni"
+    },
+    {
+      "n": 19,
+      "rho": 0.005263157894736842,
+      "p": 0.9829392613354335,
+      "dropped": "Zach Frazier"
+    },
+    {
+      "n": 19,
+      "rho": -0.11754385964912278,
+      "p": 0.631764158507994,
+      "dropped": "Patrick Paul"
+    },
+    {
+      "n": 19,
+      "rho": -0.1719298245614035,
+      "p": 0.48154775820598616,
+      "dropped": "Blake Fisher"
+    },
+    {
+      "n": 19,
+      "rho": -0.08596491228070174,
+      "p": 0.7263970439793996,
+      "dropped": "K.T. Leveston"
+    },
+    {
+      "n": 19,
+      "rho": -0.11228070175438597,
+      "p": 0.6472068934597524,
+      "dropped": "J.C. Latham"
+    },
+    {
+      "n": 19,
+      "rho": -0.06140350877192983,
+      "p": 0.8028068323384662,
+      "dropped": "Delmar Glaze"
+    },
+    {
+      "n": 19,
+      "rho": -0.23859649122807017,
+      "p": 0.3252545411782848,
+      "dropped": "Jackson Powers-Johnson"
+    }
+  ],
+  "loo_2025_range": [
+    -0.23859649122807017,
+    0.005263157894736842
+  ],
+  "board": [
+    {
+      "display_name": "Nathan Thomas",
+      "nfl_position": "T",
+      "burst_1s": 3.04,
+      "snaps_2024": NaN,
+      "sack_2024": NaN,
+      "snaps_2025": 202.0,
+      "sack_2025": 0.012376237623762377
+    },
+    {
+      "display_name": "Blake Fisher",
+      "nfl_position": "T",
+      "burst_1s": 3.083333334,
+      "snaps_2024": 209.0,
+      "sack_2024": 0.011961722488038277,
+      "snaps_2025": 69.0,
+      "sack_2025": 0.007246376811594203
+    },
+    {
+      "display_name": "Joe Alt",
+      "nfl_position": "T",
+      "burst_1s": 3.243333334,
+      "snaps_2024": 555.0,
+      "sack_2024": 0.010810810810810811,
+      "snaps_2025": 185.0,
+      "sack_2025": 0.005405405405405406
+    },
+    {
+      "display_name": "K.T. Leveston",
+      "nfl_position": "T",
+      "burst_1s": 3.283333333,
+      "snaps_2024": NaN,
+      "sack_2024": NaN,
+      "snaps_2025": 387.0,
+      "sack_2025": 0.012919896640826873
+    },
+    {
+      "display_name": "Mason McCormick",
+      "nfl_position": "G",
+      "burst_1s": 3.406666666,
+      "snaps_2024": 494.0,
+      "sack_2024": 0.010121457489878543,
+      "snaps_2025": 590.0,
+      "sack_2025": 0.009322033898305085
+    },
+    {
+      "display_name": "Walter Rouse",
+      "nfl_position": "T",
+      "burst_1s": 3.426666667,
+      "snaps_2024": NaN,
+      "sack_2024": NaN,
+      "snaps_2025": 61.0,
+      "sack_2025": 0.01639344262295082
+    },
+    {
+      "display_name": "Delmar Glaze",
+      "nfl_position": "T",
+      "burst_1s": 3.463333333,
+      "snaps_2024": 616.0,
+      "sack_2024": 0.007305194805194805,
+      "snaps_2025": 598.0,
+      "sack_2025": 0.020903010033444816
+    },
+    {
+      "display_name": "J.C. Latham",
+      "nfl_position": "T",
+      "burst_1s": 3.4966666670000004,
+      "snaps_2024": 608.0,
+      "sack_2024": 0.023026315789473683,
+      "snaps_2025": 477.0,
+      "sack_2025": 0.008385744234800839
+    },
+    {
+      "display_name": "Patrick Paul",
+      "nfl_position": "T",
+      "burst_1s": 3.533333333,
+      "snaps_2024": 206.0,
+      "sack_2024": 0.021844660194174758,
+      "snaps_2025": 527.0,
+      "sack_2025": 0.006641366223908918
+    },
+    {
+      "display_name": "Kingsley Suamataia",
+      "nfl_position": "G",
+      "burst_1s": 3.676666667,
+      "snaps_2024": 118.0,
+      "sack_2024": 0.03389830508474576,
+      "snaps_2025": 670.0,
+      "sack_2025": 0.0052238805970149255
+    },
+    {
+      "display_name": "Tanor Bortolini",
+      "nfl_position": "C",
+      "burst_1s": 3.7,
+      "snaps_2024": 198.0,
+      "sack_2024": 0.007575757575757576,
+      "snaps_2025": 524.0,
+      "sack_2025": 0.0019083969465648854
+    },
+    {
+      "display_name": "Troy Fautanu",
+      "nfl_position": "T",
+      "burst_1s": 3.716666666,
+      "snaps_2024": 25.0,
+      "sack_2024": 0.0,
+      "snaps_2025": 590.0,
+      "sack_2025": 0.006779661016949152
+    },
+    {
+      "display_name": "Christian Mahogany",
+      "nfl_position": "G",
+      "burst_1s": 3.72,
+      "snaps_2024": 34.0,
+      "sack_2024": 0.0,
+      "snaps_2025": 390.0,
+      "sack_2025": 0.010256410256410256
+    },
+    {
+      "display_name": "Taliese Fuaga",
+      "nfl_position": "T",
+      "burst_1s": 3.726666667,
+      "snaps_2024": 610.0,
+      "sack_2024": 0.010655737704918032,
+      "snaps_2025": 491.0,
+      "sack_2025": 0.013238289205702648
+    },
+    {
+      "display_name": "Tyler Guyton",
+      "nfl_position": "T",
+      "burst_1s": 3.84,
+      "snaps_2024": 396.0,
+      "sack_2024": 0.015151515151515152,
+      "snaps_2025": 382.0,
+      "sack_2025": 0.007853403141361256
+    },
+    {
+      "display_name": "Dominick Puni",
+      "nfl_position": "G",
+      "burst_1s": 4.323333334,
+      "snaps_2024": 609.0,
+      "sack_2024": 0.003284072249589491,
+      "snaps_2025": 622.0,
+      "sack_2025": 0.00482315112540193
+    },
+    {
+      "display_name": "Jackson Powers-Johnson",
+      "nfl_position": "G",
+      "burst_1s": 4.693333334,
+      "snaps_2024": 588.0,
+      "sack_2024": 0.005952380952380952,
+      "snaps_2025": 195.0,
+      "sack_2025": 0.017948717948717947
+    },
+    {
+      "display_name": "Cooper Beebe",
+      "nfl_position": "C",
+      "burst_1s": 4.696666667000001,
+      "snaps_2024": 630.0,
+      "sack_2024": 0.004761904761904762,
+      "snaps_2025": 440.0,
+      "sack_2025": 0.00909090909090909
+    },
+    {
+      "display_name": "Roger Rosengarten",
+      "nfl_position": "T",
+      "burst_1s": 4.7933333330000005,
+      "snaps_2024": 454.0,
+      "sack_2024": 0.02092511013215859,
+      "snaps_2025": 508.0,
+      "sack_2025": 0.012795275590551181
+    },
+    {
+      "display_name": "Zach Frazier",
+      "nfl_position": "C",
+      "burst_1s": 5.206666667,
+      "snaps_2024": 516.0,
+      "sack_2024": 0.006782945736434108,
+      "snaps_2025": 590.0,
+      "sack_2025": 0.003389830508474576
+    }
+  ]
+}

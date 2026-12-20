@@ -156,10 +156,12 @@ Rookie-season outcomes only, n=61: burst vs sack ρ ≈ −0.36, p≈0.005. All 
 
 Same NFL season 2025, all draft classes with ≥40 snaps, n=62: ρ ≈ −0.31, p≈0.014. Inside that season the 2024 class fades to ρ ≈ −0.12, n=20.
 
-The 2023 class keeps about ρ ≈ −0.32 in 2023, 2024, and 2025. The 2025 rookie holdout is still ρ ≈ −0.29, p≈0.19, n=22. Do not freeze. CB time-to-5 stays unfrozen.
+The 2023 class keeps about ρ ≈ −0.32 in 2023, 2024, and 2025. The 2025 rookie holdout is still ρ ≈ −0.29, p≈0.19, n=22.
+
+The 2024-class fade is an outcome-stability problem. Among 2024 OL with ≥40 snaps in both seasons, n=15, 2024 sack rate vs 2025 sack rate is ρ ≈ −0.05. The same players keep a 2024 burst-sack link of ρ ≈ −0.38 and a 2025 link of ρ ≈ −0.02. Pressure fades less: 2024 class burst vs pressure is ρ ≈ −0.51 in 2024 and ρ ≈ −0.26 in 2025. Do not freeze. CB time-to-5 stays unfrozen.
 
 ## Next work
 
-1. Keep OL burst vs sack as the lead, now with rookie-season and 2025-season support.
+1. Prefer pressure or multi-season rates over one-season sack rate when the outcome itself is unstable.
 2. Do not treat CB time-to-5 as frozen while 2023 remains near zero.
 3. Freeze the writeup only after a holdout that survives year, detector, leave-one-player, and football-sense checks.
