@@ -27,7 +27,8 @@ import sys
 import json
 
 HERE = Path('.').resolve()
-candidates = [HERE / 'src', HERE.parent / 'src', Path('/kaggle/working/src')]
+ROOT = HERE.parent if HERE.name == 'notebooks' else HERE
+candidates = [ROOT / 'src', HERE / 'src', HERE.parent / 'src', Path('/kaggle/working/src')]
 src = next((p for p in candidates if (p / 'bdb2027' / 'headline.py').exists()), None)
 if src is None:
     raise FileNotFoundError('bdb2027.headline is missing; rerun the write cell')
@@ -79,10 +80,12 @@ Deadline: 6 January 2027, 23:59 UTC. This is a judged writeup contest, not a liv
             ),
             code(
                 "from pathlib import Path\n"
-                "Path('src/bdb2027').mkdir(parents=True, exist_ok=True)\n"
-                "Path('src/bdb2027/__init__.py').write_text('', encoding='utf-8')\n"
+                "HERE = Path('.').resolve()\n"
+                "ROOT = HERE.parent if HERE.name == 'notebooks' else HERE\n"
+                "Path(ROOT / 'src/bdb2027').mkdir(parents=True, exist_ok=True)\n"
+                "(ROOT / 'src/bdb2027/__init__.py').write_text('', encoding='utf-8')\n"
                 "HEADLINE = " + repr(HEADLINE) + "\n"
-                "Path('src/bdb2027/headline.py').write_text(HEADLINE, encoding='utf-8')"
+                "(ROOT / 'src/bdb2027/headline.py').write_text(HEADLINE, encoding='utf-8')"
             ),
             code(bootstrap),
             md(
@@ -104,7 +107,7 @@ CB 90-degree time-to-5 keeps a negative career EPA sign, including 2023. Every e
 
 CB 45-degree time-to-5 is straight-stem acceleration. The named transition happens about 2 seconds later, and the later break clocks do not rank coverage EPA. LINE time-to-5 is the same stem-acceleration family.
 
-Pass-pro time-to-2 waits for a later shuffle cycle in 62% of events. BODY_CONTROL and FOUR_BAG peaks are late finishes. Long-pull time-to-5 is finish acceleration after the pull turn.
+Pass-pro time-to-2 waits for a later shuffle cycle in 62% of events. BODY_CONTROL and FOUR_BAG peaks are late finishes. Long-pull time-to-5 is finish acceleration after the pull turn. Short-zone first-second displacement is the opening drop from rest. 2023–2024 traces mix one-way and return paths. Interior front-start 2025 clips rarely reach 5 yd/s in the first 4 seconds.
 
 The official forty already ranks DL get-off. OL forty vs sack is weaker and 2024 reverses. CB forty does not rank coverage EPA."""
             ),

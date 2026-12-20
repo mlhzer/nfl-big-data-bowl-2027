@@ -60,13 +60,15 @@ Onset-aligned football sense: every event reaches 5 yd/s after the 1.0-yard y-br
 
 Safeties do not show the CB pedal link (45-degree ρ ≈ −0.02, n=31). Remaining WR break routes do not produce a year-stable speed-drop ranking. TE block-explosion samples are too small.
 
+Interior front-start wave early 4-second peak vs pressure is ρ ≈ 0.52, n=36, and fails 2025 (ρ ≈ −0.15, n=11). Football sense: 2023–2024 clips usually reach 5 yd/s in the first 4 seconds; 2025 clips usually do not, and time-to-5 becomes a late finish. Unfrozen.
+
 DL body-control first-second displacement vs pressure keeps a pooled increment after forty, weight, height, and draft (residual ρ ≈ 0.25, n=66). 99% of clips peak in the last 2 seconds, and median time-to-5 is 3.2 s, so the locked clock is early controlled movement before a late finish. EDGE does not carry that link (ρ ≈ 0.08, n=44). Interior 2025 reverses (ρ ≈ −0.04, n=17). Get-off does not survive the same controls. Combine displacement vs Sunday first-second rush displacement is ρ ≈ 0.32, n=81. Translation is not a 2025 ranking. Unfrozen.
 
 Long-pull time-to-5 vs pressure is ρ ≈ −0.29, n=60, with a negative sign in every class. Every clip peaks in the last 2 seconds, and time-to-5 arrives a median 1.6 s after the pull-turn speed minimum, so the clock is finish acceleration after the pull. 2025 carries the hit, and sack is near zero. Unfrozen.
 
 WR gauntlet peak speed repeats across attempts and still does not rank separation. Over-shoulder, TE routes, remaining post-corner and speed-out analogues, DB gauntlet, and DL back-pedal clocks do not survive year or sample checks. The 2025 flat-wheel recovery clock is n=11 and does not rank get-off or pressure. Short-zone first-second displacement vs DL coverage EPA is ρ ≈ −0.47, n=13. That sample is too thin to freeze.
 
-DL short-zone first-second displacement vs pressure keeps a residual ρ ≈ 0.52, n=24, and translates to Sunday displacement at ρ ≈ 0.52, n=29. Attempt reliability is only ρ ≈ 0.38. Three clips start already sprinting. A gather-aligned repair keeps get-off ρ ≈ −0.51 and pressure ρ ≈ 0.39. 2023 pressure misses. The locked 2025 inside analogue is n=10, get-off ρ ≈ −0.42, pressure ρ ≈ 0.24. Byron Young is low-displacement and still high-pressure. Removing three |z|>2 players after seeing the board drops the pressure link to ρ ≈ 0.29. Unfrozen.
+DL short-zone first-second displacement vs pressure keeps a residual ρ ≈ 0.52, n=24, and translates to Sunday displacement at ρ ≈ 0.52, n=29. Attempt reliability is only ρ ≈ 0.38. Three clips start already sprinting. A gather-aligned repair keeps get-off ρ ≈ −0.51 and pressure ρ ≈ 0.39. 2023 pressure misses. Football sense: the locked clock is the opening drop from rest. 2023–2024 traces then mix one-way and return paths, and 31 of 36 players mix both. The locked 2025 inside analogue always returns; 2025 forward is one-way. Do not switch that analogue after seeing the holdout. The locked 2025 inside analogue is n=10, get-off ρ ≈ −0.42, pressure ρ ≈ 0.24. Byron Young is low-displacement and still high-pressure. Removing three |z|>2 players after seeing the board drops the pressure link to ρ ≈ 0.29. Unfrozen.
 
 ## WR / DB screens
 

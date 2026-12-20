@@ -1,0 +1,62 @@
+{
+  "n_events": 112,
+  "n_players": 112,
+  "median_duration_s": 11.55,
+  "median_start_speed": 0.2973523565,
+  "median_onset_s": 0.4,
+  "median_onset_time_to_5": 3.4000000000000004,
+  "median_clip_time_to_5": 3.8500000000000005,
+  "share_late_peak": 1.0,
+  "share_t5_in_last_2s": 0.3482142857142857,
+  "median_n_plants": 3.0,
+  "median_first_plant_s": 2.5,
+  "share_t5_before_first_plant": 0.13392857142857142,
+  "share_hit5_first_4s": 0.5267857142857143,
+  "median_peak_first_4s": 5.048204899,
+  "share_duration_lt_10": 0.26785714285714285,
+  "median_x_range": 10.779355369999998,
+  "median_y_range": 16.552836609999996,
+  "median_peak_speed": 7.7402958425,
+  "years": {
+    "2023": {
+      "n": 32,
+      "median_duration_s": 11.650000000000002,
+      "median_onset_time_to_5": 2.9000000000000004,
+      "median_clip_time_to_5": 3.6500000000000004,
+      "share_t5_in_last_2s": 0.125,
+      "median_n_plants": 3.0,
+      "median_first_plant_s": 2.6,
+      "share_t5_before_first_plant": 0.03125,
+      "share_hit5_first_4s": 0.71875,
+      "median_peak_first_4s": 5.506666667,
+      "share_duration_lt_10": 0.03125
+    },
+    "2024": {
+      "n": 36,
+      "median_duration_s": 13.100000000000001,
+      "median_onset_time_to_5": 3.0,
+      "median_clip_time_to_5": 3.4000000000000004,
+      "share_t5_in_last_2s": 0.0,
+      "median_n_plants": 3.0,
+      "median_first_plant_s": 2.8000000000000003,
+      "share_t5_before_first_plant": 0.3333333333333333,
+      "share_hit5_first_4s": 0.8333333333333334,
+      "median_peak_first_4s": 5.8083333335,
+      "share_duration_lt_10": 0.0
+    },
+    "2025": {
+      "n": 44,
+      "median_duration_s": 9.600000000000001,
+      "median_onset_time_to_5": 7.4,
+      "median_clip_time_to_5": 7.7,
+      "share_t5_in_last_2s": 0.7954545454545454,
+      "median_n_plants": 3.0,
+      "median_first_plant_s": 2.0,
+      "share_t5_before_first_plant": 0.045454545454545456,
+      "share_hit5_first_4s": 0.13636363636363635,
+      "median_peak_first_4s": 4.367451032,
+      "share_duration_lt_10": 0.6590909090909091
+    }
+  },
+  "note": "FRONT_START_WAVE is a multi-plant wave with a late finish. Time-to-5 is reported by year as structure only."
+}

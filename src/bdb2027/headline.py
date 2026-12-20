@@ -13,7 +13,17 @@ import numpy as np
 import pandas as pd
 from scipy.stats import spearmanr
 
-ROOT = Path(__file__).resolve().parents[2]
+def _repo_root() -> Path:
+    here = Path(__file__).resolve()
+    for parent in here.parents:
+        if (parent / "data" / "processed").exists() or (parent / "data" / "raw").exists():
+            return parent
+        if (parent / "src" / "bdb2027" / "headline.py").exists() and parent.name != "notebooks":
+            return parent
+    return here.parents[2]
+
+
+ROOT = _repo_root()
 PROC = ROOT / "data" / "processed"
 RAW = ROOT / "data" / "raw"
 OUT = ROOT / "outputs"
