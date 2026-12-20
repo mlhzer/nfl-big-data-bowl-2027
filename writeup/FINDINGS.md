@@ -448,6 +448,14 @@ Locked boards:
 
 A Combine tracking claim has to beat these stopwatches. The DL forty already ranks get-off. The OL and CB stopwatches leave more room, and those tracking clocks are still unfrozen.
 
+## Sunday DL context holdouts
+
+Career ≥40 rush snaps stays the primary, n=85. After subtracting the opponent-season mean get-off of the offense faced, displacement vs adjusted get-off is ρ ≈ −0.89. Year signs stay negative: 2023 ρ ≈ −0.95 n=31; 2024 ρ ≈ −0.85 n=25; 2025 ρ ≈ −0.83 n=29. EDGE is ρ ≈ −0.82, n=48. Interior is ρ ≈ −0.75, n=37.
+
+Rookie-season boards, ≥20 rush snaps in the draft year, n=75: same-season displacement vs get-off is ρ ≈ −0.88. Career displacement vs rookie get-off is ρ ≈ −0.86. Rookie year signs stay near −0.85 to −0.87.
+
+Early downs 1–2, ≥20 snaps, n=85: displacement vs get-off ρ ≈ −0.87. Passing downs 3–4, ≥20 snaps, n=64: ρ ≈ −0.90. Every class keeps the negative sign on both down splits. These checks keep the get-off measurement board intact. They do not create a Combine ranking.
+
 ## Team-adjusted remaining boards
 
 Sunday DL ≥40, n=85: first-second displacement vs team-adjusted get-off is ρ ≈ −0.74. Year signs stay negative: 2023 ρ ≈ −0.71 n=31; 2024 ρ ≈ −0.65 n=25; 2025 ρ ≈ −0.79 n=29. Team scheme does not erase the get-off measurement check.
@@ -495,6 +503,6 @@ Sunday DL get-off is the board a scout can use today, including inside EDGE and 
 6. Keep DL short-zone displacement unfrozen. Pressure residual holds, 2023 pressure misses, the 2025 inside analogue is n=10 with a weak pressure link, and the pressure link weakens after the |z|>2 sensitivity check. Coverage EPA is a thin football-sense check (n=13). 2023–2024 traces mix one-way and return paths; 31 of 36 players mix both. Do not switch the locked 2025 INSIDE analogue after seeing outcomes.
 7. Remaining WR/TE routes, the 2025 flat-wheel clock, and DL back-pedal clocks do not create a freeze. Interior front-start early peak stays unfrozen after the 2025 miss. 2025 clips rarely reach 5 yd/s in the first 4 seconds, so that year is a different speed pattern. PASS_RUSH_DRILL time-to-5 is a real rush clock and still fails EDGE, 2024, reliability, and the residual after forty. WR stem clocks and slot-strike year mix do not create a freeze. Post-corner time-to-5 is stem acceleration, the clock IQR is one tracking frame, and 2025 right-route stems are diagonal. Slot-sail time-to-5 is diagonal stem acceleration with a one-frame IQR. Red-zone fade time-to-5 is continuous diagonal acceleration, and 2023 does not keep the separation sign. TE route samples stay too small to rank.
 8. Keep stopwatch baselines in the writeup. A tracking claim has to beat forty, and DL get-off is already a forty ranking.
-9. Keep Sunday DL first-second displacement as the usable get-off and pressure board. After forty it still ranks get-off, leave-one-player stays tight, the 0.8 s and 1.2 s windows keep the locked sign, and team-adjusted get-off stays ρ ≈ −0.74 in every class. The run-snap tackle-for-loss companion is EDGE-led, rare, and weaker after team adjustment. Sunday OL displacement fails 2025, guards, and team adjustment. Sunday WR displacement stays unfrozen after the 2024 miss. Sunday CB displacement fails 2023 and the 2024 season check. Do not treat the OL run-success companion as a player ranking after the team-adjustment miss.
+9. Keep Sunday DL first-second displacement as the usable get-off and pressure board. After forty it still ranks get-off, leave-one-player stays tight, the 0.8 s and 1.2 s windows keep the locked sign, team-adjusted get-off stays ρ ≈ −0.74 in every class, and opponent, rookie-season, and down splits keep the same sign. The run-snap tackle-for-loss companion is EDGE-led, rare, and weaker after team adjustment. Sunday OL displacement fails 2025, guards, and team adjustment. Sunday WR displacement stays unfrozen after the 2024 miss. Sunday CB displacement fails 2023 and the 2024 season check. Do not treat the OL run-success companion as a player ranking after the team-adjustment miss.
 10. Keep CB 90 time-to-5 as the locked primary. The onset-aligned break clock explains that primary and still fails 2023 rookie and 2024 season checks. Man and zone EPA splits do not repair that failure. Do not switch clocks after seeing outcomes.
 11. Freeze the writeup only after a holdout that survives year, detector, leave-one-player, position, and football-sense checks.
