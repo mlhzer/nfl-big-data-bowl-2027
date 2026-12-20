@@ -20,6 +20,9 @@ def _repo_root() -> Path:
             return parent
         if (parent / "src" / "bdb2027" / "headline.py").exists() and parent.name != "notebooks":
             return parent
+    kaggle_working = Path("/kaggle/working")
+    if kaggle_working.exists():
+        return kaggle_working
     return here.parents[2]
 
 
@@ -28,6 +31,7 @@ PROC = ROOT / "data" / "processed"
 RAW = ROOT / "data" / "raw"
 OUT = ROOT / "outputs"
 KAGGLE = Path("/kaggle/input/nfl-big-data-bowl-2027")
+KAGGLE_NESTED = KAGGLE / "nfl-big-data-bowl-2027"
 
 OL_POS = {"T", "G", "C"}
 DL_POS = {"EDGE", "INTERIOR_LINE", "OLB", "MLB", "DL"}
@@ -37,7 +41,14 @@ FIVE = "FIVE_YARD_WAVE_DRILL_SLIDE_AND_SHUFFLE"
 
 
 def _candidate_csvs(stem: str) -> list[Path]:
-    names = [RAW, KAGGLE, Path("/kaggle/input"), Path("/kaggle/input/competitions/nfl-big-data-bowl-2027")]
+    names = [
+        RAW,
+        KAGGLE,
+        KAGGLE_NESTED,
+        Path("/kaggle/input"),
+        Path("/kaggle/input/competitions/nfl-big-data-bowl-2027"),
+        Path("/kaggle/input/competitions/nfl-big-data-bowl-2027/nfl-big-data-bowl-2027"),
+    ]
     found: list[Path] = []
     for folder in names:
         if not folder.exists():
@@ -173,12 +184,20 @@ def outcome_boards(frames: dict[str, pd.DataFrame]) -> dict[str, pd.DataFrame]:
     return {"reg": reg, "ol": ol_board, "dl": dl_board, "cb": cb_board}
 
 
-def _game_tracking(season: int) -> pd.DataFrame | None:
+def _game_tracking(season: int, keys: pd.DataFrame | None = None) -> pd.DataFrame | None:
+    cols = ["game_id", "play_id", "nfl_id", "x", "y", "event"]
     parquet = PROC / f"game_tracking_{season}.parquet"
     if parquet.exists():
-        return pd.read_parquet(parquet, columns=["game_id", "play_id", "nfl_id", "x", "y", "event"])
+        tr = pd.read_parquet(parquet, columns=cols)
+        return tr.merge(keys, on=["game_id", "play_id", "nfl_id"]) if keys is not None else tr
     for csv in _candidate_csvs(f"game_tracking_{season}"):
-        return pd.read_csv(csv, usecols=["game_id", "play_id", "nfl_id", "x", "y", "event"], na_values=["NA"])
+        parts = []
+        for chunk in pd.read_csv(csv, usecols=cols, na_values=["NA"], chunksize=400_000):
+            if keys is not None:
+                chunk = chunk.merge(keys, on=["game_id", "play_id", "nfl_id"])
+            if not chunk.empty:
+                parts.append(chunk)
+        return pd.concat(parts, ignore_index=True) if parts else pd.DataFrame(columns=cols)
     return None
 
 
@@ -209,11 +228,10 @@ def sunday_dl_disp(rush: pd.DataFrame) -> pd.DataFrame | None:
 
     parts = []
     for season in (2023, 2024, 2025):
-        tr = _game_tracking(season)
-        if tr is None:
-            continue
         season_keys = keys.merge(rush.loc[rush.season == season, ["game_id"]].drop_duplicates(), on="game_id")
-        tr = tr.merge(season_keys, on=["game_id", "play_id", "nfl_id"])
+        tr = _game_tracking(season, season_keys)
+        if tr is None or tr.empty:
+            continue
         rows = []
         for (game_id, play_id, nfl_id), g in tr.groupby(["game_id", "play_id", "nfl_id"], sort=False):
             rows.append({"nfl_id": int(nfl_id), "disp_1s": _disp_1s(g)})

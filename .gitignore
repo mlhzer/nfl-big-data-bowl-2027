@@ -44,3 +44,7 @@ Thumbs.db
 # Large generated artifacts
 figures/tmp/
 *.log
+kaggle_publish/
+outputs/kaggle_kernel/
+outputs/post_corner_holdouts.json
+outputs/ol_run_board.json

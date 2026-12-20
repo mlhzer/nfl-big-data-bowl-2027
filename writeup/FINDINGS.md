@@ -240,6 +240,14 @@ That pooled hit fails the detector check. Attempt-1 vs attempt-2 brake drop is �
 
 OL ≥40, n=72: first-second displacement vs sack ρ ≈ −0.05; time-to-5 vs sack ρ ≈ 0.15; peak speed vs sack ρ ≈ 0.04. Peak speed tracks forty (ρ ≈ −0.37). Guards do not show a pull-to-pressure link. Year signs are unstable. A run-game pull clock does not rank pass protection here.
 
+## OL run-snap companion
+
+Run snaps are regular-season T/G/C snaps with no pass result and no pressure flag, after dropping nullified plays. Locked outcomes are stuff rate (`yards_gained` ≤ 0), success rate (`yards_gained` ≥ 4), and mean yards. These are team-play outcomes on snaps the lineman is on the field for. They are not a player grade.
+
+OL with ≥40 run snaps, n=69. Official forty vs mean yards is ρ ≈ −0.26, n=56. Wave burst vs success rate is ρ ≈ 0.25, p≈0.040. After forty, weight, height, and draft, residual ρ ≈ 0.30, n=56. All three classes keep a positive success sign: 2023 ρ ≈ 0.25 n=24; 2024 ρ ≈ 0.33 n=25; 2025 ρ ≈ 0.20 n=20. Stuff rate and mean yards do not follow. Long-pull time-to-5, fold-pull first-second displacement, and deep-short first-second displacement do not rank the three locked run outcomes.
+
+That success link does not survive the next cuts. After subtracting the team-season success rate on the same OL run snaps, wave burst vs adjusted success is ρ ≈ 0.10, n=69. Tackles carry the raw link (ρ ≈ 0.45, n=29). Guards are ρ ≈ 0.07, n=31. Centers are ρ ≈ 0.07, n=9. 2024 guards reverse (ρ ≈ −0.57, n=8). Leave-one-out raw rho stays between 0.22 and 0.29. Named sense is mixed: Christian Haynes is high-burst and still at a 0.39 success rate; Tate Ratledge is low-burst and at 0.41. Sack rate stays the OL primary. Do not switch that primary after seeing the run board. Do not freeze.
+
 ## OL wave burst by NFL season
 
 Pooled OL ≥40 snaps keep a similar sack sign in every NFL season:
@@ -318,6 +326,16 @@ WR `POST_CORNER_ROUTE_LEFT` exists in 2023–2024. Stem-plant speed-drop vs brea
 
 TE in-route speed-drop vs break separation is ρ ≈ −0.04, n=17. TE flat-route median speed-drop is 0.27, so the stem-plant detector barely finds a plant; drop vs break separation is ρ ≈ −0.10, n=18. TE end-zone fade peak vs mean separation is ρ ≈ 0.17, n=9. TE over-shoulder peak vs mean separation is ρ ≈ −0.16, n=18. Football sense: corner, in, and hook traces keep a nearly straight stem through time-to-5. Flat, fade, wheel, and over-shoulder stems move in y from the start, so a y-only break is not a plant. Do not rank TEs from those boards.
 
+## WR post-corner stem clocks
+
+`POST_CORNER_ROUTE_LEFT` and `POST_CORNER_ROUTE_RIGHT` reach 5 yd/s on every event. Median onset time-to-5 is 0.9 s on the left route and 0.8 s on the right route. A 25-degree heading-change break arrives later: median 1.8 s left and 2.3 s right. Time-to-5 happens before that break on 99% of left clips and every right clip. The locked speed clock is stem acceleration, not the corner break.
+
+The stems are not the same shape. Left-route median |y| change in the first second after onset is 1.42 yd, and median heading is −23 degrees. Right-route 2023–2024 stems stay nearly straight: median |y| change 0.13–0.17 yd, and no clip moves more than 0.5 yd in y. Every 2025 right-route clip moves more than 0.5 yd in y in that first second, median |y| change 1.16 yd, and median heading is +19 degrees. Median heading-change break is 2.8 s in 2025 versus 1.5–1.6 s in 2023–2024. A y-only break detector is not used on these diagonal stems. Do not pool 2025 right-route geometry with 2023–2024.
+
+Time-to-5 IQR is 0.10 s, one tracking frame. Attempt-1 values take only two clocks, so Spearman reliability is undefined. One 2023 left clip starts at 1.59 yd/s, gathers to rest, then restarts; locked onset time-to-5 is 2.8 s. That clip is reported. The clock is not recut after the holdout.
+
+WR targets ≥20: right-route time-to-5 vs mean separation is ρ ≈ 0.10, n=52. 2023 ρ ≈ 0.19 n=24; 2024 ρ ≈ 0.13 n=18; 2025 ρ ≈ −0.50 n=10. After forty, weight, height, and draft, residual ρ ≈ 0.06, n=48. Left-route time-to-5 vs mean separation is ρ ≈ −0.10, n=45. Heading-change break vs separation is ρ ≈ −0.19 right and ρ ≈ −0.05 left. Do not switch the locked primary after seeing those companions. Do not freeze.
+
 ## Forty tracking reconstruction
 
 Onset-aligned tracking time to 40 yards vs the official forty is ρ ≈ 0.90, n=363. Median absolute error is 0.19 s, and tracking is 0.19 s slower because onset starts at the first frame ≥1 yd/s. Attempt reliability is ρ ≈ 0.87, n=225. Year links: 2023 ρ ≈ 0.93, 2024 ρ ≈ 0.85, 2025 ρ ≈ 0.95. 205 of 793 events end before 40 yards after that onset; the median shortfall is 0.25 yd. Two clips restart after onset. The 2024 miss is a clip-quality problem: 40% of 2024 forty events end short of 40 yards, versus 27% in 2023 and 10% in 2025, and 9.7% of 2024 events stay below 3 yd/s for the first 0.6 s after onset. A slow-launch cut examined after the miss lifts 2024 to ρ ≈ 0.91, n=91. That cut is not used to replace the locked reconstruction. This validates the measurement layer. It is not a new ranking.
@@ -373,7 +391,7 @@ Sunday DL get-off is the board a scout can use today, including inside EDGE and 
 4. Keep BODY_CONTROL displacement vs pressure unfrozen. The pooled increment is interior-led and 2025 fails. Sunday translation exists and still does not create a 2025 ranking.
 5. Keep long-pull time-to-5 vs pressure unfrozen. 2025 carries the pooled hit, and sack does not follow.
 6. Keep DL short-zone displacement unfrozen. Pressure residual holds, 2023 pressure misses, the 2025 inside analogue is n=10 with a weak pressure link, and the pressure link weakens after the |z|>2 sensitivity check. Coverage EPA is a thin football-sense check (n=13). 2023–2024 traces mix one-way and return paths; 31 of 36 players mix both. Do not switch the locked 2025 INSIDE analogue after seeing outcomes.
-7. Remaining WR/TE routes, the 2025 flat-wheel clock, and DL back-pedal clocks do not create a freeze. Interior front-start early peak stays unfrozen after the 2025 miss. 2025 clips rarely reach 5 yd/s in the first 4 seconds, so that year is a different speed pattern. PASS_RUSH_DRILL time-to-5 is a real rush clock and still fails EDGE, 2024, reliability, and the residual after forty. WR stem clocks and slot-strike year mix do not create a freeze. TE route samples stay too small to rank.
+7. Remaining WR/TE routes, the 2025 flat-wheel clock, and DL back-pedal clocks do not create a freeze. Interior front-start early peak stays unfrozen after the 2025 miss. 2025 clips rarely reach 5 yd/s in the first 4 seconds, so that year is a different speed pattern. PASS_RUSH_DRILL time-to-5 is a real rush clock and still fails EDGE, 2024, reliability, and the residual after forty. WR stem clocks and slot-strike year mix do not create a freeze. Post-corner time-to-5 is stem acceleration, the clock IQR is one tracking frame, and 2025 right-route stems are diagonal. TE route samples stay too small to rank.
 8. Keep stopwatch baselines in the writeup. A tracking claim has to beat forty, and DL get-off is already a forty ranking.
 9. Keep Sunday DL first-second displacement as the usable get-off and pressure board. Do not treat Sunday OL displacement as a set skill.
 10. Keep CB 90 time-to-5 as the locked primary. The onset-aligned break clock explains that primary and still fails 2023 rookie and 2024 season checks. Do not switch clocks after seeing outcomes.
