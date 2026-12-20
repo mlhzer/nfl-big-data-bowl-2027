@@ -34,7 +34,7 @@ That pooled story does not survive the next cuts. Career tackles carry the sack 
 
 ## Other OL drills
 
-Pass-pro mirror time-to-2 vs career sack is ρ ≈ −0.23, n=73, with a negative sign in every class. It is independent of forty and of wave burst. Rookie-season sack is only ρ ≈ −0.13, n=61, and 2023 rookies reverse. Same NFL season 2025 is ρ ≈ −0.36, p≈0.004, but that is not a rookie ranking. The sign says a slower clock tracks fewer sacks. One attempt, no reliability check. Unfrozen.
+Pass-pro mirror time-to-2 vs career sack is ρ ≈ −0.23, n=73, with a negative sign in every class. It is independent of forty and of wave burst. Rookie-season sack is only ρ ≈ −0.13, n=61, and 2023 rookies reverse. Same NFL season 2025 is ρ ≈ −0.36, p≈0.004. On complete cases with forty, n=50, the residual after forty, weight, and draft stays ρ ≈ −0.45, but that is not a rookie ranking. The sign says a slower clock tracks fewer sacks. One attempt, no reliability check. Unfrozen.
 
 PASS_RUSH_DROP brake drop vs pressure is ρ ≈ 0.35, and every class keeps the sign. Attempt reliability is ρ ≈ 0.00. Withdrawn.
 

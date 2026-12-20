@@ -216,7 +216,7 @@ OL ≥40, n=73:
 
 Time-to-2 has the same “slower clock, fewer sacks” shape as the CB pedal clock, and 2025 does not clear p=0.05. 2023 time-to-2 IQR is 0.40 s versus 1.15–1.20 s later. One attempt means no reliability check.
 
-Rookie-season outcomes weaken the career clock. Rookie OL, n=61: time-to-2 vs sack ρ ≈ −0.13, p≈0.33. 2023 rookies reverse (ρ ≈ +0.10). Rookie tackles are ρ ≈ 0.01, n=24. Same NFL season 2025, n=62: ρ ≈ −0.36, p≈0.004, with every class negative. That 2025-season link is not a rookie ranking. Do not freeze.
+Rookie-season outcomes weaken the career clock. Rookie OL, n=61: time-to-2 vs sack ρ ≈ −0.13, p≈0.33. 2023 rookies reverse (ρ ≈ +0.10). Rookie tackles are ρ ≈ 0.01, n=24. Same NFL season 2025, n=62: ρ ≈ −0.36, p≈0.004, with every class negative. Complete cases with forty, n=50: ρ ≈ −0.44; residual after forty, weight, and draft ρ ≈ −0.45; R² 0.047 → 0.113, time-to-2 p≈0.074. Wave burst on that same complete-case 2025 board is ρ ≈ −0.28. Time-to-2 and wave burst are nearly independent (ρ ≈ −0.10). That 2025-season link is not a rookie ranking. Do not freeze.
 
 ## PASS_RUSH_DROP clocks
 

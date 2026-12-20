@@ -7,6 +7,7 @@ import sys
 from pathlib import Path
 
 import pandas as pd
+import statsmodels.api as sm
 from scipy.stats import spearmanr
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -55,7 +56,11 @@ def main() -> None:
     ).reset_index()
 
     players = pd.read_parquet(PROC / "players.parquet")
-    base = clocks.merge(players[["nfl_id", "nfl_position"]], on="nfl_id")
+    combine = pd.read_parquet(PROC / "combine_results.parquet")
+    wave = pd.read_csv(OUT / "five_yard_wave_events.csv")
+    base = clocks.merge(players[["nfl_id", "nfl_position", "draft_overall_pick"]], on="nfl_id")
+    base = base.merge(combine[["nfl_id", "forty", "combine_weight"]], on="nfl_id", how="left")
+    base = base.merge(wave[["nfl_id", "burst_1s"]].rename(columns={"burst_1s": "wave_burst"}), on="nfl_id", how="left")
     merged = season.merge(base, on="nfl_id")
     merged = merged[merged.nfl_position.isin(OL_POS)]
 
@@ -81,7 +86,31 @@ def main() -> None:
             "pressure": pair(s2025, "time_to_2", "pressure_rate"),
             "years": {str(int(y)): pair(g, "time_to_2", "sack_rate", min_n=6) for y, g in s2025.groupby("draft_year")},
         },
+        "season_2025_increment": {},
     }
+    use = s2025.copy()
+    use["draft_pick"] = num(use["draft_overall_pick"]).fillna(270)
+    complete = use.dropna(subset=["sack_rate", "time_to_2", "forty", "combine_weight", "draft_pick"])
+    report["season_2025_increment"]["n_complete"] = int(len(complete))
+    report["season_2025_increment"]["t2_sack"] = pair(complete, "time_to_2", "sack_rate")
+    report["season_2025_increment"]["forty_sack"] = pair(complete, "forty", "sack_rate")
+    report["season_2025_increment"]["wave_sack"] = pair(complete, "wave_burst", "sack_rate")
+    report["season_2025_increment"]["t2_wave"] = pair(complete, "time_to_2", "wave_burst")
+    if len(complete) >= 15:
+        controls = ["forty", "combine_weight", "draft_pick"]
+
+        def resid(col):
+            return sm.OLS(complete[col], sm.add_constant(complete[controls], has_constant="add")).fit().resid
+
+        rho, p = spearmanr(resid("time_to_2"), resid("sack_rate"))
+        report["season_2025_increment"]["residual"] = {"n": int(len(complete)), "rho": float(rho), "p": float(p)}
+        base_fit = sm.OLS(complete["sack_rate"], sm.add_constant(complete[controls], has_constant="add")).fit()
+        plus_fit = sm.OLS(
+            complete["sack_rate"], sm.add_constant(complete[controls + ["time_to_2"]], has_constant="add")
+        ).fit()
+        report["season_2025_increment"]["r2_base"] = float(base_fit.rsquared)
+        report["season_2025_increment"]["r2_plus"] = float(plus_fit.rsquared)
+        report["season_2025_increment"]["t2_p"] = float(plus_fit.pvalues["time_to_2"])
     with open(OUT / "mirror_rookie_holdout_report.json", "w", encoding="utf-8") as f:
         json.dump(report, f, indent=2)
     print(json.dumps(report, indent=2))
