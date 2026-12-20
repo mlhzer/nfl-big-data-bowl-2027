@@ -339,7 +339,9 @@ Role-filtered Sunday first-second displacement:
 - CB ≥40, n=41: vs coverage EPA ρ ≈ 0.31. 2023 is ρ ≈ 0.10, n=12. Sunday movement is not a 2023 CB ranking.
 - WR targets ≥20, n=59: first-second displacement vs mean separation ρ ≈ 0.43. Year signs stay positive: 2023 ρ ≈ 0.39, 2024 ρ ≈ 0.21, 2025 ρ ≈ 0.60. Peak speed vs separation is ρ ≈ −0.12.
 
-Sunday DL get-off is the board a scout can use today. Sunday OL displacement is a distress signal and fails the 2025 sack check. Sunday WR displacement is year-same-sign and still needs a detector and football-sense writeup before any freeze.
+Sunday WR displacement tracks cushion (ρ ≈ 0.54) and cushion tracks separation (ρ ≈ 0.58). After cushion, displacement vs separation is ρ ≈ 0.30, n=59, p≈0.022. Play-level displacement vs separation is only ρ ≈ 0.06, n=33,145. The WR board is partly an alignment trait.
+
+Sunday DL get-off is the board a scout can use today. Sunday OL displacement is a distress signal and fails the 2025 sack check. Sunday WR displacement stays unfrozen after the cushion check.
 
 ## Next work
 

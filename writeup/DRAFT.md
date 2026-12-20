@@ -72,7 +72,7 @@ A large WR/TE/DB increment screen has no FDR survivor. Comeback brake collapsed 
 
 ## What a scout can use today
 
-Use Sunday DL first-second displacement as a validated get-off and pressure trait. EDGE get-off holds in every class. The official forty already ranks DL get-off (ρ ≈ 0.71, n=69) and keeps that sign in every class. OL forty vs sack is weaker (ρ ≈ −0.25, n=59) and 2024 reverses. CB forty vs coverage EPA is ρ ≈ 0.16, n=36. Sunday OL first-second displacement tracks distress and fails the 2025 sack check. Sunday WR first-second displacement vs separation is ρ ≈ 0.43, n=59, with a positive sign in every class. Do not rank 2025 OL or CB prospects from a single Combine clock until a holdout survives year, detector, position, and football-sense checks. The holdout scoreboard in the public notebook shows why pooled links are not enough.
+Use Sunday DL first-second displacement as a validated get-off and pressure trait. EDGE get-off holds in every class. The official forty already ranks DL get-off (ρ ≈ 0.71, n=69) and keeps that sign in every class. OL forty vs sack is weaker (ρ ≈ −0.25, n=59) and 2024 reverses. CB forty vs coverage EPA is ρ ≈ 0.16, n=36. Sunday OL first-second displacement tracks distress and fails the 2025 sack check. Sunday WR first-second displacement vs separation is ρ ≈ 0.43, n=59, with a positive sign in every class. That board tracks cushion, and the play-level link is tiny. Do not rank 2025 OL or CB prospects from a single Combine clock until a holdout survives year, detector, position, and football-sense checks. The holdout scoreboard in the public notebook shows why pooled links are not enough.
 
 ## Next work
 
