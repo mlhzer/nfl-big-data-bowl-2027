@@ -28,6 +28,8 @@ outputs/tmp/
 outputs/*.parquet
 outputs/*players*.csv
 outputs/dl_onset_events.csv
+outputs/dl_burst_window_events.csv
+outputs/within_role_screen.csv
 
 # OS / IDE
 .DS_Store

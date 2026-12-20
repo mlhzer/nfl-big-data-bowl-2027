@@ -1,4 +1,4 @@
-"""Publication figures for the EDGE first-step analysis."""
+"""Publication figures for the current working analysis."""
 
 from __future__ import annotations
 
@@ -14,6 +14,7 @@ from _bootstrap import ROOT  # noqa: E402
 
 OUT = ROOT / "outputs"
 FIG = ROOT / "figures"
+PROC = ROOT / "data" / "processed"
 FIG.mkdir(parents=True, exist_ok=True)
 
 plt.rcParams.update(
@@ -47,12 +48,12 @@ def scatter(ax, df, x, y, title, xlabel, ylabel):
 
 
 def main() -> None:
-    df = pd.read_csv(OUT / "dl_onset_players.csv")
-    edge = df[df["nfl_position"].isin(["DE", "OLB"]) & (df["rush_snaps"].fillna(0) >= 40)].copy()
+    edge = pd.read_csv(OUT / "dl_burst_window_players.csv")
+    edge = edge[edge["nfl_position"].isin(["DE", "OLB"]) & (edge["rush_snaps"].fillna(0) >= 40)].copy()
 
-    fig, axes = plt.subplots(2, 2, figsize=(11.2, 9.2))
+    fig, axes = plt.subplots(1, 2, figsize=(11.0, 4.8))
     scatter(
-        axes[0, 0],
+        axes[0],
         edge,
         "sunday_disp_1s",
         "mean_get_off",
@@ -61,16 +62,7 @@ def main() -> None:
         "NGS mean get-off (s)",
     )
     scatter(
-        axes[0, 1],
-        edge,
-        "RUN_THE_HOOP_DRILL__onset_time_to_5",
-        "mean_get_off",
-        "EDGE Combine hoop time-to-speed vs Sunday get-off",
-        "Hoop drill time to 5 yd/s (s)",
-        "NGS mean get-off (s)",
-    )
-    scatter(
-        axes[1, 0],
+        axes[1],
         edge,
         "sunday_disp_1s",
         "quick_pressure_rate",
@@ -78,19 +70,49 @@ def main() -> None:
         "Mean displacement in first second after snap (yd)",
         "Quick pressure rate",
     )
+    fig.tight_layout()
+    fig.savefig(FIG / "edge_sunday_validation.png", dpi=180)
+    plt.close(fig)
+
+    events = pd.read_parquet(OUT / "combine_event_features.parquet")
+    players = pd.read_parquet(OUT / "combine_player_features.parquet")
+    outcomes = pd.read_parquet(OUT / "player_outcomes.parquet")
+    wave = (
+        events[events["drill_name"] == "FIVE_YARD_WAVE_DRILL_SLIDE_AND_SHUFFLE"]
+        .groupby("nfl_id")[["burst_1s"]]
+        .max()
+        .reset_index()
+    )
+    ol = players.merge(
+        outcomes.drop(columns=[c for c in outcomes.columns if c in players.columns and c != "nfl_id"]),
+        on="nfl_id",
+        how="left",
+    ).merge(wave, on="nfl_id", how="left")
+    tackles = ol[(ol["nfl_position"] == "T") & (ol["pass_block_snaps"].fillna(0) >= 80)].copy()
+
+    fig, axes = plt.subplots(1, 2, figsize=(11.0, 4.8))
     scatter(
-        axes[1, 1],
-        edge,
+        axes[0],
+        tackles,
+        "burst_1s",
+        "sack_rate",
+        "Tackle wave-drill burst vs NFL sack rate",
+        "Wave drill 1-second burst (yd/s)",
+        "Sack rate allowed",
+    )
+    scatter(
+        axes[1],
+        tackles,
         "forty",
-        "mean_get_off",
-        "EDGE official forty vs Sunday get-off",
+        "sack_rate",
+        "Tackle official forty vs NFL sack rate",
         "Official 40-yard dash (s)",
-        "NGS mean get-off (s)",
+        "Sack rate allowed",
     )
     fig.tight_layout()
-    fig.savefig(FIG / "edge_first_step_panel.png", dpi=180)
+    fig.savefig(FIG / "tackle_wave_burst.png", dpi=180)
     plt.close(fig)
-    print("wrote", FIG / "edge_first_step_panel.png")
+    print("wrote figures")
 
 
 if __name__ == "__main__":

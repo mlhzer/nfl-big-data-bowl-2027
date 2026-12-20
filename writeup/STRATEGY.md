@@ -6,9 +6,9 @@ This is a judged analytics competition. Placement is not a live prediction leade
 
 The stopwatch records that a drill happened. Tracking records *how*. The useful signal is not a generic “Combine athleticism” residual. It is **drill-task matching**:
 
-- DL `PASS_RUSH_DRILL` onset burst vs NFL quick pressure
-- Do not treat hoop-drill clock time as a first-step measure; that drill includes a long setup
-- OL pass-set and shuttle change-of-direction vs pressure allowed
+- Sunday EDGE tracking is a validated get-off and pressure measure; Combine EDGE features still need a holdout that survives
+- Do not treat hoop-drill time-to-5 as a first-step measure; that drill finishes with a late burst
+- OL/T wave-drill burst vs sack and pressure is the current Combine lead, and it is nearly independent of the forty
 - WR route-drill burst and path efficiency vs in-game separation
 - DB backpedal-transition speed vs coverage outcomes
 
