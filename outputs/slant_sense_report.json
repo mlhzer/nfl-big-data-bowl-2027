@@ -1,0 +1,47 @@
+{
+  "n_events": 110,
+  "n_players": 107,
+  "median_duration_s": 4.2,
+  "median_start_speed": 0.37,
+  "median_onset_s": 0.30000000000000004,
+  "median_onset_time_to_5": 1.0,
+  "median_break_s": 1.8,
+  "share_t5_before_break": 0.9636363636363636,
+  "median_y_at_t5": 0.2650980599999997,
+  "median_x_at_t5": 3.4833333349999993,
+  "t5_vs_break_rho": 0.12331306536218667,
+  "share_late_peak": 0.990909090909091,
+  "median_x_range": 20.633333335000003,
+  "median_y_range": 8.95,
+  "median_peak_speed": 8.2633333335,
+  "years": {
+    "2023": {
+      "n": 39,
+      "median_duration_s": 4.5,
+      "median_onset_time_to_5": 1.1,
+      "median_break_s": 2.1,
+      "share_t5_before_break": 0.9743589743589743,
+      "median_y_at_t5": 0.26666666999999933,
+      "median_y_range": 9.700000000000003
+    },
+    "2024": {
+      "n": 34,
+      "median_duration_s": 4.2,
+      "median_onset_time_to_5": 1.0,
+      "median_break_s": 1.7000000000000002,
+      "share_t5_before_break": 0.9705882352941176,
+      "median_y_at_t5": 0.18333333500000037,
+      "median_y_range": 10.849999995000001
+    },
+    "2025": {
+      "n": 37,
+      "median_duration_s": 2.7,
+      "median_onset_time_to_5": 1.0,
+      "median_break_s": 1.6,
+      "share_t5_before_break": 0.9459459459459459,
+      "median_y_at_t5": 0.2189280199999999,
+      "median_y_range": 6.830612190000004
+    }
+  },
+  "note": "SLANT_ROUTE_LEFT time-to-5 is compared with the 1.0-yard y-break. 2025 clip length is structure only."
+}

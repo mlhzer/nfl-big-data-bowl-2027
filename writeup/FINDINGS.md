@@ -73,7 +73,7 @@ A pre-specified 26-test family found year-unstable or detector-sensitive hits:
 
 - Comeback brake looked strong with a heading-change detector, then collapsed after a stem-plant detector that ignores 2025 clip tails. Reliability of the repaired brake is high (attempt ρ ≈ 0.80, n=12), but brake vs break separation is ρ ≈ −0.13. Withdrawn.
 - Curl speed-drop vs break separation survives increment (ρ ≈ 0.39, p≈0.004) and 2025 (ρ ≈ 0.65, n=13), but 2023 and 2024 do not. Year-centering does not rescue 2023–2024. Curl throttle does not translate to Sunday break speed or Sunday brake. Not frozen.
-- Slant path efficiency fails the 2025 sign check.
+- Slant path efficiency fails the 2025 sign check. Football sense, n=110: 96% of clips reach 5 yd/s before the 1.0-yard y-break. Median |y| at time-to-5 is 0.27 yd, and median x displacement is 3.48 yd. Median y-break is 1.8 s. Time-to-5 vs y-break is ρ ≈ 0.12. The locked speed clock is stem acceleration, not the slant break. 2025 clips are shorter (median 2.7 s vs 4.5 s and 4.2 s).
 
 ## 2025 OL wave clips
 
