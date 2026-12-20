@@ -49,7 +49,7 @@ Year split, OL ≥40 snaps:
 - 2024 sack ρ ≈ −0.44, n=27
 - 2025 sack ρ ≈ −0.29, n=22, p≈0.19
 
-Tackles ≥40 snaps, n=30: burst vs sack ρ ≈ −0.41, p≈0.025. Guards n=32: ρ ≈ −0.24, p≈0.19. Centers n=11: ρ ≈ −0.23. The career OL link is tackle-led. Year-by-position signs are not stable: 2023 tackles ρ ≈ −0.67 n=8; 2024 tackles ρ ≈ 0.05 n=13; 2024 guards ρ ≈ −0.79 n=8; 2025 tackles ρ ≈ −0.70 n=9; 2025 guards ρ ≈ 0.09 n=12; 2024 centers ρ ≈ 0.71 n=6. The five-yard wave drill has one attempt per player, so attempt reliability is unavailable. The 2025 tackle p-value is fragile: dropping Ozzy Trapilo, Anthony Belton, Aireontae Ersery, or Jalen Travis leaves ρ between −0.60 and −0.57 with p≥0.12. The 2025 multivariate holdout still ranks backward. Do not freeze this metric.
+Tackles ≥40 snaps, n=30: burst vs sack ρ ≈ −0.41, p≈0.025. Guards n=32: ρ ≈ −0.24, p≈0.19. Centers n=11: ρ ≈ −0.23. The career OL link is tackle-led. Year-by-position signs are not stable: 2023 tackles ρ ≈ −0.67 n=8; 2024 tackles ρ ≈ 0.05 n=13; 2024 guards ρ ≈ −0.79 n=8; 2025 tackles ρ ≈ −0.70 n=9; 2025 guards ρ ≈ 0.09 n=12; 2024 centers ρ ≈ 0.71 n=6. The five-yard wave drill has one attempt per player, so attempt reliability is unavailable. The 2025 tackle p-value is fragile: dropping Ozzy Trapilo, Anthony Belton, Aireontae Ersery, or Jalen Travis leaves ρ between −0.60 and −0.57 with p≥0.12. The 2025 multivariate holdout still ranks backward. Complete-forty OL ≥40, n=59: leftover burst vs leftover sack after forty is ρ ≈ −0.37, p≈0.004. Year leftovers stay negative and none clear p=0.05: 2023 ρ ≈ −0.33 n=20; 2024 ρ ≈ −0.16 n=21; 2025 ρ ≈ −0.24 n=18. Tackle leftover is ρ ≈ −0.39, n=24, p≈0.056. Guard leftover is ρ ≈ −0.14, n=25. Do not freeze this metric.
 
 Detector check, OL ≥40, n=73: 0.8 s burst vs sack ρ ≈ −0.42; locked 1.0 s burst ρ ≈ −0.41; 1.2 s burst ρ ≈ −0.33. The three windows correlate above 0.90. All three keep a negative sack sign in every class. 2025 stays short of p=0.05 on every window. Tackle sack rho is −0.41 on the locked 1.0 s window and about −0.29 on the 0.8 s and 1.2 s windows. Do not switch the locked 1.0 s window after seeing these companions.
 
@@ -358,7 +358,7 @@ WR targets ≥20: fade time-to-5 vs mean separation is ρ ≈ −0.13, n=54. 202
 
 ## CB man and zone companions
 
-Locked CB primary stays career coverage EPA vs 90-degree time-to-5, ρ ≈ −0.44, n=41. Man and zone EPA are companion splits. Man snaps ≥20, n=37: time-to-5 vs man EPA is ρ ≈ −0.30, p≈0.07. 2023 reverses (ρ ≈ 0.09, n=11). Zone snaps ≥20, n=41: time-to-5 vs zone EPA is ρ ≈ −0.37, p≈0.016. 2024 is ρ ≈ −0.12 and 2025 is ρ ≈ −0.02. Neither split repairs the season-split failure. Do not switch the locked primary. Do not freeze.
+Locked CB primary stays career coverage EPA vs 90-degree time-to-5, ρ ≈ −0.44, n=41. Complete-forty CB, n=36: leftover time-to-5 vs leftover EPA after forty is ρ ≈ −0.42, p≈0.010. Year leftovers stay negative and none clear p=0.05: 2023 ρ ≈ −0.27 n=12; 2024 ρ ≈ −0.13 n=14; 2025 ρ ≈ −0.54 n=10. Do not freeze. Man and zone EPA are companion splits. Man snaps ≥20, n=37: time-to-5 vs man EPA is ρ ≈ −0.30, p≈0.07. 2023 reverses (ρ ≈ 0.09, n=11). Zone snaps ≥20, n=41: time-to-5 vs zone EPA is ρ ≈ −0.37, p≈0.016. 2024 is ρ ≈ −0.12 and 2025 is ρ ≈ −0.02. Neither split repairs the season-split failure. Do not switch the locked primary. Do not freeze.
 
 ## Sunday DL holdouts
 
