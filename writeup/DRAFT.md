@@ -30,6 +30,8 @@ OL with at least 40 pass-block snaps, n=73:
 
 Rookie-season OL outcomes, n=61: ρ ≈ −0.36, and all three classes keep the negative sign. Same NFL season 2025, n=62: ρ ≈ −0.31.
 
+Pooled OL sack links also keep a similar sign in every NFL season: 2023 ρ ≈ −0.32 n=18; 2024 ρ ≈ −0.34 n=41; 2025 ρ ≈ −0.31 n=62.
+
 That pooled story does not survive the next cuts. Career tackles carry the sack link (ρ ≈ −0.41, n=30). Guards do not clear p=0.05. Rookie tackles, n=24, are only ρ ≈ −0.20. 2024 tackles miss both 2024 and 2025. 2025 guards miss. The 2024 class sack link fades in 2025 because 2024 and 2025 sack rates barely agree (ρ ≈ −0.05, n=15). The wave drill has one attempt per player, so reliability is unknown. Sunday OL first-second displacement is a distress signal, not a clean set skill, and Combine wave burst does not translate to that Sunday quantity.
 
 ## Other OL drills

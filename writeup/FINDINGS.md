@@ -232,6 +232,16 @@ That pooled hit fails the detector check. Attempt-1 vs attempt-2 brake drop is �
 
 OL ≥40, n=72: first-second displacement vs sack ρ ≈ −0.05; time-to-5 vs sack ρ ≈ 0.15; peak speed vs sack ρ ≈ 0.04. Peak speed tracks forty (ρ ≈ −0.37). Guards do not show a pull-to-pressure link. Year signs are unstable. A run-game pull clock does not rank pass protection here.
 
+## OL wave burst by NFL season
+
+Pooled OL ≥40 snaps keep a similar sack sign in every NFL season:
+
+- 2023: ρ ≈ −0.32, n=18
+- 2024: ρ ≈ −0.34, n=41, p≈0.031
+- 2025: ρ ≈ −0.31, n=62, p≈0.014
+
+Pressure misses the 2023 season (ρ ≈ 0.02) and then holds in 2024 (ρ ≈ −0.41) and 2025 (ρ ≈ −0.40). Same-season sack stability does not repair the tackle/guard swap or the 2024-class fade. Do not freeze.
+
 ## Next work
 
 1. Keep reporting the pooled OL career and rookie sack links, and state that tackle rookies do not carry that ranking.
