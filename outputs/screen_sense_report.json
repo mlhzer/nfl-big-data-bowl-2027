@@ -1,0 +1,35 @@
+{
+  "n_events": 120,
+  "share_late_peak": 0.9666666666666667,
+  "share_reset_before_5": 0.1,
+  "years": {
+    "2023": {
+      "n": 35,
+      "median_onset_s": 1.5,
+      "median_onset_time_to_5": 1.9000000000000001,
+      "median_clip_time_to_5": 3.4000000000000004,
+      "share_reset_before_5": 0.08571428571428572,
+      "median_start_speed": 0.163333333,
+      "median_duration_s": 7.1000000000000005
+    },
+    "2024": {
+      "n": 47,
+      "median_onset_s": 1.4000000000000001,
+      "median_onset_time_to_5": 2.8000000000000003,
+      "median_clip_time_to_5": 4.3,
+      "share_reset_before_5": 0.19148936170212766,
+      "median_start_speed": 0.226666667,
+      "median_duration_s": 6.6000000000000005
+    },
+    "2025": {
+      "n": 38,
+      "median_onset_s": 1.8,
+      "median_onset_time_to_5": 1.9000000000000001,
+      "median_clip_time_to_5": 3.7,
+      "share_reset_before_5": 0.0,
+      "median_start_speed": 0.45627611850000005,
+      "median_duration_s": 6.300000000000001
+    }
+  },
+  "note": "SCREEN clips start near rest. A reset is a drop below 1 yd/s after first reaching 2 yd/s and before 5 yd/s."
+}

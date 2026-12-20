@@ -276,7 +276,7 @@ W_DRILL and BOX_DRILL reach 5 yd/s only after the last plant in 98% of clips, so
 
 TERYL_AUSTIN_DRILL_1 recovery vs EPA is ρ ≈ −0.06, n=39. TERYL_AUSTIN_DRILL_2 recovery vs EPA is ρ ≈ 0.13, n=36.
 
-SCREEN_DRILL onset time-to-5 vs sack is ρ ≈ 0.10, n=71. 2023 is ρ ≈ −0.38; 2024 reverses to ρ ≈ 0.73, n=27. 2025 clips often skip the earlier plant. Peak screen speed tracks forty. Do not freeze.
+SCREEN_DRILL onset time-to-5 vs sack is ρ ≈ 0.10, n=71. 2023 is ρ ≈ −0.38; 2024 reverses to ρ ≈ 0.73, n=27. Football sense: clips start near rest, then accelerate, and 97% peak in the last 2 seconds. A mid-sprint reset, speed back below 1 yd/s after first reaching 2 yd/s and before 5 yd/s, is uncommon: 9% in 2023, 19% in 2024, and 0% in 2025. The year difference that remains is the clock itself. Median onset time-to-5 is 1.9 s in 2023 and 2025, and 2.8 s in 2024. Median onset delay is 1.5 s, 1.4 s, and 1.8 s. Peak screen speed tracks forty. Do not freeze.
 
 ## Safeties, remaining WR routes, TE, and DL drills
 
