@@ -354,6 +354,18 @@ WR targets ≥20: fade time-to-5 vs mean separation is ρ ≈ −0.13, n=54. 202
 
 2023 is the only class with `SKILL_DRILLS_LB` tracking. Four players appear. Drill samples are 3–4 players, except short-zone with 14 events from those same four players. Do not rank linebackers from those boards.
 
+## Safety run-support companion
+
+Run snaps are regular-season HIGH_SAFETY / BOX_SAFETY snaps with no pass result, after dropping nullified plays. Locked outcomes are tackle rate and assist rate. The locked board is nfl_position FS or SS with ≥40 run snaps, n=28.
+
+Median first-second displacement is 1.27 yd. Displacement vs tackle rate is ρ ≈ 0.14. 2023 tackle reverses. Displacement vs assist rate is ρ ≈ −0.28, p≈0.15. Year assist signs stay negative, and no year cell clears p=0.05. After forty, size, and draft, residual ρ ≈ −0.24, n=24. After team adjustment, ρ ≈ −0.18. Do not freeze.
+
+## Combine clocks versus DL run-snap tackle-for-loss
+
+DL ≥40 run snaps, n=83. Sunday first-second displacement vs tackle-for-loss remains ρ ≈ 0.33. Official forty vs tackle-for-loss is ρ ≈ −0.21, n=66.
+
+Pass-rush time-to-5 vs tackle-for-loss is ρ ≈ −0.13. 2024 is ρ ≈ 0.01. Pass-rush time-to-5 vs Sunday run-snap displacement is ρ ≈ −0.30, n=83. Body-control first-second displacement vs tackle-for-loss is ρ ≈ 0.05, and the year signs swap. Run-and-club first-second displacement vs tackle-for-loss is ρ ≈ 0.11; 2024 reverses (ρ ≈ −0.13, n=24). Club displacement vs Sunday run-snap displacement is ρ ≈ 0.35, n=79. That translation does not create a tackle-for-loss ranking. Do not freeze a Combine run-defense clock.
+
 ## WR and TE run-snap availability
 
 WR and SLOT_WR regular-season snaps with missing `pass_result` are rare: 11 rows. That is too few for a ≥40 run board. TE-alignment run snaps with kinematics, n=538, belong mostly to Combine OL: 47 of 48 matched players have combine position OL. Combine TE, ≥40 run snaps, n=0. Do not rank receivers or tight ends from those run snaps.
