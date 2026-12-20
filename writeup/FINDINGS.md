@@ -302,7 +302,7 @@ WR gauntlet peak speed is reliable across attempts (ρ ≈ 0.59, n=93) and still
 
 TE hook speed-drop vs mean separation is ρ ≈ 0.40, n=18. Year cells are n≤7. TE corner and wheel samples with ≥20 targets are n=10 and n=17. Do not rank TEs from those boards.
 
-DB gauntlet peak vs coverage EPA is ρ ≈ −0.05, n=41. DL back-pedal time-to-5 vs get-off is ρ ≈ 0.12, n=41, and the year signs reverse.
+DB gauntlet peak vs coverage EPA is ρ ≈ −0.05, n=41. DL `BACK_PEDAL_AND_REACT` is a break clock: every SKILL_DRILLS_DL event reaches 5 yd/s after the 1.0-yard y-break. Median break is 1.35 s and median time-to-5 is 2.15 s. Time-to-5 vs get-off remains ρ ≈ 0.12, n=41. Break time vs get-off is ρ ≈ −0.02. First-second displacement vs get-off is ρ ≈ −0.25, p≈0.11, and 2023 reverses (ρ ≈ 0.19, n=17). Displacement vs pressure is ρ ≈ 0.25, p≈0.11; 2023 reverses, and the residual after forty, size, and draft is ρ ≈ 0.05, n=31. Attempt reliability is unavailable. Do not freeze.
 
 TE gauntlet peak is reliable (ρ ≈ 0.66, n=40) and does not rank mean separation (ρ ≈ −0.34, n=18). Year cells are n≤7. WR circus-route peak vs separation is ρ ≈ −0.32, n=14, and the drill exists only in 2025.
 
@@ -365,7 +365,7 @@ Sunday DL get-off is the board a scout can use today, including inside EDGE and 
 4. Keep BODY_CONTROL displacement vs pressure unfrozen. The pooled increment is interior-led and 2025 fails. Sunday translation exists and still does not create a 2025 ranking.
 5. Keep long-pull time-to-5 vs pressure unfrozen. 2025 carries the pooled hit, and sack does not follow.
 6. Keep DL short-zone displacement unfrozen. Pressure residual holds, 2023 pressure misses, the 2025 inside analogue is n=10 with a weak pressure link, and the pressure link weakens after the |z|>2 sensitivity check. Coverage EPA is a thin football-sense check (n=13).
-7. Remaining WR/TE routes and the 2025 flat-wheel clock do not create a freeze.
+7. Remaining WR/TE routes, the 2025 flat-wheel clock, and DL back-pedal clocks do not create a freeze.
 8. Keep stopwatch baselines in the writeup. A tracking claim has to beat forty, and DL get-off is already a forty ranking.
 9. Keep Sunday DL first-second displacement as the usable get-off and pressure board. Do not treat Sunday OL displacement as a set skill.
 10. Keep CB 90 time-to-5 as the locked primary. The onset-aligned break clock explains that primary and still fails 2023 rookie and 2024 season checks. Do not switch clocks after seeing outcomes.
