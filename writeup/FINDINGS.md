@@ -101,10 +101,22 @@ Sunday translation, same 41 corners:
 - Sunday first-second displacement vs coverage EPA: ρ ≈ 0.31, p≈0.049
 - Play-level Sunday displacement vs EPA is tiny (ρ ≈ 0.03), so the player-level link is a trait, not a one-snap chase artifact
 
-2023 corners still show no Combine-to-EPA link and no Combine-to-Sunday translation. 2024 carries both. The 2023 miss tracks range restriction: time-to-5 IQR is 0.11 s in 2023 versus 0.42 s in 2024 and 0.35 s in 2025. Without Kelee Ringo, 2023 time-to-5 only spans 1.75–2.05 s and the EPA link is ρ ≈ 0.00, n=11. Continuous speed at 2.0 s has more 2023 spread (IQR 0.22 yd/s) and still does not link to EPA (ρ ≈ −0.03). 2023 median 2.0 s speed is 5.35 yd/s versus 4.87 in 2024, so year scale also differs. Do not freeze.
+2023 corners still show no Combine-to-EPA link and no Combine-to-Sunday translation. 2024 carries both. The 2023 miss tracks range restriction: time-to-5 IQR is 0.11 s in 2023 versus 0.42 s in 2024 and 0.35 s in 2025. Without Kelee Ringo, 2023 time-to-5 only spans 1.75–2.05 s and the EPA link is ρ ≈ 0.00, n=11. Continuous speed at 2.0 s has more 2023 spread (IQR 0.22 yd/s) and still does not link to EPA (ρ ≈ −0.03). 2023 median 2.0 s speed is 5.35 yd/s versus 4.87 in 2024, so year scale also differs.
+
+Year-centering does not erase the pooled CB link:
+
+- Year-centered 2.0 s speed vs year-centered coverage EPA: ρ ≈ 0.49, p≈0.001, n=41
+- Residual after forty + size + draft: ρ ≈ 0.34, p≈0.045, n=36
+- Year-centered speed vs year-centered Sunday displacement: ρ ≈ 0.32, p≈0.043
+- Dropping 2023: speed vs EPA ρ ≈ 0.64, n=29; increment p≈0.011, n=24
+- 2025 feature holdout stays same-sign (ρ ≈ 0.48, n=11) without clearing p=0.05
+
+The pooled result is not only a year-scale artifact, but 2023 still fails inside the class. Do not freeze.
+
+OL wave year-centering also holds: year-centered burst vs year-centered sack rate ρ ≈ −0.40, n=73. Dropping 2025 clips shorter than 11 s leaves ρ ≈ −0.39, n=68.
 
 ## Next work
 
-1. Year-center CB pedal speed and retest the pooled coverage link.
+1. Treat the CB pedal metric as a 2024–2025 lead until 2023 can be explained or excluded with a pre-specified rule.
 2. Keep OL wave plant-burst as the OL lead until a holdout survives.
 3. Freeze the writeup only after a holdout that survives year, detector, leave-one-player, and football-sense checks.
