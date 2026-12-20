@@ -126,7 +126,36 @@ def main() -> None:
             for y, g in dl.groupby("draft_year")
         },
         "holdout_2025": {},
+        "loo_disp_pressure": {},
+        "season_links": {},
     }
+
+    loo = []
+    for i in dl.index:
+        rec = pair(dl.drop(i), "disp_1s", "pressure_rate_def")
+        if rec["rho"] is not None:
+            loo.append(rec["rho"])
+    report["loo_disp_pressure"] = {"rho_min": float(min(loo)), "rho_max": float(max(loo)), "all_positive": all(r > 0 for r in loo)}
+
+    plays_season = pd.read_parquet(PROC / "player_play.parquet")
+    games_season = pd.read_parquet(PROC / "games.parquet")
+    plays_season = plays_season.merge(games_season[["game_id", "season", "season_type"]], on="game_id")
+    rush = plays_season[
+        (plays_season.season_type == "REG")
+        & plays_season.player_get_off.notna()
+        & plays_season.lined_up_position.astype(str).isin(RUSH_POS)
+    ].copy()
+    rush["got_pressure"] = rush.time_to_pressure.notna() | num(rush.sack).fillna(0).gt(0)
+    season = rush.groupby(["nfl_id", "season"]).agg(
+        snaps=("play_id", "size"), get_off=("player_get_off", "mean"), pressure=("got_pressure", "mean")
+    ).reset_index()
+    merged = season.merge(dl[["nfl_id", "draft_year", "disp_1s"]], on="nfl_id")
+    merged = merged[merged.snaps >= 40]
+    for (draft, seas), g in merged.groupby(["draft_year", "season"]):
+        report["season_links"][f"{int(draft)}_{int(seas)}"] = {
+            "pressure": pair(g, "disp_1s", "pressure", min_n=6),
+            "get_off": pair(g, "disp_1s", "get_off", min_n=6),
+        }
 
     # 2025 renamed the drill. INSIDE is the locked analogue because its trace keeps the break-and-recover pattern.
     def disp_2025(drill):
