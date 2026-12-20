@@ -45,7 +45,7 @@ Year split, OL ≥40 snaps:
 - 2024 sack ρ ≈ −0.44, n=27
 - 2025 sack ρ ≈ −0.29, n=22, p≈0.19
 
-Tackles ≥40 snaps, n=30: burst vs sack ρ ≈ −0.41. Guards do not clear p=0.05. The 2025 tackle feature link is ρ ≈ −0.70, n=9, but dropping one high-burst tackle removes significance. The 2025 multivariate holdout still ranks backward. Do not freeze this metric.
+Tackles ≥40 snaps, n=30: burst vs sack ρ ≈ −0.41, p≈0.025. Guards n=32: ρ ≈ −0.24, p≈0.19. Centers n=11: ρ ≈ −0.23. The career OL link is tackle-led. Year-by-position signs are not stable: 2023 tackles ρ ≈ −0.67 n=8; 2024 tackles ρ ≈ 0.05 n=13; 2024 guards ρ ≈ −0.79 n=8; 2025 tackles ρ ≈ −0.70 n=9; 2025 guards ρ ≈ 0.09 n=12; 2024 centers ρ ≈ 0.71 n=6. The five-yard wave drill has one attempt per player, so attempt reliability is unavailable. The 2025 tackle p-value is fragile: dropping Ozzy Trapilo, Anthony Belton, Aireontae Ersery, or Jalen Travis leaves ρ between −0.60 and −0.57 with p≥0.12. The 2025 multivariate holdout still ranks backward. Do not freeze this metric.
 
 Sunday OL first-second displacement on pass-block snaps is a distress signal, not a clean set skill: more movement tracks higher pressure and sack rates (OL ≥80, ρ ≈ 0.34 / 0.37). Combine wave burst does not translate to that Sunday quantity.
 
@@ -198,6 +198,6 @@ Do not freeze. CB time-to-5 stays unfrozen.
 
 ## Next work
 
-1. Keep sack rate as the OL primary. Use pressure and multi-season rates as robustness, including the 2023 rookie pressure miss and the surviving 2024 tackle miss.
+1. Keep sack rate as the OL primary, and report the tackle/guard year swap instead of a pooled freeze.
 2. Treat the 2024 CB career link as year-2. Do not rescue 2023 with a different clock.
-3. Freeze the writeup only after a holdout that survives year, detector, leave-one-player, and football-sense checks.
+3. Freeze the writeup only after a holdout that survives year, detector, leave-one-player, position, and football-sense checks.
