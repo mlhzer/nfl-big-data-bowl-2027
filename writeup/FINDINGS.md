@@ -282,10 +282,15 @@ DL ≥40 rush snaps, n=81:
 
 Do not freeze a remaining DL clock.
 
+BODY_CONTROL first-second displacement vs Sunday first-second rush displacement is ρ ≈ 0.32, n=81, p≈0.003. 2024 ρ ≈ 0.58; 2025 ρ ≈ 0.39; 2023 ρ ≈ 0.25. EDGE translation is ρ ≈ 0.11; interior is ρ ≈ 0.36. Sunday first-second displacement vs pressure is ρ ≈ 0.54 and vs get-off is ρ ≈ −0.89, so the Sunday quantity is real. Season pressure: 2024 class holds in 2024 (ρ ≈ 0.44, n=22) and 2025 (ρ ≈ 0.56, n=21). 2025 rookies are ρ ≈ 0.13, n=28. Interior 2025 rookies are ρ ≈ −0.04, n=17. Translation is not a 2025 ranking.
+
+Long-pull `OL_PULL_DRILL_LONG_PULL_RIGHT` time-to-5 vs pressure is ρ ≈ −0.29, n=60, p≈0.023. Sack is ρ ≈ −0.07. Year pressure signs stay negative, but 2023 ρ ≈ −0.18 and 2024 ρ ≈ −0.19; 2025 carries the pooled hit (ρ ≈ −0.57, n=22). Deep-short pull clocks do not rank sack or pressure. Do not freeze a pull clock.
+
 ## Next work
 
 1. Keep reporting the pooled OL career and rookie sack links, and state that tackle rookies do not carry that ranking.
 2. Keep pass-pro time-to-2 unfrozen. Do not use PASS_RUSH_DROP brake while attempt reliability is zero.
 3. Treat the 2024 CB career link as year-2. Do not rescue 2023 with a different clock.
-4. Keep BODY_CONTROL displacement vs pressure unfrozen. The pooled increment is interior-led and 2025 fails.
-5. Freeze the writeup only after a holdout that survives year, detector, leave-one-player, position, and football-sense checks.
+4. Keep BODY_CONTROL displacement vs pressure unfrozen. The pooled increment is interior-led and 2025 fails. Sunday translation exists and still does not create a 2025 ranking.
+5. Keep long-pull time-to-5 vs pressure unfrozen. 2025 carries the pooled hit, and sack does not follow.
+6. Freeze the writeup only after a holdout that survives year, detector, leave-one-player, position, and football-sense checks.
