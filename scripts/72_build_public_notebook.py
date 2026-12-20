@@ -102,7 +102,9 @@ OL wave `burst_1s` keeps a negative sack sign in every class and is nearly indep
 
 CB 90-degree time-to-5 keeps a negative career EPA sign, including 2023. Every event reaches 5 yd/s after the stem break, so the clock is delayed break timing. Season splits still fail. Do not freeze.
 
-CB 45-degree time-to-5 is straight-stem acceleration. The named transition happens about 2 seconds later, and the later break clocks do not rank coverage EPA.
+CB 45-degree time-to-5 is straight-stem acceleration. The named transition happens about 2 seconds later, and the later break clocks do not rank coverage EPA. LINE time-to-5 is the same stem-acceleration family.
+
+Pass-pro time-to-2 waits for a later shuffle cycle in 62% of events. BODY_CONTROL and FOUR_BAG peaks are late finishes. Long-pull time-to-5 is finish acceleration after the pull turn.
 
 The official forty already ranks DL get-off. OL forty vs sack is weaker and 2024 reverses. CB forty does not rank coverage EPA."""
             ),
