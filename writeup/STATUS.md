@@ -2,10 +2,10 @@
 
 - Competition entered: yes (`mlhzer`)
 - Kaggle writeup submitted: no
-- Public notebook: published and rerun on Kaggle at https://www.kaggle.com/code/mlhzer/nfl-big-data-bowl-2027-public-notebook. Version 7 recomputed the locked headlines from competition CSVs, including forty ρ ≈ 0.90 n=363, OL burst vs sack ρ ≈ −0.41 n=73, and Sunday DL displacement vs get-off ρ ≈ −0.89 n=85, and records that locked Combine DL clocks do not recover leftover get-off.
+- Competition writeup: `writeup/WRITEUP.md` — match the clock to the drill, 8 figures, 1 named leftover table, under 2,000 words
+- Public notebook: https://www.kaggle.com/code/mlhzer/nfl-big-data-bowl-2027-public-notebook
 - GitHub: https://github.com/mlhzer/nfl-big-data-bowl-2027
-- Local data downloaded and converted
-- Current research focus: Sunday DL get-off is the usable board and still ranks leftover get-off after forty, position, weight, opponent, and rookie-season checks; team-adjusted leftover get-off stays negative in every class and named leftovers move; leftover renamed drills are too small to rank; Sunday OL, WR, and CB boards fail year, position, or team checks; no Combine clock is frozen
-- Working writeup now embeds seven figures and stays unfrozen. Word count is checked against the 2,000-word limit.
+- Track: Open
+- Deadline: 6 January 2027, 23:59 UTC
 
-This is a judged analytics competition. There is no live numeric leaderboard of model scores. Placement is determined by NFL club analytics judges after the 6 January 2027 deadline.
+The writeup links Combine tracking to regular-season outcomes, embeds the drill-task and holdout figures, and attaches the public notebook. Sunday DL leftover get-off is the scout board. Combine clocks that fail year, position, detector, or football-sense checks stay off the ranking board.

@@ -162,20 +162,25 @@ def main() -> None:
     axes[0].set_title(f"Sunday tracking still ranks leftover get-off\nSpearman ρ = {rho:.2f}, n = {n}")
     axes[0].set_xlabel("Displacement residual after forty and position (yd)")
     axes[0].set_ylabel("Get-off residual after forty and position (s)")
-    for _, row in complete.nsmallest(1, "get_off_resid_pos").iterrows():
+    named_left = [
+        "Isaiah McGuire",
+        "Tyrus Wheat",
+        "Zeek Biggers",
+        "Byron Murphy",
+    ]
+    offsets = {
+        "Isaiah McGuire": (6, -12),
+        "Tyrus Wheat": (6, 6),
+        "Zeek Biggers": (6, -12),
+        "Byron Murphy": (6, 6),
+    }
+    for _, row in complete[complete.display_name.isin(named_left)].iterrows():
+        name = str(row.display_name)
         axes[0].annotate(
-            str(row.display_name),
+            name,
             (row.disp_resid_pos, row.get_off_resid_pos),
             fontsize=8,
-            xytext=(-70, -12),
-            textcoords="offset points",
-        )
-    for _, row in complete.nlargest(1, "get_off_resid_pos").iterrows():
-        axes[0].annotate(
-            str(row.display_name),
-            (row.disp_resid_pos, row.get_off_resid_pos),
-            fontsize=8,
-            xytext=(4, 6),
+            xytext=offsets.get(name, (4, 4)),
             textcoords="offset points",
         )
 

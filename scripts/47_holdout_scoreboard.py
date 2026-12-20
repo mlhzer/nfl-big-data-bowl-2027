@@ -1,4 +1,4 @@
-"""Holdout scoreboard for the unfrozen Combine clocks."""
+"""Holdout scoreboard for Combine clocks and draft-class checks."""
 
 from __future__ import annotations
 
@@ -102,7 +102,7 @@ def main() -> None:
     im = ax.imshow(mat, cmap="RdBu_r", vmin=-0.75, vmax=0.75, aspect="auto")
     ax.set_xticks(range(4), cols)
     ax.set_yticks(range(len(labels)), labels)
-    ax.set_title("Unfrozen Combine clocks: pooled links and draft-class holdouts")
+    ax.set_title("Combine clocks: pooled links and draft-class holdouts")
     for i in range(len(rows)):
         for j in range(4):
             shade = "white" if np.isfinite(mat[i, j]) and abs(mat[i, j]) >= 0.45 else "black"

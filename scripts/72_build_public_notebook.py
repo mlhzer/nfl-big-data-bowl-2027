@@ -57,18 +57,20 @@ for ax, data, title in series:
     ax.set_ylabel('Spearman rho')
 fig.tight_layout()
 plt.show()
-print('Headline checks are unfrozen. Year splits are the holdout, not decoration.')
+print('Year splits are the holdout, not decoration.')
 '''
     nb = {
         "cells": [
             md(
-                """# NFL Big Data Bowl 2027 — public notebook
+                """# Match the clock to the drill
 
-Working notebook. Competition data must be attached from Kaggle; this repo does not redistribute the CSVs.
+Public notebook for the NFL Big Data Bowl 2027 writeup.
 
-This notebook recomputes **verified, unfrozen** headline checks. No metric is treated as a finished submission until a holdout survives year, detector, and football-sense checks.
+Competition data must be attached from Kaggle; this repo does not redistribute the CSVs.
 
-Deadline: 6 January 2027, 23:59 UTC. This is a judged writeup contest, not a live numeric leaderboard."""
+This notebook recomputes the headline checks. A clock is taken from the drill before the outcome link. Year, detector, leave-one-player, position, and football-sense checks decide whether a pooled hit becomes a ranking.
+
+Deadline: 6 January 2027, 23:59 UTC."""
             ),
             md(
                 """## Data rules used throughout
@@ -96,14 +98,14 @@ Onset-aligned tracking time to 40 yards reconstructs the official forty. A recon
             md(
                 """## Sunday DL get-off is the usable board
 
-Sunday first-second displacement ranks EDGE and DL get-off in every draft class. Get-off is itself a first-movement clock, so that link is partly a measurement check. After forty, Sunday displacement still ranks DL get-off. After forty and EDGE/interior, residual rho is about −0.84, n=69. Leave-one-player get-off rho stays tight. Team-adjusted get-off is ρ ≈ −0.74. Opponent-adjusted get-off, rookie-season get-off, and early-down and passing-down splits keep the same sign. Named leftovers are ranked inside position: Isaiah McGuire and Zeek Biggers get off faster than their forties, and Tyrus Wheat and Byron Murphy get off slower. Those leftovers are a get-off board, not a pressure ranking. After team-season get-off adjustment, leftover residual after forty and position stays negative in every class, and some named leftovers move. Locked Combine DL clocks do not recover that leftover get-off. Pass-rush time-to-5 is near zero, and hoop time-to-5 is year-unstable. After get-off, Sunday displacement still ranks pressure in the pooled DL board. The 2025 EDGE pressure link fails. 2025 leftover pressure also fails. Sunday OL displacement fails the 2025 sack check and team adjustment. Sunday WR separation stays unfrozen after the 2024 miss. Sunday CB coverage EPA fails 2023."""
+Sunday first-second displacement ranks EDGE and DL get-off in every draft class. Get-off is itself a first-movement clock, so that link is partly a measurement check. After forty, Sunday displacement still ranks DL get-off. After forty and EDGE/interior, residual rho is about −0.84, n=69. Leave-one-player get-off rho stays tight. Team-adjusted get-off is ρ ≈ −0.74. Opponent-adjusted get-off, rookie-season get-off, and early-down and passing-down splits keep the same sign. Named leftovers are ranked inside position: Isaiah McGuire and Zeek Biggers get off faster than their forties, and Tyrus Wheat and Byron Murphy get off slower. Those leftovers are a get-off board, not a pressure ranking. After team-season get-off adjustment, leftover residual after forty and position stays negative in every class, and some named leftovers move. Locked Combine DL clocks do not recover that leftover get-off. Pass-rush time-to-5 is near zero, and hoop time-to-5 is year-unstable. After get-off, Sunday displacement still ranks pressure in the pooled DL board. The 2025 EDGE pressure link fails. 2025 leftover pressure also fails. Sunday OL displacement fails the 2025 sack check and team adjustment. Sunday WR separation fails the 2024 leftover check. Sunday CB coverage EPA fails 2023."""
             ),
             md(
-                """## Combine clocks that stay unfrozen
+                """## Combine clocks on the holdout board
 
 OL wave `burst_1s` keeps a negative sack sign in every class and is nearly independent of forty. The 2025 holdout does not clear p=0.05, and tackle/guard year signs swap.
 
-CB 90-degree time-to-5 keeps a negative career EPA sign, including 2023. Every event reaches 5 yd/s after the stem break, so the clock is delayed break timing. Season splits still fail. Do not freeze.
+CB 90-degree time-to-5 keeps a negative career EPA sign, including 2023. Every event reaches 5 yd/s after the stem break, so the clock is delayed break timing. Season splits still fail.
 
 CB 45-degree time-to-5 is straight-stem acceleration. The named transition happens about 2 seconds later, and the later break clocks do not rank coverage EPA. LINE time-to-5 is the same stem-acceleration family.
 
@@ -112,7 +114,7 @@ Pass-pro time-to-2 waits for a later shuffle cycle in 62% of events. BODY_CONTRO
 The official forty already ranks DL get-off. OL forty vs sack is weaker and 2024 reverses. CB forty does not rank coverage EPA."""
             ),
             code(plots),
-            md("The writeup stays unfrozen until a holdout survives year, detector, leave-one-player, position, and football-sense checks."),
+            md("Sunday DL leftover get-off is the scout board. Combine clocks that fail year, detector, leave-one-player, position, or football-sense checks stay off the ranking board."),
         ],
         "metadata": {
             "kernelspec": {"display_name": "Python 3", "language": "python", "name": "python3"},
