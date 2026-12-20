@@ -144,8 +144,22 @@ OL ≥40 snaps, n=73: burst vs sack ρ ≈ −0.41. All three classes keep the n
 
 Same sign is necessary and not sufficient. A near-zero 2023 CB class still blocks a freeze.
 
+## OL season-split and snap weights
+
+Career rates, OL ≥40 snaps, n=73:
+
+- Unweighted burst vs sack: ρ ≈ −0.41
+- Snap-weighted rank correlation: ρ ≈ −0.38
+- Snap-weighted pressure: ρ ≈ −0.33
+
+Rookie-season outcomes only, n=61: burst vs sack ρ ≈ −0.36, p≈0.005. All three draft classes keep the negative sign: 2023 ρ ≈ −0.32, 2024 ρ ≈ −0.43, 2025 ρ ≈ −0.29.
+
+Same NFL season 2025, all draft classes with ≥40 snaps, n=62: ρ ≈ −0.31, p≈0.014. Inside that season the 2024 class fades to ρ ≈ −0.12, n=20.
+
+The 2023 class keeps about ρ ≈ −0.32 in 2023, 2024, and 2025. The 2025 rookie holdout is still ρ ≈ −0.29, p≈0.19, n=22. Do not freeze. CB time-to-5 stays unfrozen.
+
 ## Next work
 
-1. Keep OL burst vs sack as the only current metric with a stable all-class sign and a real pooled link.
+1. Keep OL burst vs sack as the lead, now with rookie-season and 2025-season support.
 2. Do not treat CB time-to-5 as frozen while 2023 remains near zero.
 3. Freeze the writeup only after a holdout that survives year, detector, leave-one-player, and football-sense checks.
