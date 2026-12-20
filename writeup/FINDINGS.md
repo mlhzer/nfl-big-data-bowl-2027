@@ -350,6 +350,10 @@ WR targets ≥20: sail time-to-5 vs mean separation is ρ ≈ −0.09, n=53. 202
 
 WR targets ≥20: fade time-to-5 vs mean separation is ρ ≈ −0.13, n=54. 2023 ρ ≈ 0.04 n=24; 2024 ρ ≈ −0.54 n=18; 2025 ρ ≈ −0.37 n=12. The 2023 class does not keep the sign. After forty, weight, height, and draft, residual ρ ≈ −0.08, n=50. Do not freeze.
 
+## Linebacker skill drills
+
+2023 is the only class with `SKILL_DRILLS_LB` tracking. Four players appear. Drill samples are 3–4 players, except short-zone with 14 events from those same four players. Do not rank linebackers from those boards.
+
 ## Forty tracking reconstruction
 
 Onset-aligned tracking time to 40 yards vs the official forty is ρ ≈ 0.90, n=363. Median absolute error is 0.19 s, and tracking is 0.19 s slower because onset starts at the first frame ≥1 yd/s. Attempt reliability is ρ ≈ 0.87, n=225. Year links: 2023 ρ ≈ 0.93, 2024 ρ ≈ 0.85, 2025 ρ ≈ 0.95. 205 of 793 events end before 40 yards after that onset; the median shortfall is 0.25 yd. Two clips restart after onset. The 2024 miss is a clip-quality problem: 40% of 2024 forty events end short of 40 yards, versus 27% in 2023 and 10% in 2025, and 9.7% of 2024 events stay below 3 yd/s for the first 0.6 s after onset. A slow-launch cut examined after the miss lifts 2024 to ρ ≈ 0.91, n=91. That cut is not used to replace the locked reconstruction. This validates the measurement layer. It is not a new ranking.
