@@ -6,6 +6,6 @@
 - GitHub: https://github.com/mlhzer/nfl-big-data-bowl-2027
 - Local data downloaded and converted
 - Current research focus: Sunday DL get-off is the usable board and still ranks leftover get-off after forty, position, weight, opponent, and rookie-season checks; team-adjusted leftover get-off stays negative in every class and named leftovers move; leftover renamed drills are too small to rank; Sunday OL, WR, and CB boards fail year, position, or team checks; no Combine clock is frozen
-- Working writeup now embeds six figures and stays unfrozen. Word count is checked against the 2,000-word limit.
+- Working writeup now embeds seven figures and stays unfrozen. Word count is checked against the 2,000-word limit.
 
 This is a judged analytics competition. There is no live numeric leaderboard of model scores. Placement is determined by NFL club analytics judges after the 6 January 2027 deadline.

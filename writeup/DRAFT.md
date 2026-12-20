@@ -1,6 +1,6 @@
 # What Combine tracking can rank, and what it cannot
 
-**Unfrozen working draft. Not a submission.** Every number below is a local verified result. No Combine metric is frozen.
+**Unfrozen working draft. Not a submission.** No Combine metric is frozen.
 
 The stopwatch records that a Combine drill happened. Tracking records how the athlete moved: first-step burst, plant, redirection, and finish. This project asks whether 10 Hz Combine traces add a regular-season ranking after the official forty, size, and draft slot. The current answer is mixed. Sunday EDGE and DL tracking validates the measurement layer. Several Combine clocks look useful in pooled samples, then fail year, position, reliability, or football-sense checks.
 
@@ -28,11 +28,15 @@ The official forty already ranks DL get-off at ρ ≈ 0.71, n=69, and keeps that
 
 ![Sunday DL leftover get-off after the official forty](../figures/sunday_dl_forty_residual.png)
 
-Named leftovers are ranked inside position. EDGE median forty is 4.67 s. Isaiah McGuire ran 4.76 and still gets off in 0.90 s, with Sunday displacement 2.17 yd. Tyrus Wheat ran 4.65 and gets off in 1.13 s, with displacement 1.69 yd. Interior median forty is 5.09 s. Zeek Biggers ran 5.14 and gets off in 0.99 s, with displacement 1.97 yd. Byron Murphy ran 4.87 and gets off in 1.15 s. Those leftovers are a get-off board. They are not a pressure ranking: Kyle Kennard is a leftover-fast EDGE get-off with pressure rate 0.020, and Byron Young is a leftover-slow EDGE get-off with pressure rate 0.109. After forty and position, leftover pressure is ρ ≈ 0.33, n=69, and 2025 leftover pressure is ρ ≈ 0.03, n=18. After team-season get-off adjustment, residual leftover get-off after forty and position is ρ ≈ −0.53, n=69, and every class keeps the negative sign. Named leftovers move: McGuire and Wheat leave the top lists, while Kennard and Javon Solomon become leftover-fast EDGE names. Opponent adjustment is stabler: leftover residual after forty and position is ρ ≈ −0.78, n=69, every class keeps the sign, and McGuire, Wheat, Biggers, and Murphy remain. After forty, position, and weight, leftover residual is ρ ≈ −0.82. Rookie-season leftover get-off after forty and position is ρ ≈ −0.81, n=59. Down, score-state, quarter, and week leftover residuals stay between −0.89 and −0.76. Locked Combine DL clocks do not recover that leftover: pass-rush time-to-5 is ρ ≈ −0.12, n=69, and body-control displacement is ρ ≈ −0.10, n=66. Hoop time-to-5 is ρ ≈ 0.27, n=62; 2023 and 2025 miss, and the hoop drill is still a late finish. Do not freeze a Combine ranking from this Sunday board.
+Named leftovers are ranked inside position. EDGE median forty is 4.67 s. Isaiah McGuire ran 4.76 and still gets off in 0.90 s, with Sunday displacement 2.17 yd. Tyrus Wheat ran 4.65 and gets off in 1.13 s, with displacement 1.69 yd. Interior median forty is 5.09 s. Zeek Biggers ran 5.14 and gets off in 0.99 s, with displacement 1.97 yd. Byron Murphy ran 4.87 and gets off in 1.15 s. Those leftovers are a get-off board. They are not a pressure ranking: Kyle Kennard is a leftover-fast EDGE get-off with pressure rate 0.020, and Byron Young is a leftover-slow EDGE get-off with pressure rate 0.109. After forty and position, leftover pressure is ρ ≈ 0.33, n=69, and 2025 leftover pressure is ρ ≈ 0.03, n=18. After team-season get-off adjustment, residual leftover get-off after forty and position is ρ ≈ −0.53, n=69, and every class keeps the negative sign. Named leftovers move: McGuire and Wheat leave the top lists, while Kennard and Javon Solomon become leftover-fast EDGE names. Opponent adjustment is stabler: leftover residual after forty and position is ρ ≈ −0.78, n=69, every class keeps the sign, and McGuire, Wheat, Biggers, and Murphy remain. After forty, position, and weight, leftover residual is ρ ≈ −0.82. Rookie-season leftover get-off after forty and position is ρ ≈ −0.81, n=59. Down, score-state, quarter, and week leftover residuals stay between −0.89 and −0.76. Locked Combine DL clocks do not recover that leftover: pass-rush time-to-5 is ρ ≈ −0.12, n=69, and body-control displacement is ρ ≈ −0.10, n=66. Hoop time-to-5 is ρ ≈ 0.27, n=62; 2023 and 2025 miss, and the hoop drill is still a late finish. Thomas Incoom remains the known hoop outlier.
+
+![Sunday leftover get-off versus locked Combine DL clocks](../figures/combine_leftover_get_off.png)
+
+Do not freeze a Combine ranking from this Sunday board.
 
 ## Combine clocks that stay unfrozen
 
-A pooled Combine hit is not a ranking. Figure 4 is the holdout board for six locked clocks. Every row keeps a pooled sign. No row keeps a year-stable ranking that also survives position, detector, and football-sense checks.
+A pooled Combine hit is not a ranking. The holdout scoreboard is the year check for six locked clocks. Every row keeps a pooled sign. No row keeps a year-stable ranking that also survives position, detector, and football-sense checks.
 
 ![Unfrozen Combine clocks and draft-class holdouts](../figures/holdout_scoreboard.png)
 
@@ -40,7 +44,7 @@ A pooled Combine hit is not a ranking. Figure 4 is the holdout board for six loc
 
 `FIVE_YARD_WAVE_DRILL_SLIDE_AND_SHUFFLE` is a slide-shuffle, then a late finish sprint. Peak speed is always in the last 2 seconds. Median time-to-5 is 13.3 s. The useful quantity is not finish speed. `burst_1s` starts from a near-stop (median 0.42 yd/s), and 96% of those bursts happen before the finish sprint.
 
-OL with at least 40 pass-block snaps, n=73: burst vs sack rate ρ ≈ −0.41. Burst vs official forty is near zero. Residual burst vs sack after forty, weight, and draft is ρ ≈ −0.36, n=54. Career tackles carry the sack link (ρ ≈ −0.41, n=30). Guards do not clear p=0.05. The 2025 class is ρ ≈ −0.29, n=22. Figure 5 shows the same players across NFL seasons: 2023 draftees keep a negative sack sign, while the 2024 class fades from ρ ≈ −0.43 in 2024 to ρ ≈ −0.12 in 2025. Year-by-position signs swap: 2024 tackles are near zero, and 2025 guards are near zero. After team-season sack adjustment, ρ ≈ −0.19, p≈0.11. Leave-one-player sack rho stays between −0.46 and −0.40. Detector windows at 0.8 s, 1.0 s, and 1.2 s keep a negative sack sign; 2025 stays short of p=0.05 on every window. The wave drill has one attempt per player, so reliability is unknown. Named sense stays mixed: Zach Frazier is high-burst and low-sack, and Tate Ratledge is low-burst and low-sack. Sunday OL first-second displacement is a distress signal, and Combine wave burst does not translate to that Sunday quantity.
+OL with at least 40 pass-block snaps, n=73: burst vs sack rate ρ ≈ −0.41. Burst vs official forty is near zero. Residual burst vs sack after forty, weight, and draft is ρ ≈ −0.36, n=54. Career tackles carry the sack link (ρ ≈ −0.41, n=30). Guards do not clear p=0.05. The 2025 class is ρ ≈ −0.29, n=22. The season-split board shows the same players across NFL seasons: 2023 draftees keep a negative sack sign, while the 2024 class fades from ρ ≈ −0.43 in 2024 to ρ ≈ −0.12 in 2025. Year-by-position signs swap: 2024 tackles are near zero, and 2025 guards are near zero. After team-season sack adjustment, ρ ≈ −0.19, p≈0.11. Leave-one-player sack rho stays between −0.46 and −0.40. Detector windows at 0.8 s, 1.0 s, and 1.2 s keep a negative sack sign; 2025 stays short of p=0.05 on every window. The wave drill has one attempt per player, so reliability is unknown. Named sense stays mixed: Zach Frazier is high-burst and low-sack, and Tate Ratledge is low-burst and low-sack. Sunday OL first-second displacement is a distress signal, and Combine wave burst does not translate to that Sunday quantity.
 
 ![OL wave burst links by draft class and NFL season](../figures/ol_season_split_links.png)
 
@@ -70,6 +74,6 @@ Development cue: a Combine clock has to match the named drill task. Watch the pl
 
 ## Limits and next work
 
-Keep sack rate as the OL primary and report the tackle/guard and team-adjusted failures. Keep CB 90 time-to-5 as the locked primary. Keep BODY_CONTROL, long-pull, short-zone, pass-rush, and WR stem clocks unfrozen. Freeze the writeup only after a holdout that survives year, detector, leave-one-player, position, and football-sense checks.
+Keep sack rate as the OL primary and report the tackle/guard and team-adjusted failures. Keep CB 90 time-to-5 as the locked primary. Freeze only after a holdout survives year, detector, leave-one-player, position, and football-sense checks.
 
 Public notebook: https://www.kaggle.com/code/mlhzer/nfl-big-data-bowl-2027-public-notebook
