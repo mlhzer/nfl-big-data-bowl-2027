@@ -294,6 +294,8 @@ TE hook speed-drop vs mean separation is ρ ≈ 0.40, n=18. Year cells are n≤7
 
 DB gauntlet peak vs coverage EPA is ρ ≈ −0.05, n=41. DL back-pedal time-to-5 vs get-off is ρ ≈ 0.12, n=41, and the year signs reverse.
 
+TE gauntlet peak is reliable (ρ ≈ 0.66, n=40) and does not rank mean separation (ρ ≈ −0.34, n=18). Year cells are n≤7. WR circus-route peak vs separation is ρ ≈ −0.32, n=14, and the drill exists only in 2025.
+
 ## DL short-zone breaks
 
 `SHORT_ZONE_BREAKS` tracking exists for 2023–2024. 2025 renamed the drill. `SHORT_ZONE_BREAK_INSIDE` is the locked 2025 analogue because its trace keeps the break-and-recover pattern. Most 2023–2024 players have two or more attempts. First-second displacement attempt reliability is ρ ≈ 0.38, n=35.
