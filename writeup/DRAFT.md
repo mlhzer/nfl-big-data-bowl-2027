@@ -62,7 +62,7 @@ Long-pull time-to-5 vs pressure is ρ ≈ −0.29, n=60, with a negative sign in
 
 WR gauntlet peak speed repeats across attempts and still does not rank separation. Over-shoulder, TE routes, DB gauntlet, and DL back-pedal clocks do not survive year or sample checks.
 
-DL short-zone first-second displacement vs pressure keeps a residual ρ ≈ 0.52, n=24, and translates to Sunday displacement at ρ ≈ 0.52, n=29. Attempt reliability is only ρ ≈ 0.38. 2023 pressure misses. The locked 2025 inside analogue is n=10, get-off ρ ≈ −0.42, pressure ρ ≈ 0.24. Unfrozen.
+DL short-zone first-second displacement vs pressure keeps a residual ρ ≈ 0.52, n=24, and translates to Sunday displacement at ρ ≈ 0.52, n=29. Attempt reliability is only ρ ≈ 0.38. Three clips start already sprinting. A gather-aligned repair keeps get-off ρ ≈ −0.51 and pressure ρ ≈ 0.39. 2023 pressure misses. The locked 2025 inside analogue is n=10, get-off ρ ≈ −0.42, pressure ρ ≈ 0.24. Unfrozen.
 
 ## WR / DB screens
 
