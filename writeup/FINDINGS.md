@@ -240,7 +240,7 @@ Pooled OL ≥40 snaps keep a similar sack sign in every NFL season:
 - 2024: ρ ≈ −0.34, n=41, p≈0.031
 - 2025: ρ ≈ −0.31, n=62, p≈0.014
 
-Pressure misses the 2023 season (ρ ≈ 0.02) and then holds in 2024 (ρ ≈ −0.41) and 2025 (ρ ≈ −0.40). Same-season sack stability does not repair the tackle/guard swap or the 2024-class fade. Do not freeze.
+Pressure misses the 2023 season (ρ ≈ 0.02) and then holds in 2024 (ρ ≈ −0.41) and 2025 (ρ ≈ −0.40). The position that carries the sack sign still changes: 2023 guards ρ ≈ −0.42 n=10 and tackles ρ ≈ 0.09 n=6; 2024 tackles ρ ≈ −0.03 n=16; 2025 guards ρ ≈ 0.00 n=26 and tackles ρ ≈ −0.45 n=28. Same-season sack stability does not repair the tackle/guard swap or the 2024-class fade. Do not freeze.
 
 ## Next work
 

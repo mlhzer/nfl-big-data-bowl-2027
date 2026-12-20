@@ -57,6 +57,9 @@ def main() -> None:
                 }
                 for y, gg in g.groupby("draft_year")
             },
+            "by_position": {
+                str(pos): pair(gg, "burst_1s", "sack_rate", min_n=6) for pos, gg in g.groupby("nfl_position")
+            },
         }
     with open(OUT / "ol_wave_nfl_season_report.json", "w", encoding="utf-8") as f:
         json.dump(report, f, indent=2)
