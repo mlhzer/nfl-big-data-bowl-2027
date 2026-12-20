@@ -1,0 +1,41 @@
+{
+  "n_events": 217,
+  "n_players": 118,
+  "share_straight_at_t5": 1.0,
+  "share_never_left_1yd_y": 0.7142857142857143,
+  "median_t5": 1.6,
+  "median_y_at_t5": 0.11666666500000034,
+  "median_x_at_t5": 5.300000000000004,
+  "median_y_range": 0.7243118300000013,
+  "median_x_range": 40.73333334,
+  "by_drill": {
+    "t5": {
+      "LINE": 1.6,
+      "LINE_DRILL": 1.6
+    },
+    "y_range": {
+      "LINE": 0.6833333300000017,
+      "LINE_DRILL": 0.7333333299999971
+    },
+    "x_range": {
+      "LINE": 41.166666665,
+      "LINE_DRILL": 35.937957759999996
+    },
+    "y_at_t5": {
+      "LINE": 0.13333333500000144,
+      "LINE_DRILL": 0.10213217000000085
+    }
+  },
+  "n_overlap": 40,
+  "line_t5_vs_pedal_t5": {
+    "n": 40,
+    "rho": 0.6825223020476291,
+    "p": 1.2279522953254013e-06
+  },
+  "line_t5_vs_epa": {
+    "n": 40,
+    "rho": -0.4646486461300861,
+    "p": 0.0025229210744270817
+  },
+  "note": "LINE / LINE_DRILL is a straight-line acceleration drill. time-to-5 is a stem clock."
+}

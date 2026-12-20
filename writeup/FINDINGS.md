@@ -250,6 +250,8 @@ Pressure misses the 2023 season (ρ ≈ 0.02) and then holds in 2024 (ρ ≈ −
 
 2023 uses `LINE`; 2024–2025 use `LINE_DRILL`. Median time-to-5 is 1.6 s in every class. Attempt reliability of time-to-5 is ρ ≈ 0.50, n=99, from 2024–2025 only. The 11 corners with 2023 LINE tracking each have one attempt, so 2023 reliability is unavailable.
 
+Football sense: every LINE / LINE_DRILL event is still within 1.0 yard of the stem y at onset-aligned time-to-5. Median |y| displacement at that frame is 0.12 yd. Median x displacement is 5.3 yd. Median clip y-range is 0.72 yd, and 71% of clips never leave a 1.0-yard y band. Median x-range is 40.7 yd. The LINE clock is straight-line acceleration, the same family as 45-degree time-to-5. That is why the two clocks correlate at ρ ≈ 0.68.
+
 Corners overlapping the pedal board, n=40: LINE time-to-5 vs coverage EPA ρ ≈ −0.46, p≈0.003. The clock correlates with pedal time-to-5 (ρ ≈ 0.68). Year split: 2023 ρ ≈ −0.12 n=11; 2024 ρ ≈ −0.63 n=18; 2025 ρ ≈ −0.45 n=11. Unlike the pedal clock, 2024 LINE time-to-5 vs 2024-season EPA is ρ ≈ −0.42, n=17, p≈0.09. 2023 LINE time-to-5 IQR is 0.25 s, wider than the pedal clock, and 2023 still misses every season. After residualizing on pedal time-to-5, LINE time-to-5 vs EPA is ρ ≈ −0.26, n=40, p≈0.11. Sunday translation is weak pooled (time-to-5 vs first-second coverage displacement ρ ≈ −0.26, n=40) and 2023 reverses (ρ ≈ 0.27). Do not freeze.
 
 ## CB 90-degree break

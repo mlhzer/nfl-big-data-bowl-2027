@@ -50,7 +50,7 @@ CB 45-degree time-to-5 is an early event (median 2.0 s). It is a straight-stem c
 
 The 2024 class career link is a year-2 result: 2024-season EPA ρ ≈ −0.01, n=17; 2025-season EPA ρ ≈ −0.69, n=17. Career EPA tracks 2025, not 2024. Sunday translation exists in the pooled sample and in the 2024 class, including 2024 rookies, but movement translation is not a stable EPA ranking.
 
-LINE / LINE_DRILL time-to-5 is more reliable (attempt ρ ≈ 0.50) and tracks career EPA at ρ ≈ −0.46, n=40. 2024 rookies show ρ ≈ −0.42, unlike the pedal clock. 2023 still misses. Unfrozen.
+LINE / LINE_DRILL time-to-5 is more reliable (attempt ρ ≈ 0.50) and tracks career EPA at ρ ≈ −0.46, n=40. Every LINE clip is still straight at time-to-5, median y-range is 0.72 yd, and 71% of clips never leave a 1.0-yard y band. LINE and 45-degree time-to-5 correlate at ρ ≈ 0.68 because both are stem-acceleration clocks. 2024 rookies show ρ ≈ −0.42, unlike the pedal clock. 2023 still misses. Unfrozen.
 
 The 90-degree break clock keeps a negative career sign in every class, including 2023 (ρ ≈ −0.43, n=12). Complete cases, n=36: residual after forty, size, and draft ρ ≈ −0.45; EPA R² 0.128 → 0.328. Season splits still fail: 2023 rookies reverse and 2024 rookies are near zero.
 
