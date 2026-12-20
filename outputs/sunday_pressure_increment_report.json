@@ -1,0 +1,33 @@
+{
+  "dl_disp_pressure": {
+    "n": 85,
+    "rho": 0.553230991961137,
+    "p": 3.999586727546995e-08
+  },
+  "dl_get_off_pressure": {
+    "n": 85,
+    "rho": -0.5252938822038795,
+    "p": 2.4488922451374614e-07
+  },
+  "dl_disp_pressure_after_get_off": {
+    "n": 85,
+    "rho": 0.2795583349618917,
+    "p": 0.009566385542425669
+  },
+  "dl_disp_pressure_after_forty_get_off": {
+    "n": 69,
+    "rho": 0.24464742418706614,
+    "p": 0.04276809125672975
+  },
+  "edge_disp_pressure_after_get_off": {
+    "n": 48,
+    "rho": 0.2954841511072514,
+    "p": 0.041451106219933156
+  },
+  "edge_2025_disp_pressure": {
+    "n": 12,
+    "rho": 0.16083916083916086,
+    "p": 0.6175234895401425
+  },
+  "note": "Get-off is itself a first-movement clock, so Sunday displacement vs get-off is a measurement check. Pressure is the less tautological outcome."
+}

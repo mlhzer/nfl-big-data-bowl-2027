@@ -343,7 +343,9 @@ Role-filtered Sunday first-second displacement:
 
 Sunday WR displacement tracks cushion (ρ ≈ 0.54) and cushion tracks separation (ρ ≈ 0.58). After cushion, displacement vs separation is ρ ≈ 0.30, n=59, p≈0.022. Play-level displacement vs separation is only ρ ≈ 0.06, n=33,145. The WR board is partly an alignment trait.
 
-Sunday DL get-off is the board a scout can use today, including inside EDGE and interior. Sunday DL pressure is a pooled ranking and fails the 2025 EDGE check. Sunday OL displacement is a distress signal and fails the 2025 sack check. Sunday WR displacement stays unfrozen after the cushion check. OL wave named checks are mixed: Zach Frazier is high-burst and low-sack, and Tate Ratledge is low-burst and low-sack.
+Sunday first-second displacement vs get-off is partly a measurement check, because get-off is itself a first-movement clock. Pressure is the less tautological outcome. After get-off, Sunday displacement vs pressure is ρ ≈ 0.28, n=85, p≈0.010. After forty and get-off, ρ ≈ 0.24, n=69, p≈0.043. EDGE residual after get-off is ρ ≈ 0.30, n=48. The 2025 EDGE raw pressure link is still ρ ≈ 0.16, n=12.
+
+Sunday DL get-off is the board a scout can use today, including inside EDGE and interior. Sunday DL pressure survives a pooled residual check and fails the 2025 EDGE check. Sunday OL displacement is a distress signal and fails the 2025 sack check. Sunday WR displacement stays unfrozen after the cushion check. OL wave named checks are mixed: Zach Frazier is high-burst and low-sack, and Tate Ratledge is low-burst and low-sack.
 
 ## Next work
 
