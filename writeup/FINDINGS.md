@@ -204,9 +204,21 @@ Do not freeze. CB time-to-5 stays unfrozen.
 
 2023 CB clocks fail every variant against career EPA: first attempt ρ ≈ −0.03, second ρ ≈ −0.20, mean ρ ≈ −0.06, min ρ ≈ +0.08, max ρ ≈ −0.24, speed-at-2 s ρ ≈ −0.03. Speed at 2.0 s is also unreliable in 2023 (attempt ρ ≈ −0.30; median absdiff 0.48 yd/s versus mean-speed IQR 0.22). 2024 and 2025 speed reliability stays above 0.67.
 
+## Pass-pro mirror clocks
+
+`PASS_PRO_MIRROR_DRILL` and `PASS_PRO-MIRROR_DRILL` are the same drill under two names. 121 OL players have one attempt each. Clocks are onset-aligned at the first frame ≥1.0 yd/s.
+
+OL ≥40, n=73:
+
+- First-second displacement vs sack ρ ≈ 0.23; vs pressure ρ ≈ 0.26. More early movement tracks worse outcomes. 2023 sack sign reverses (ρ ≈ −0.18).
+- Time-to-2 vs sack ρ ≈ −0.23, p≈0.048. All three classes keep the negative sign: 2023 ρ ≈ −0.15, 2024 ρ ≈ −0.28, 2025 ρ ≈ −0.32. Time-to-2 is independent of start speed (ρ ≈ 0.01) and of wave burst (ρ ≈ −0.11).
+- Brake drop vs pressure ρ ≈ 0.28, but 2025 is near zero.
+
+Time-to-2 has the same “slower clock, fewer sacks” shape as the CB pedal clock, and 2025 does not clear p=0.05. 2023 time-to-2 IQR is 0.40 s versus 1.15–1.20 s later. One attempt means no reliability check. Do not freeze.
+
 ## Next work
 
 1. Keep reporting the pooled OL career and rookie sack links, and state that tackle rookies do not carry that ranking.
-2. Search remaining Combine drills only with pre-specified clocks and the same holdout rules.
+2. Recheck PASS_RUSH_DROP brake with year and position holdouts. Keep pass-pro time-to-2 unfrozen.
 3. Treat the 2024 CB career link as year-2. Do not rescue 2023 with a different clock.
 4. Freeze the writeup only after a holdout that survives year, detector, leave-one-player, position, and football-sense checks.
