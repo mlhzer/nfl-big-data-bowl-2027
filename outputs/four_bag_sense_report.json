@@ -1,0 +1,31 @@
+{
+  "n_events": 112,
+  "median_duration_s": 10.45,
+  "median_peak_speed": 7.1344261805,
+  "median_onset_time_to_5": 7.95,
+  "share_late_peak": 1.0,
+  "share_start_above_2": 0.017857142857142856,
+  "share_start_above_5": 0.008928571428571428,
+  "median_min_speed": 0.1670760315,
+  "years": {
+    "2023": {
+      "n": 33,
+      "share_start_above_2": 0.0,
+      "median_onset_time_to_5": 8.4,
+      "median_duration_s": 10.8
+    },
+    "2024": {
+      "n": 35,
+      "share_start_above_2": 0.05714285714285714,
+      "median_onset_time_to_5": 8.3,
+      "median_duration_s": 11.0
+    },
+    "2025": {
+      "n": 44,
+      "share_start_above_2": 0.0,
+      "median_onset_time_to_5": 7.1000000000000005,
+      "median_duration_s": 9.3
+    }
+  },
+  "note": "FOUR_BAG peak speed is a late finish. Some clips start already moving."
+}
