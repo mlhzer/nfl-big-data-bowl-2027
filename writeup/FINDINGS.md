@@ -224,6 +224,12 @@ OL ≥40, n=72: brake drop vs pressure ρ ≈ 0.35, p≈0.003, independent of fo
 
 That pooled hit fails the detector check. Attempt-1 vs attempt-2 brake drop is ρ ≈ 0.00, n=118. First-second displacement reliability is ρ ≈ 0.04. Only finish peak is reliable (ρ ≈ 0.59), and finish peak tracks forty (ρ ≈ −0.32) rather than sack or pressure. Do not freeze.
 
+## Fold-pull clocks
+
+`OL_PULL_DRILL_FOLD_BLOCK_RIGHT` is a short pull, one attempt, median time-to-5 1.6 s. There is no run-block outcome in the player-play table, so the check uses pass-block rates only.
+
+OL ≥40, n=72: first-second displacement vs sack ρ ≈ −0.05; time-to-5 vs sack ρ ≈ 0.15; peak speed vs sack ρ ≈ 0.04. Peak speed tracks forty (ρ ≈ −0.37). Guards do not show a pull-to-pressure link. Year signs are unstable. A run-game pull clock does not rank pass protection here.
+
 ## Next work
 
 1. Keep reporting the pooled OL career and rookie sack links, and state that tackle rookies do not carry that ranking.
