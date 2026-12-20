@@ -316,7 +316,7 @@ TE gauntlet peak is reliable (ρ ≈ 0.66, n=40) and does not rank mean separati
 
 WR `POST_CORNER_ROUTE_LEFT` exists in 2023–2024. Stem-plant speed-drop vs break separation is ρ ≈ 0.03, n=48. The 2024 `SPEED_OUT_LEFT` analogue vs break separation is ρ ≈ 0.10, n=20. The combined speed-out family, including 2023/2025 `SPEED_OUT_ROUTE_LEFT`, is ρ ≈ 0.10, n=62.
 
-TE in-route speed-drop vs break separation is ρ ≈ −0.04, n=17. TE flat-route median speed-drop is 0.27, so the stem-plant detector barely finds a plant; drop vs break separation is ρ ≈ −0.10, n=18. TE end-zone fade peak vs mean separation is ρ ≈ 0.17, n=9. TE over-shoulder peak vs mean separation is ρ ≈ −0.16, n=18. Do not rank TEs from those boards.
+TE in-route speed-drop vs break separation is ρ ≈ −0.04, n=17. TE flat-route median speed-drop is 0.27, so the stem-plant detector barely finds a plant; drop vs break separation is ρ ≈ −0.10, n=18. TE end-zone fade peak vs mean separation is ρ ≈ 0.17, n=9. TE over-shoulder peak vs mean separation is ρ ≈ −0.16, n=18. Football sense: corner, in, and hook traces keep a nearly straight stem through time-to-5. Flat, fade, wheel, and over-shoulder stems move in y from the start, so a y-only break is not a plant. Do not rank TEs from those boards.
 
 ## Forty tracking reconstruction
 
