@@ -68,7 +68,7 @@ A large WR/TE/DB increment screen has no FDR survivor. Comeback brake collapsed 
 
 ## What a scout can use today
 
-Use Sunday EDGE first-second displacement as a validated get-off and pressure trait. Do not rank 2025 OL or CB prospects from a single Combine clock until a holdout survives year, detector, position, and football-sense checks. The public notebook reports only these unfrozen results.
+Use Sunday EDGE first-second displacement as a validated get-off and pressure trait. Do not rank 2025 OL or CB prospects from a single Combine clock until a holdout survives year, detector, position, and football-sense checks. The holdout scoreboard in the public notebook shows why pooled links are not enough.
 
 ## Next work
 

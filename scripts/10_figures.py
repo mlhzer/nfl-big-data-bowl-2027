@@ -86,7 +86,7 @@ def main() -> None:
         ol,
         "burst_1s",
         "sack_rate",
-        "OL wave plant-burst vs NFL sack rate",
+        "OL wave plant-burst vs NFL sack rate (≥80 snaps)",
         "Wave drill 1-second burst from a near-stop (yd/s)",
         "Sack rate allowed",
     )
@@ -95,7 +95,7 @@ def main() -> None:
         ol,
         "forty",
         "sack_rate",
-        "OL official forty vs NFL sack rate",
+        "OL official forty vs NFL sack rate (≥80 snaps)",
         "Official 40-yard dash (s)",
         "Sack rate allowed",
     )
@@ -109,7 +109,7 @@ def main() -> None:
         tackles,
         "burst_1s",
         "sack_rate",
-        "Tackle wave plant-burst vs NFL sack rate",
+        "Tackle wave plant-burst vs NFL sack rate (≥80 snaps)",
         "Wave drill 1-second burst from a near-stop (yd/s)",
         "Sack rate allowed",
     )
@@ -118,7 +118,7 @@ def main() -> None:
         tackles,
         "forty",
         "sack_rate",
-        "Tackle official forty vs NFL sack rate",
+        "Tackle official forty vs NFL sack rate (≥80 snaps)",
         "Official 40-yard dash (s)",
         "Sack rate allowed",
     )
