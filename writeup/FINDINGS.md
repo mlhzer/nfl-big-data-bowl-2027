@@ -258,7 +258,7 @@ Corners ≥40, n=41: time-to-5 vs coverage EPA ρ ≈ −0.44, p≈0.004, indepe
 
 Complete cases with forty, size, and draft, n=36: residual time-to-5 vs EPA ρ ≈ −0.45, p≈0.006. Adding the clock raises EPA R² from 0.128 to 0.328, time-to-5 p≈0.005. That career increment is the strongest remaining CB result.
 
-Season splits still fail the freeze: 2023 rookies ρ ≈ 0.22, n=9; 2024 rookies ρ ≈ −0.04, n=17; 2025 ρ ≈ −0.28, n=11. 2025 time-to-5 IQR is 0.15 s. Do not freeze.
+Season splits still fail the freeze: 2023 rookies ρ ≈ 0.22, n=9; 2024 rookies ρ ≈ −0.04, n=17; 2025 ρ ≈ −0.28, n=11. 2025 time-to-5 IQR is 0.15 s. Named sense is mixed: Kamari Lassiter is slow-clock and negative-EPA, and Maxwell Hairston is fast-clock and still negative-EPA. Slow-half mean EPA is −0.049; fast-half mean EPA is +0.034. Do not freeze.
 
 ## Remaining CB and OL drills
 

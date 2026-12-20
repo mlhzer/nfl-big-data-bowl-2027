@@ -1,0 +1,173 @@
+{
+  "n": 41,
+  "slowest_clock": [
+    {
+      "display_name": "Kamari Lassiter",
+      "draft_year": 2024,
+      "time_to_5": 2.8000000000000003,
+      "coverage_epa": -0.1519605834971109,
+      "completion_allowed": 0.5,
+      "cov_pass_snaps": 984
+    },
+    {
+      "display_name": "Cam Hart",
+      "draft_year": 2024,
+      "time_to_5": 2.8000000000000003,
+      "coverage_epa": -0.1107826853552142,
+      "completion_allowed": 0.5066666666666667,
+      "cov_pass_snaps": 675
+    },
+    {
+      "display_name": "Kris Abrams-Draine",
+      "draft_year": 2024,
+      "time_to_5": 2.7,
+      "coverage_epa": -0.1749386319462591,
+      "completion_allowed": 0.5258620689655172,
+      "cov_pass_snaps": 232
+    },
+    {
+      "display_name": "Jarvis Brownlee",
+      "draft_year": 2024,
+      "time_to_5": 2.7,
+      "coverage_epa": -0.0055816011496754,
+      "completion_allowed": 0.5856269113149847,
+      "cov_pass_snaps": 654
+    },
+    {
+      "display_name": "Nohl Williams",
+      "draft_year": 2025,
+      "time_to_5": 2.7,
+      "coverage_epa": -0.1802784766214352,
+      "completion_allowed": 0.5529411764705883,
+      "cov_pass_snaps": 255
+    }
+  ],
+  "fastest_clock": [
+    {
+      "display_name": "Jaylon Jones",
+      "draft_year": 2023,
+      "time_to_5": 1.7000000000000002,
+      "coverage_epa": 0.0106580618565229,
+      "completion_allowed": 0.595176571920758,
+      "cov_pass_snaps": 1161
+    },
+    {
+      "display_name": "Darrell Luter",
+      "draft_year": 2023,
+      "time_to_5": 1.9000000000000001,
+      "coverage_epa": 0.0916948132554771,
+      "completion_allowed": 0.5829145728643216,
+      "cov_pass_snaps": 199
+    },
+    {
+      "display_name": "Azareye'h Thomas",
+      "draft_year": 2025,
+      "time_to_5": 2.0,
+      "coverage_epa": 0.0204561298289902,
+      "completion_allowed": 0.5405405405405406,
+      "cov_pass_snaps": 148
+    },
+    {
+      "display_name": "Maxwell Hairston",
+      "draft_year": 2025,
+      "time_to_5": 2.0,
+      "coverage_epa": -0.119106594354393,
+      "completion_allowed": 0.5340909090909091,
+      "cov_pass_snaps": 176
+    },
+    {
+      "display_name": "Denzel Burke",
+      "draft_year": 2025,
+      "time_to_5": 2.0,
+      "coverage_epa": 0.2012695059117072,
+      "completion_allowed": 0.6096256684491979,
+      "cov_pass_snaps": 374
+    }
+  ],
+  "best_epa": [
+    {
+      "display_name": "Josh Wallace",
+      "draft_year": 2024,
+      "time_to_5": 2.4000000000000004,
+      "coverage_epa": -0.2852591140537177,
+      "completion_allowed": 0.5089285714285714,
+      "cov_pass_snaps": 224
+    },
+    {
+      "display_name": "Nohl Williams",
+      "draft_year": 2025,
+      "time_to_5": 2.7,
+      "coverage_epa": -0.1802784766214352,
+      "completion_allowed": 0.5529411764705883,
+      "cov_pass_snaps": 255
+    },
+    {
+      "display_name": "Kris Abrams-Draine",
+      "draft_year": 2024,
+      "time_to_5": 2.7,
+      "coverage_epa": -0.1749386319462591,
+      "completion_allowed": 0.5258620689655172,
+      "cov_pass_snaps": 232
+    },
+    {
+      "display_name": "Riley Moss",
+      "draft_year": 2023,
+      "time_to_5": 2.2,
+      "coverage_epa": -0.1523262475251251,
+      "completion_allowed": 0.5249780893952674,
+      "cov_pass_snaps": 1141
+    },
+    {
+      "display_name": "Kamari Lassiter",
+      "draft_year": 2024,
+      "time_to_5": 2.8000000000000003,
+      "coverage_epa": -0.1519605834971109,
+      "completion_allowed": 0.5,
+      "cov_pass_snaps": 984
+    }
+  ],
+  "worst_epa": [
+    {
+      "display_name": "Dorian Strong",
+      "draft_year": 2025,
+      "time_to_5": 2.2,
+      "coverage_epa": 0.2628535459355573,
+      "completion_allowed": 0.5531914893617021,
+      "cov_pass_snaps": 47
+    },
+    {
+      "display_name": "Denzel Burke",
+      "draft_year": 2025,
+      "time_to_5": 2.0,
+      "coverage_epa": 0.2012695059117072,
+      "completion_allowed": 0.6096256684491979,
+      "cov_pass_snaps": 374
+    },
+    {
+      "display_name": "Trey Amos",
+      "draft_year": 2025,
+      "time_to_5": 2.1,
+      "coverage_epa": 0.1509041334376603,
+      "completion_allowed": 0.5897435897435898,
+      "cov_pass_snaps": 273
+    },
+    {
+      "display_name": "Clark Phillips",
+      "draft_year": 2023,
+      "time_to_5": 2.1,
+      "coverage_epa": 0.1256981830985751,
+      "completion_allowed": 0.5887640449438202,
+      "cov_pass_snaps": 445
+    },
+    {
+      "display_name": "Cam Smith",
+      "draft_year": 2023,
+      "time_to_5": 2.2,
+      "coverage_epa": 0.120547181900501,
+      "completion_allowed": 0.6238532110091743,
+      "cov_pass_snaps": 109
+    }
+  ],
+  "slow_half_mean_epa": -0.04922282732821761,
+  "fast_half_mean_epa": 0.034212661182563574
+}
