@@ -296,6 +296,20 @@ DB gauntlet peak vs coverage EPA is ρ ≈ −0.05, n=41. DL back-pedal time-to-
 
 TE gauntlet peak is reliable (ρ ≈ 0.66, n=40) and does not rank mean separation (ρ ≈ −0.34, n=18). Year cells are n≤7. WR circus-route peak vs separation is ρ ≈ −0.32, n=14, and the drill exists only in 2025.
 
+## Remaining unused WR and TE routes
+
+WR `POST_CORNER_ROUTE_LEFT` exists in 2023–2024. Stem-plant speed-drop vs break separation is ρ ≈ 0.03, n=48. The 2024 `SPEED_OUT_LEFT` analogue vs break separation is ρ ≈ 0.10, n=20. The combined speed-out family, including 2023/2025 `SPEED_OUT_ROUTE_LEFT`, is ρ ≈ 0.10, n=62.
+
+TE in-route speed-drop vs break separation is ρ ≈ −0.04, n=17. TE flat-route median speed-drop is 0.27, so the stem-plant detector barely finds a plant; drop vs break separation is ρ ≈ −0.10, n=18. TE end-zone fade peak vs mean separation is ρ ≈ 0.17, n=9. TE over-shoulder peak vs mean separation is ρ ≈ −0.16, n=18. Do not rank TEs from those boards.
+
+## Forty tracking reconstruction
+
+Onset-aligned tracking time to 40 yards vs the official forty is ρ ≈ 0.90, n=363. Median absolute error is 0.19 s, and tracking is 0.19 s slower because onset starts at the first frame ≥1 yd/s. Attempt reliability is ρ ≈ 0.87, n=225. Year links: 2023 ρ ≈ 0.93, 2024 ρ ≈ 0.85, 2025 ρ ≈ 0.95. 205 of 793 events end before 40 yards after that onset; the median shortfall is 0.25 yd. Two clips restart after onset. This validates the measurement layer. It is not a new ranking.
+
+## 2025 flat-wheel and short-zone coverage
+
+`SHORT_ZONE_BREAK_FLAT_WHEEL` is a long 2025 clip with a late plant (median 6.65 s). Recovery burst vs get-off is ρ ≈ −0.17, n=11, and vs pressure is ρ ≈ −0.12. The short-zone drill is a drop, so coverage EPA is a football-sense check. DL with the 2023–2024 drill and ≥20 coverage pass snaps, n=13: first-second displacement vs coverage EPA ρ ≈ −0.47, p≈0.10. 2024 has only n=5. Do not freeze.
+
 ## DL short-zone breaks
 
 `SHORT_ZONE_BREAKS` tracking exists for 2023–2024. 2025 renamed the drill. `SHORT_ZONE_BREAK_INSIDE` is the locked 2025 analogue because its trace keeps the break-and-recover pattern. Most 2023–2024 players have two or more attempts. First-second displacement attempt reliability is ρ ≈ 0.38, n=35.
@@ -309,5 +323,6 @@ DL ≥40, n=29: displacement vs get-off ρ ≈ −0.47; vs pressure ρ ≈ 0.44;
 3. Treat the 2024 CB career link as year-2. Do not rescue 2023 with a different clock.
 4. Keep BODY_CONTROL displacement vs pressure unfrozen. The pooled increment is interior-led and 2025 fails. Sunday translation exists and still does not create a 2025 ranking.
 5. Keep long-pull time-to-5 vs pressure unfrozen. 2025 carries the pooled hit, and sack does not follow.
-6. Keep DL short-zone displacement unfrozen. Pressure residual holds, 2023 pressure misses, and the 2025 inside analogue is n=10 with a weak pressure link.
-7. Freeze the writeup only after a holdout that survives year, detector, leave-one-player, position, and football-sense checks.
+6. Keep DL short-zone displacement unfrozen. Pressure residual holds, 2023 pressure misses, and the 2025 inside analogue is n=10 with a weak pressure link. Coverage EPA is a thin football-sense check (n=13).
+7. Remaining WR/TE routes and the 2025 flat-wheel clock do not create a freeze.
+8. Freeze the writeup only after a holdout that survives year, detector, leave-one-player, position, and football-sense checks.

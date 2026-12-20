@@ -8,6 +8,8 @@ The stopwatch records that a drill happened. Tracking records how. This project 
 
 Combine `dis` is metres; game `dis` is yards. Path length is rebuilt from `x`/`y`. Acceleration is unsigned, so braking comes from signed speed change. `dir` is masked below about 1.5 yd/s. Outcomes use regular-season snaps only. The sample is 510 prospects from the 2023–2025 Combines.
 
+Onset-aligned tracking time to 40 yards reconstructs the official forty at ρ ≈ 0.90, n=363. Median absolute error is 0.19 s. Tracking is slower because the clock starts at the first frame ≥1 yd/s. 205 of 793 forty clips end before 40 yards after that onset. Two clips restart. The measurement layer is real. A reconstructed forty is still the official stopwatch, not a new trait.
+
 ## Sunday EDGE tracking is the validation layer
 
 EDGE players with at least 40 rush snaps, n=48:
@@ -60,7 +62,7 @@ DL body-control first-second displacement vs pressure keeps a pooled increment a
 
 Long-pull time-to-5 vs pressure is ρ ≈ −0.29, n=60, with a negative sign in every class. 2025 carries the hit, and sack is near zero. Unfrozen.
 
-WR gauntlet peak speed repeats across attempts and still does not rank separation. Over-shoulder, TE routes, DB gauntlet, and DL back-pedal clocks do not survive year or sample checks.
+WR gauntlet peak speed repeats across attempts and still does not rank separation. Over-shoulder, TE routes, remaining post-corner and speed-out analogues, DB gauntlet, and DL back-pedal clocks do not survive year or sample checks. The 2025 flat-wheel recovery clock is n=11 and does not rank get-off or pressure. Short-zone first-second displacement vs DL coverage EPA is ρ ≈ −0.47, n=13. That sample is too thin to freeze.
 
 DL short-zone first-second displacement vs pressure keeps a residual ρ ≈ 0.52, n=24, and translates to Sunday displacement at ρ ≈ 0.52, n=29. Attempt reliability is only ρ ≈ 0.38. Three clips start already sprinting. A gather-aligned repair keeps get-off ρ ≈ −0.51 and pressure ρ ≈ 0.39. 2023 pressure misses. The locked 2025 inside analogue is n=10, get-off ρ ≈ −0.42, pressure ρ ≈ 0.24. Unfrozen.
 
