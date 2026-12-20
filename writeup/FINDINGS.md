@@ -286,6 +286,14 @@ BODY_CONTROL first-second displacement vs Sunday first-second rush displacement 
 
 Long-pull `OL_PULL_DRILL_LONG_PULL_RIGHT` time-to-5 vs pressure is ρ ≈ −0.29, n=60, p≈0.023. Sack is ρ ≈ −0.07. Year pressure signs stay negative, but 2023 ρ ≈ −0.18 and 2024 ρ ≈ −0.19; 2025 carries the pooled hit (ρ ≈ −0.57, n=22). Deep-short pull clocks do not rank sack or pressure. Do not freeze a pull clock.
 
+## Remaining gauntlet, over-shoulder, TE routes, and DL pedal
+
+WR gauntlet peak speed is reliable across attempts (ρ ≈ 0.59, n=93) and still does not rank mean separation (ρ ≈ −0.12, n=59) or catch rate. Over-shoulder peak vs separation is ρ ≈ −0.23, n=56; 2023 ρ ≈ −0.44 and 2025 ρ ≈ −0.01.
+
+TE hook speed-drop vs mean separation is ρ ≈ 0.40, n=18. Year cells are n≤7. TE corner and wheel samples with ≥20 targets are n=10 and n=17. Do not rank TEs from those boards.
+
+DB gauntlet peak vs coverage EPA is ρ ≈ −0.05, n=41. DL back-pedal time-to-5 vs get-off is ρ ≈ 0.12, n=41, and the year signs reverse.
+
 ## Next work
 
 1. Keep reporting the pooled OL career and rookie sack links, and state that tackle rookies do not carry that ranking.

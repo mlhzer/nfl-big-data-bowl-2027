@@ -60,6 +60,8 @@ DL body-control first-second displacement vs pressure keeps a pooled increment a
 
 Long-pull time-to-5 vs pressure is ρ ≈ −0.29, n=60, with a negative sign in every class. 2025 carries the hit, and sack is near zero. Unfrozen.
 
+WR gauntlet peak speed repeats across attempts and still does not rank separation. Over-shoulder, TE routes, DB gauntlet, and DL back-pedal clocks do not survive year or sample checks.
+
 ## WR / DB screens
 
 A large WR/TE/DB increment screen has no FDR survivor. Comeback brake collapsed after a stem-plant detector. Curl throttle is year-unstable and does not translate to Sunday.
