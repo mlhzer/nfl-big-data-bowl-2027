@@ -87,5 +87,33 @@
       }
     }
   },
-  "holdout_2025": "unavailable_no_2025_tracking"
+  "holdout_2025": {
+    "locked_analogue": "SHORT_ZONE_BREAK_INSIDE",
+    "inside": {
+      "n_tracked": 18,
+      "disp_get_off": {
+        "n": 10,
+        "rho": -0.41818181818181815,
+        "p": 0.22911284098281892
+      },
+      "disp_pressure": {
+        "n": 10,
+        "rho": 0.23636363636363633,
+        "p": 0.5108853175152003
+      }
+    },
+    "forward_separate_clock": {
+      "n_tracked": 20,
+      "disp_get_off": {
+        "n": 11,
+        "rho": 0.06363636363636364,
+        "p": 0.8525390725425217
+      },
+      "disp_pressure": {
+        "n": 11,
+        "rho": -0.1272727272727273,
+        "p": 0.709214625773305
+      }
+    }
+  }
 }

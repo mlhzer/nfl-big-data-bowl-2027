@@ -125,7 +125,47 @@ def main() -> None:
             }
             for y, g in dl.groupby("draft_year")
         },
-        "holdout_2025": "unavailable_no_2025_tracking",
+        "holdout_2025": {},
+    }
+
+    # 2025 renamed the drill. INSIDE is the locked analogue because its trace keeps the break-and-recover pattern.
+    def disp_2025(drill):
+        sub = pd.read_parquet(PROC / "combine_tracking.parquet")
+        sub = sub[(sub.entity_type == "PLAYER") & (sub.drill_type == "SKILL_DRILLS_DL") & (sub.drill_name == drill)]
+        rows = []
+        for _, g in sub.groupby("event_id"):
+            d = g.sort_values("time")
+            s = d.s.to_numpy(float)
+            x = d.x.to_numpy(float)
+            y = d.y.to_numpy(float)
+            onset = 0
+            hit = np.where(s >= 1.0)[0]
+            if hit.size:
+                onset = int(hit[0])
+            end = min(onset + 10, len(s) - 1)
+            rows.append(
+                {
+                    "nfl_id": int(d.nfl_id.iloc[0]),
+                    "disp_1s": float(np.hypot(x[end] - x[onset], y[end] - y[onset])) if end > onset else np.nan,
+                }
+            )
+        player_2025 = pd.DataFrame(rows).groupby("nfl_id").disp_1s.mean().reset_index()
+        board_2025 = outcomes.merge(player_2025, on="nfl_id")
+        board_2025 = board_2025[
+            (board_2025.combine_position == "DL")
+            & (board_2025.rush_snaps.fillna(0) >= 40)
+            & (board_2025.draft_year == 2025)
+        ]
+        return {
+            "n_tracked": int(player_2025.nfl_id.nunique()),
+            "disp_get_off": pair(board_2025, "disp_1s", "mean_get_off", min_n=6),
+            "disp_pressure": pair(board_2025, "disp_1s", "pressure_rate_def", min_n=6),
+        }
+
+    report["holdout_2025"] = {
+        "locked_analogue": "SHORT_ZONE_BREAK_INSIDE",
+        "inside": disp_2025("SHORT_ZONE_BREAK_INSIDE"),
+        "forward_separate_clock": disp_2025("SHORT_ZONE_BREAK_FORWARD"),
     }
     with open(OUT / "dl_short_zone_report.json", "w", encoding="utf-8") as f:
         json.dump(report, f, indent=2)
