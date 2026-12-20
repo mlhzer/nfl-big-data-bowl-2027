@@ -358,6 +358,14 @@ WR targets ≥20: fade time-to-5 vs mean separation is ρ ≈ −0.13, n=54. 202
 
 Locked CB primary stays career coverage EPA vs 90-degree time-to-5, ρ ≈ −0.44, n=41. Man and zone EPA are companion splits. Man snaps ≥20, n=37: time-to-5 vs man EPA is ρ ≈ −0.30, p≈0.07. 2023 reverses (ρ ≈ 0.09, n=11). Zone snaps ≥20, n=41: time-to-5 vs zone EPA is ρ ≈ −0.37, p≈0.016. 2024 is ρ ≈ −0.12 and 2025 is ρ ≈ −0.02. Neither split repairs the season-split failure. Do not switch the locked primary. Do not freeze.
 
+## Sunday DL detector check
+
+DL ≥40 rush snaps, n=85. Locked primary remains first-second displacement vs get-off, ρ ≈ −0.89. Companion clocks keep the get-off sign in every class: first-second peak speed ρ ≈ −0.80, first-second burst ρ ≈ −0.74, and time to 2 yards ρ ≈ 0.83. Peak speed and burst correlate with displacement at ρ ≈ 0.89 and 0.82. Time to 2 yards correlates at ρ ≈ −0.91. None of the companions beat the locked displacement clock on the pooled get-off board. Do not switch the primary.
+
+## Non-blitz get-off snaps
+
+Get-off snaps with `blitzing` false, n=8,185: pressure share is 0, and only 0.6% have a pass result. These snaps are not a pass-rush pressure sample. DL ≥40 on that subset, n=51: displacement vs get-off is ρ ≈ −0.68. Year signs stay negative, and 2025 is n=10. Pressure is undefined because every player rate is zero. Do not use the non-blitz subset as a pressure board.
+
 ## DL blitz companion
 
 Blitz snaps are regular-season DL snaps with `blitzing` true. DL ≥40 blitz snaps, n=81. Sunday first-second displacement vs get-off is ρ ≈ −0.91, and every class keeps that sign. That remains a first-movement measurement check.
