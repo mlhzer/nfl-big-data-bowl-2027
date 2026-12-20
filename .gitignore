@@ -30,6 +30,9 @@ outputs/*players*.csv
 outputs/dl_onset_events.csv
 outputs/dl_burst_window_events.csv
 outputs/within_role_screen.csv
+outputs/five_yard_wave_events.csv
+outputs/front_wave_events.csv
+outputs/skill_role_increment.csv
 
 # OS / IDE
 .DS_Store

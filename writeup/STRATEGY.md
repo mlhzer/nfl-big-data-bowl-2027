@@ -8,9 +8,10 @@ The stopwatch records that a drill happened. Tracking records *how*. The useful 
 
 - Sunday EDGE tracking is a validated get-off and pressure measure; Combine EDGE features still need a holdout that survives
 - Do not treat hoop-drill time-to-5 as a first-step measure; that drill finishes with a late burst
-- OL/T wave-drill burst vs sack and pressure is the current Combine lead, and it is nearly independent of the forty
-- WR route-drill burst and path efficiency vs in-game separation
-- DB backpedal-transition speed vs coverage outcomes
+- OL wave `burst_1s` is a plant-and-go from a near-stop, not finish speed; it is nearly independent of the forty
+- Do not treat Sunday OL first-second displacement as a clean pass-set skill; more movement currently tracks distress
+- WR curl throttle vs break separation is year-unstable; comeback-brake claims that depend on clip tails are withdrawn
+- DB coverage links need a pre-specified family and a 2025 sign check, not a kitchen-sink screen
 
 ## What judges need to see
 

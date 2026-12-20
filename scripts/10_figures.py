@@ -74,21 +74,34 @@ def main() -> None:
     fig.savefig(FIG / "edge_sunday_validation.png", dpi=180)
     plt.close(fig)
 
-    events = pd.read_parquet(OUT / "combine_event_features.parquet")
-    players = pd.read_parquet(OUT / "combine_player_features.parquet")
     outcomes = pd.read_parquet(OUT / "player_outcomes.parquet")
-    wave = (
-        events[events["drill_name"] == "FIVE_YARD_WAVE_DRILL_SLIDE_AND_SHUFFLE"]
-        .groupby("nfl_id")[["burst_1s"]]
-        .max()
-        .reset_index()
+    wave = pd.read_csv(OUT / "five_yard_wave_events.csv")
+    ol = outcomes.merge(wave[["nfl_id", "burst_1s", "burst_speed_at_start", "finish_onset_s"]], on="nfl_id", how="inner")
+    ol = ol[ol["pass_block_snaps"].fillna(0) >= 80].copy()
+    tackles = ol[(ol["nfl_position"] == "T") & (ol["pass_block_snaps"].fillna(0) >= 40)].copy()
+
+    fig, axes = plt.subplots(1, 2, figsize=(11.0, 4.8))
+    scatter(
+        axes[0],
+        ol,
+        "burst_1s",
+        "sack_rate",
+        "OL wave plant-burst vs NFL sack rate",
+        "Wave drill 1-second burst from a near-stop (yd/s)",
+        "Sack rate allowed",
     )
-    ol = players.merge(
-        outcomes.drop(columns=[c for c in outcomes.columns if c in players.columns and c != "nfl_id"]),
-        on="nfl_id",
-        how="left",
-    ).merge(wave, on="nfl_id", how="left")
-    tackles = ol[(ol["nfl_position"] == "T") & (ol["pass_block_snaps"].fillna(0) >= 80)].copy()
+    scatter(
+        axes[1],
+        ol,
+        "forty",
+        "sack_rate",
+        "OL official forty vs NFL sack rate",
+        "Official 40-yard dash (s)",
+        "Sack rate allowed",
+    )
+    fig.tight_layout()
+    fig.savefig(FIG / "ol_wave_burst.png", dpi=180)
+    plt.close(fig)
 
     fig, axes = plt.subplots(1, 2, figsize=(11.0, 4.8))
     scatter(
@@ -96,8 +109,8 @@ def main() -> None:
         tackles,
         "burst_1s",
         "sack_rate",
-        "Tackle wave-drill burst vs NFL sack rate",
-        "Wave drill 1-second burst (yd/s)",
+        "Tackle wave plant-burst vs NFL sack rate",
+        "Wave drill 1-second burst from a near-stop (yd/s)",
         "Sack rate allowed",
     )
     scatter(
