@@ -1,0 +1,39 @@
+# Competition data (CC BY-NC 4.0 — do not redistribute)
+data/raw/
+data/processed/
+data/*.zip
+*.zip
+*.parquet
+*.feather
+
+# Secrets
+.env
+.env.*
+kaggle.json
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.python-version
+.ipynb_checkpoints/
+
+# Outputs that may embed player-level tracking extracts
+outputs/cache/
+outputs/tmp/
+outputs/*.parquet
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Large generated artifacts
+figures/tmp/
+*.log

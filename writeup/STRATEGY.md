@@ -1,0 +1,34 @@
+# Competitive strategy
+
+This is a judged analytics competition. Placement is not a live prediction leaderboard.
+
+## Thesis
+
+The stopwatch records that a drill happened. Tracking records *how*. The useful signal is not a generic “Combine athleticism” residual. It is **drill-task matching**:
+
+- DL `PASS_RUSH_DRILL` acceleration vs NFL quick pressure
+- DL hoop / get-off translation
+- OL pass-set and shuttle change-of-direction vs pressure allowed
+- WR route-drill burst and path efficiency vs in-game separation
+- DB backpedal-transition speed vs coverage outcomes
+
+## What judges need to see
+
+1. Explicit Combine tracking → regular-season linkage (pass/fail).
+2. Increment over forty time, size, draft capital, and NGS athleticism.
+3. Reliability, position filters, and 2025 holdout.
+4. Named-player football sense checks.
+5. A board a scout can use: hidden traits, bust risk, development cue.
+6. ≤ 2,000 words, fewer than 10 figures/tables, public notebook.
+
+## Known data rules
+
+- Combine `dis` is metres; game `dis` is yards. Rebuild path length from `x`/`y`.
+- Combine and game `a` are magnitudes. Braking comes from signed speed change.
+- `dir` is noise below ~1.5 yd/s.
+- Missing Combine numbers are stored as `NA` in the CSVs.
+- Evaluate regular-season snaps (`season_type == REG`).
+
+## Current empirical leads
+
+See `outputs/drill_specific_linkages.csv` and `outputs/linkage_screen.csv`.
