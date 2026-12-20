@@ -87,7 +87,13 @@ def main() -> None:
             "years": {str(int(y)): pair(g, "time_to_2", "sack_rate", min_n=6) for y, g in s2025.groupby("draft_year")},
         },
         "season_2025_increment": {},
+        "by_nfl_season": {},
     }
+    for seas, g in merged[merged.snaps >= 40].groupby("season"):
+        report["by_nfl_season"][str(int(seas))] = {
+            "sack": pair(g, "time_to_2", "sack_rate"),
+            "by_draft_year": {str(int(y)): pair(gg, "time_to_2", "sack_rate", min_n=6) for y, gg in g.groupby("draft_year")},
+        }
     use = s2025.copy()
     use["draft_pick"] = num(use["draft_overall_pick"]).fillna(270)
     complete = use.dropna(subset=["sack_rate", "time_to_2", "forty", "combine_weight", "draft_pick"])
