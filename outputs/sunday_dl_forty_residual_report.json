@@ -1,0 +1,290 @@
+{
+  "n_dl40": 85,
+  "n_complete_forty": 69,
+  "raw_disp_get_off": {
+    "n": 85,
+    "rho": -0.891655266757866,
+    "p": 2.64883593295744e-30
+  },
+  "forty_get_off": {
+    "n": 69,
+    "rho": 0.7123107880027775,
+    "p": 6.7244038093961995e-12
+  },
+  "disp_forty": {
+    "n": 69,
+    "rho": -0.7289590287506489,
+    "p": 1.2349476199344224e-12
+  },
+  "disp_get_off_after_forty": {
+    "n": 69,
+    "rho": -0.8164413591523566,
+    "p": 1.2377571791011859e-17
+  },
+  "disp_get_off_after_forty_pos": {
+    "n": 69,
+    "rho": -0.8361709901351847,
+    "p": 3.8503514045443e-19
+  },
+  "pass_rush_t5_get_off_resid": {
+    "n": 69,
+    "rho": -0.1066737907124066,
+    "p": 0.3829880339597395
+  },
+  "hoop_t5_get_off_resid": {
+    "n": 62,
+    "rho": 0.2571908050603,
+    "p": 0.04359182391307906
+  },
+  "pass_rush_t5_get_off_resid_pos": {
+    "n": 69,
+    "rho": -0.12357006884964054,
+    "p": 0.3117382167551871
+  },
+  "hoop_t5_get_off_resid_pos": {
+    "n": 62,
+    "rho": 0.27323044409317726,
+    "p": 0.031657856132994336
+  },
+  "years": {
+    "2023": {
+      "n": 27,
+      "disp_get_off_after_forty": {
+        "n": 27,
+        "rho": -0.8247863247863249,
+        "p": 1.2155102819900925e-07
+      },
+      "disp_get_off_after_forty_pos": {
+        "n": 27,
+        "rho": -0.8217338217338217,
+        "p": 1.4821050081581866e-07
+      }
+    },
+    "2024": {
+      "n": 24,
+      "disp_get_off_after_forty": {
+        "n": 24,
+        "rho": -0.7669565217391304,
+        "p": 1.2313987467065934e-05
+      },
+      "disp_get_off_after_forty_pos": {
+        "n": 24,
+        "rho": -0.8504347826086956,
+        "p": 1.4210625789641298e-07
+      }
+    },
+    "2025": {
+      "n": 18,
+      "disp_get_off_after_forty": {
+        "n": 18,
+        "rho": -0.739938080495356,
+        "p": 0.0004472657750928332
+      },
+      "disp_get_off_after_forty_pos": {
+        "n": 18,
+        "rho": -0.7069143446852425,
+        "p": 0.001036757704756385
+      }
+    }
+  },
+  "EDGE": {
+    "n": 38,
+    "forty_median": 4.665,
+    "forty_get_off": {
+      "n": 38,
+      "rho": 0.47726566944217064,
+      "p": 0.002446671183350117
+    },
+    "disp_get_off": {
+      "n": 38,
+      "rho": -0.8890469416785207,
+      "p": 8.98964760688745e-14
+    },
+    "n_hidden": 10,
+    "n_bust": 8,
+    "hidden_get_off_slow_forty": [
+      {
+        "display_name": "Isaiah McGuire",
+        "draft_year": 2023,
+        "nfl_position": "DE",
+        "forty": 4.76,
+        "mean_get_off": 0.9,
+        "get_off_resid": -0.114,
+        "sunday_disp_1s": 2.171,
+        "pressure_rate_def": 0.07
+      },
+      {
+        "display_name": "Kyle Kennard",
+        "draft_year": 2025,
+        "nfl_position": "OLB",
+        "forty": 4.73,
+        "mean_get_off": 0.904,
+        "get_off_resid": -0.101,
+        "sunday_disp_1s": 2.029,
+        "pressure_rate_def": 0.02
+      },
+      {
+        "display_name": "Brenton Cox",
+        "draft_year": 2023,
+        "nfl_position": "DE",
+        "forty": 4.82,
+        "mean_get_off": 0.934,
+        "get_off_resid": -0.098,
+        "sunday_disp_1s": 2.113,
+        "pressure_rate_def": 0.095
+      },
+      {
+        "display_name": "Princely Umanmielen",
+        "draft_year": 2025,
+        "nfl_position": "OLB",
+        "forty": 4.72,
+        "mean_get_off": 0.944,
+        "get_off_resid": -0.058,
+        "sunday_disp_1s": 2.037,
+        "pressure_rate_def": 0.051
+      }
+    ],
+    "fast_forty_slow_get_off": [
+      {
+        "display_name": "Tyrus Wheat",
+        "draft_year": 2023,
+        "nfl_position": "DE",
+        "forty": 4.65,
+        "mean_get_off": 1.128,
+        "get_off_resid": 0.147,
+        "sunday_disp_1s": 1.694,
+        "pressure_rate_def": 0.056
+      },
+      {
+        "display_name": "Tavius Robinson",
+        "draft_year": 2023,
+        "nfl_position": "OLB",
+        "forty": 4.66,
+        "mean_get_off": 1.092,
+        "get_off_resid": 0.108,
+        "sunday_disp_1s": 1.784,
+        "pressure_rate_def": 0.051
+      },
+      {
+        "display_name": "Byron Young",
+        "draft_year": 2023,
+        "nfl_position": "OLB",
+        "forty": 4.43,
+        "mean_get_off": 0.984,
+        "get_off_resid": 0.067,
+        "sunday_disp_1s": 1.902,
+        "pressure_rate_def": 0.109
+      },
+      {
+        "display_name": "Nick Hampton",
+        "draft_year": 2023,
+        "nfl_position": "OLB",
+        "forty": 4.58,
+        "mean_get_off": 1.027,
+        "get_off_resid": 0.066,
+        "sunday_disp_1s": 1.939,
+        "pressure_rate_def": 0.082
+      }
+    ]
+  },
+  "INTERIOR": {
+    "n": 31,
+    "forty_median": 5.09,
+    "forty_get_off": {
+      "n": 31,
+      "rho": 0.540519053403255,
+      "p": 0.001694331812118849
+    },
+    "disp_get_off": {
+      "n": 31,
+      "rho": -0.8116935483870968,
+      "p": 3.008764227837795e-08
+    },
+    "n_hidden": 5,
+    "n_bust": 9,
+    "hidden_get_off_slow_forty": [
+      {
+        "display_name": "Zeek Biggers",
+        "draft_year": 2025,
+        "nfl_position": "DT",
+        "forty": 5.14,
+        "mean_get_off": 0.995,
+        "get_off_resid": -0.124,
+        "sunday_disp_1s": 1.966,
+        "pressure_rate_def": 0.049
+      },
+      {
+        "display_name": "Siaki Ika",
+        "draft_year": 2023,
+        "nfl_position": "DT",
+        "forty": 5.39,
+        "mean_get_off": 1.064,
+        "get_off_resid": -0.106,
+        "sunday_disp_1s": 1.748,
+        "pressure_rate_def": 0.014
+      },
+      {
+        "display_name": "Nesta Jade Silvera",
+        "draft_year": 2023,
+        "nfl_position": "DT",
+        "forty": 5.16,
+        "mean_get_off": 1.074,
+        "get_off_resid": -0.049,
+        "sunday_disp_1s": 1.462,
+        "pressure_rate_def": 0.0
+      },
+      {
+        "display_name": "Elijah Simmons",
+        "draft_year": 2025,
+        "nfl_position": "DT",
+        "forty": 5.37,
+        "mean_get_off": 1.136,
+        "get_off_resid": -0.03,
+        "sunday_disp_1s": 1.565,
+        "pressure_rate_def": 0.062
+      }
+    ],
+    "fast_forty_slow_get_off": [
+      {
+        "display_name": "Byron Murphy",
+        "draft_year": 2024,
+        "nfl_position": "DT",
+        "forty": 4.87,
+        "mean_get_off": 1.155,
+        "get_off_resid": 0.091,
+        "sunday_disp_1s": 1.693,
+        "pressure_rate_def": 0.089
+      },
+      {
+        "display_name": "DeWayne Carter",
+        "draft_year": 2024,
+        "nfl_position": "DT",
+        "forty": 4.99,
+        "mean_get_off": 1.137,
+        "get_off_resid": 0.048,
+        "sunday_disp_1s": 1.618,
+        "pressure_rate_def": 0.03
+      },
+      {
+        "display_name": "Zacch Pickens",
+        "draft_year": 2023,
+        "nfl_position": "DT",
+        "forty": 4.89,
+        "mean_get_off": 1.106,
+        "get_off_resid": 0.038,
+        "sunday_disp_1s": 1.653,
+        "pressure_rate_def": 0.057
+      },
+      {
+        "display_name": "Ty Robinson",
+        "draft_year": 2025,
+        "nfl_position": "DT",
+        "forty": 4.83,
+        "mean_get_off": 1.093,
+        "get_off_resid": 0.037,
+        "sunday_disp_1s": 1.703,
+        "pressure_rate_def": 0.0
+      }
+    ]
+  }
+}
