@@ -1,0 +1,59 @@
+# What Combine tracking can and cannot rank
+
+**Unfrozen working draft. Not a submission.** Numbers below are local verified results. No Combine metric is frozen.
+
+The stopwatch records that a drill happened. Tracking records how. This project asks whether Combine 10 Hz traces add a regular-season ranking after forty, size, and draft slot. The honest current answer is mixed: Sunday EDGE tracking validates the measurement layer, and several Combine clocks look useful in pooled samples, then fail year, position, reliability, or football-sense checks.
+
+## Data rules
+
+Combine `dis` is metres; game `dis` is yards. Path length is rebuilt from `x`/`y`. Acceleration is unsigned, so braking comes from signed speed change. `dir` is masked below about 1.5 yd/s. Outcomes use regular-season snaps only. The sample is 510 prospects from the 2023–2025 Combines.
+
+## Sunday EDGE tracking is the validation layer
+
+EDGE players with at least 40 rush snaps, n=48:
+
+- First-second displacement vs official get-off: ρ ≈ −0.84
+- First-second displacement vs quick pressure: ρ ≈ 0.48
+
+That is the clean translation result. Combine EDGE hoop and pass-rush features do not currently beat forty, weight, and draft slot. Hoop time-to-5 is a late-finish threshold, not a first-step clock. Thomas Incoom is the only DL who reaches 5 yd/s in the first 4 seconds of the hoop drill; his trace is continuous, and the drill itself is setup plus finish.
+
+## OL wave plant-burst is a real but unstable lead
+
+`FIVE_YARD_WAVE_DRILL_SLIDE_AND_SHUFFLE` is a slide-shuffle, then a late finish sprint. Peak speed is always in the last 2 seconds. Median time-to-5 is 13.3 s. The useful quantity is not finish speed. `burst_1s` starts from a near-stop (median 0.42 yd/s), and 96% of those bursts happen before the finish sprint.
+
+OL with at least 40 pass-block snaps, n=73:
+
+- Burst vs sack rate: ρ ≈ −0.41
+- Snap-weighted rank correlation: ρ ≈ −0.38
+- Burst vs official forty: ρ ≈ 0.03 on the ≥80 snap subset
+- Residual burst vs sack after forty, weight, and draft: ρ ≈ −0.36, n=54
+
+Rookie-season OL outcomes, n=61: ρ ≈ −0.36, and all three classes keep the negative sign. Same NFL season 2025, n=62: ρ ≈ −0.31.
+
+That pooled story does not survive the next cuts. Career tackles carry the sack link (ρ ≈ −0.41, n=30). Guards do not clear p=0.05. Rookie tackles, n=24, are only ρ ≈ −0.20. 2024 tackles miss both 2024 and 2025. 2025 guards miss. The 2024 class sack link fades in 2025 because 2024 and 2025 sack rates barely agree (ρ ≈ −0.05, n=15). The wave drill has one attempt per player, so reliability is unknown. Sunday OL first-second displacement is a distress signal, not a clean set skill, and Combine wave burst does not translate to that Sunday quantity.
+
+## Other OL drills
+
+Pass-pro mirror time-to-2 vs sack is ρ ≈ −0.23, n=73, with a negative sign in every class. It is independent of forty and of wave burst. 2025 is ρ ≈ −0.32, p≈0.15. The sign says a slower clock tracks fewer sacks, the same awkward shape as the CB pedal clock. One attempt, no reliability check. Unfrozen.
+
+PASS_RUSH_DROP brake drop vs pressure is ρ ≈ 0.35, and every class keeps the sign. Attempt reliability is ρ ≈ 0.00. Withdrawn.
+
+Fold-pull clocks do not rank pass-block outcomes. Peak pull speed tracks forty.
+
+## CB pedal clock fails measurement and year checks
+
+CB 45-degree time-to-5 is an early event (median 2.0 s). Pooled time-to-5 vs coverage EPA is ρ ≈ −0.53, n=41. 2023 is ρ ≈ −0.06. 2023 attempt reliability is ρ ≈ −0.30, and the median attempt gap is larger than the class IQR.
+
+The 2024 class career link is a year-2 result: 2024-season EPA ρ ≈ −0.01, n=17; 2025-season EPA ρ ≈ −0.69, n=17. Career EPA tracks 2025, not 2024. Sunday translation exists in the pooled sample and in the 2024 class, including 2024 rookies, but movement translation is not a stable EPA ranking.
+
+## WR / DB screens
+
+A large WR/TE/DB increment screen has no FDR survivor. Comeback brake collapsed after a stem-plant detector. Curl throttle is year-unstable and does not translate to Sunday.
+
+## What a scout can use today
+
+Use Sunday EDGE first-second displacement as a validated get-off and pressure trait. Do not rank 2025 OL or CB prospects from a single Combine clock until a holdout survives year, detector, position, and football-sense checks. The public notebook reports only these unfrozen results.
+
+## Next work
+
+Keep sack rate as the OL primary and report the tackle/guard and rookie-tackle failures. Recheck pass-pro time-to-2 on rookie-season outcomes. Do not freeze the writeup.
