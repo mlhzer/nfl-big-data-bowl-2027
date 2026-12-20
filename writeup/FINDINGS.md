@@ -115,8 +115,20 @@ The pooled result is not only a year-scale artifact, but 2023 still fails inside
 
 OL wave year-centering also holds: year-centered burst vs year-centered sack rate ρ ≈ −0.40, n=73. Dropping 2025 clips shorter than 11 s leaves ρ ≈ −0.39, n=68.
 
+## 2023 CB inclusion rule
+
+A CB pedal claim freezes only if 2023, 2024, and 2025 each keep the same coverage-EPA sign at n≥10. Dropping a class after seeing its outcome is not allowed.
+
+That rule fails: 2023 speed-at-2 s vs EPA is ρ ≈ −0.03; 2024 is ρ ≈ 0.65; 2025 is ρ ≈ 0.48.
+
+IQR screens would drop 2023, but those cuts were not locked before the miss was seen, so they are not used to rescue the claim. 2023 is not a clip-length outlier: median 45-degree frames are 116 in 2023, 60 in 2024, and 101 in 2025. Median attempts are 2 in every class.
+
+## OL holdout update
+
+OL ≥40 snaps, n=73: burst vs sack ρ ≈ −0.41. All three classes keep the negative sack sign, but only 2024 clears p=0.05. Train 2023–24 / test 2025 sack model: plus test ρ ≈ 0.15, p≈0.49, n=22. Tackle 2024 still misses (ρ ≈ 0.05, n=13). Do not freeze.
+
 ## Next work
 
-1. Treat the CB pedal metric as a 2024–2025 lead until 2023 can be explained or excluded with a pre-specified rule.
+1. Keep the CB pedal metric as an unfrozen 2024–2025 pattern under the all-class sign rule.
 2. Keep OL wave plant-burst as the OL lead until a holdout survives.
 3. Freeze the writeup only after a holdout that survives year, detector, leave-one-player, and football-sense checks.
