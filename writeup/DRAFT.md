@@ -46,7 +46,7 @@ Fold-pull clocks do not rank pass-block outcomes. Peak pull speed tracks forty.
 
 ## CB pedal clock fails measurement and year checks
 
-CB 45-degree time-to-5 is an early event (median 2.0 s). Pooled time-to-5 vs coverage EPA is ρ ≈ −0.53, n=41. 2023 is ρ ≈ −0.06. 2023 attempt reliability is ρ ≈ −0.30, and the median attempt gap is larger than the class IQR.
+CB 45-degree time-to-5 is an early event (median 2.0 s). It is a straight-stem clock, not a transition clock: 99.6% of events reach 5 yd/s before the 1.0-yard y-break, median |y| displacement at that frame is 0.13 yd, and the y-break arrives 2.1 s later. Time-to-5 vs y-break is ρ ≈ 0.01. Pooled time-to-5 vs coverage EPA is ρ ≈ −0.53, n=41. 2023 is ρ ≈ −0.06. 2023 attempt reliability is ρ ≈ −0.30, and the median attempt gap is larger than the class IQR. The later y-break is more reliable (attempt ρ ≈ 0.59, n=119) and does not rank coverage EPA (ρ ≈ 0.09). Post-break burst reliability is ρ ≈ 0.25.
 
 The 2024 class career link is a year-2 result: 2024-season EPA ρ ≈ −0.01, n=17; 2025-season EPA ρ ≈ −0.69, n=17. Career EPA tracks 2025, not 2024. Sunday translation exists in the pooled sample and in the 2024 class, including 2024 rookies, but movement translation is not a stable EPA ranking.
 

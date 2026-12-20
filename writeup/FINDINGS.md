@@ -79,7 +79,7 @@ A pre-specified 26-test family found year-unstable or detector-sensitive hits:
 
 ## CB 45-degree transition
 
-On `BACK_PEDAL_AND_TRANSITION_45_DEGREE_REACTION`, time-to-5 is an early event: median 2.0 s, 99% before 3 s. It is not a late-finish threshold.
+On `BACK_PEDAL_AND_TRANSITION_45_DEGREE_REACTION`, time-to-5 is an early event: median 2.0 s, 99% before 3 s. It is not a late-finish threshold. It is also not a transition clock. In 99.6% of 241 events, clip-start time-to-5 happens before the 1.0-yard y-break, and the path is still within 1.0 yard of the stem y at that frame. Median |y| displacement at time-to-5 is 0.13 yd. Median x displacement is 5.93 yd. Median y-break is 4.0 s, 2.1 s after time-to-5. Time-to-5 vs y-break is ρ ≈ 0.01, n=41. The locked clock is straight-stem acceleration. The named 45-degree break happens later.
 
 Coverage outcomes here are regular-season pass snaps with a coverage assignment.
 
@@ -195,6 +195,8 @@ The career tackle link is not a rookie-year ranking. Rookie tackles: 2023 ρ ≈
 NFL 2025 tackles, all classes, n=28: ρ ≈ −0.45, p≈0.016, carried by 2023 and 2025 draftees. Do not freeze a tackle board.
 
 Sunday translation for the 2024 class is already negative in 2024 (time-to-5 vs first-second displacement ρ ≈ −0.44, n=17) and stronger in 2025 (ρ ≈ −0.62, n=17). Movement translation is not the same as a stable EPA ranking.
+
+Geometry-locked companions do not rescue a transition ranking. Y-break attempt reliability is ρ ≈ 0.59, n=119. Post-break 1-second burst reliability is only ρ ≈ 0.25. Y-break vs coverage EPA is ρ ≈ 0.09, n=41. Post-break burst vs EPA is ρ ≈ 0.21. 2024 y-break vs EPA reverses to ρ ≈ 0.56, n=18. After forty, size, and draft, y-break residual vs EPA is ρ ≈ 0.17, n=36. Do not switch the locked primary to a break clock after seeing these outcomes.
 
 Do not freeze. CB time-to-5 stays unfrozen.
 
@@ -357,7 +359,7 @@ Sunday DL get-off is the board a scout can use today, including inside EDGE and 
 
 1. Keep reporting the pooled OL career and rookie sack links, and state that tackle rookies do not carry that ranking.
 2. Keep pass-pro time-to-2 unfrozen. Do not use PASS_RUSH_DROP brake while attempt reliability is zero.
-3. Treat the 2024 CB career link as year-2. Do not rescue 2023 with a different clock.
+3. Treat the 2024 CB career link as year-2. Do not rescue 2023 with a different clock. The 45-degree time-to-5 clock is stem acceleration; the later break clocks do not rank coverage EPA.
 4. Keep BODY_CONTROL displacement vs pressure unfrozen. The pooled increment is interior-led and 2025 fails. Sunday translation exists and still does not create a 2025 ranking.
 5. Keep long-pull time-to-5 vs pressure unfrozen. 2025 carries the pooled hit, and sack does not follow.
 6. Keep DL short-zone displacement unfrozen. Pressure residual holds, 2023 pressure misses, the 2025 inside analogue is n=10 with a weak pressure link, and the pressure link weakens after the |z|>2 sensitivity check. Coverage EPA is a thin football-sense check (n=13).
