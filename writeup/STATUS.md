@@ -5,6 +5,6 @@
 - Public notebook: not yet published
 - GitHub: https://github.com/mlhzer/nfl-big-data-bowl-2027
 - Local data downloaded and converted
-- Current research focus: CB pedal claim blocked by the all-class sign rule; OL wave plant-burst remains the OL lead; EDGE Sunday tracking remains the validation layer
+- Current research focus: OL wave burst is the only all-class sign survivor with a real pooled link; CB time-to-5 stays unfrozen; EDGE Sunday tracking remains the validation layer
 
 This is a judged analytics competition. There is no live numeric leaderboard of model scores. Placement is determined by NFL club analytics judges after the 6 January 2027 deadline.

@@ -127,8 +127,25 @@ IQR screens would drop 2023, but those cuts were not locked before the miss was 
 
 OL ≥40 snaps, n=73: burst vs sack ρ ≈ −0.41. All three classes keep the negative sack sign, but only 2024 clears p=0.05. Train 2023–24 / test 2025 sack model: plus test ρ ≈ 0.15, p≈0.49, n=22. Tackle 2024 still misses (ρ ≈ 0.05, n=13). Do not freeze.
 
+## 2024 tackle miss
+
+2024 tackles with ≥40 snaps, n=13: burst vs sack ρ ≈ 0.05. Pressure is also weak (ρ ≈ −0.18). Sack-rate IQR is only 0.003. Leave-one-out rho stays between −0.20 and 0.17. High-snap 2024 tackles (≥400) flip to ρ ≈ 0.29, n=8. The miss is not a clip-length issue: 2024 tackle wave clips are the longest class (median 17.4 s). The board does not line up: Roger Rosengarten has the highest 2024 burst and a high sack rate; Joe Alt has a low burst and a low sack rate.
+
+## Short 2024 CB clips
+
+2024 45-degree clips are short (median 5.9 s), but every drill event still covers 5 s and every player reaches 5 yd/s. After residualizing on clip duration, 2024 CB speed-at-2 s vs EPA stays ρ ≈ 0.52, p≈0.027, and time-to-5 vs EPA stays ρ ≈ −0.54, p≈0.020. Short 2024 clips do not create the 2024 CB link.
+
+## All-class sign scan
+
+- OL burst vs sack keeps a negative sign in 2023, 2024, and 2025.
+- OL burst vs pressure keeps a negative sign in all three classes.
+- CB time-to-5 vs EPA keeps a negative sign in all three classes, but 2023 is only ρ ≈ −0.06.
+- CB speed-at-2 s fails the sign rule because 2023 is ρ ≈ −0.03.
+
+Same sign is necessary and not sufficient. A near-zero 2023 CB class still blocks a freeze.
+
 ## Next work
 
-1. Keep the CB pedal metric as an unfrozen 2024–2025 pattern under the all-class sign rule.
-2. Keep OL wave plant-burst as the OL lead until a holdout survives.
+1. Keep OL burst vs sack as the only current metric with a stable all-class sign and a real pooled link.
+2. Do not treat CB time-to-5 as frozen while 2023 remains near zero.
 3. Freeze the writeup only after a holdout that survives year, detector, leave-one-player, and football-sense checks.
