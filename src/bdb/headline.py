@@ -1,0 +1,221 @@
+"""Headline recomputation for the public notebook.
+
+Uses local processed parquet when present. On Kaggle, falls back to the
+competition CSVs under /kaggle/input. Sunday boards use precomputed play
+kinematics when that artifact exists.
+"""
+
+from __future__ import annotations
+
+from pathlib import Path
+
+import numpy as np
+import pandas as pd
+from scipy.stats import spearmanr
+
+ROOT = Path(__file__).resolve().parents[2]
+PROC = ROOT / "data" / "processed"
+RAW = ROOT / "data" / "raw"
+OUT = ROOT / "outputs"
+KAGGLE = Path("/kaggle/input/nfl-big-data-bowl-2027")
+
+OL_POS = {"T", "G", "C"}
+DL_POS = {"EDGE", "INTERIOR_LINE", "OLB", "MLB", "DL"}
+CB_POS = {"CB", "SLOT_CB", "HIGH_SAFETY", "BOX_SAFETY"}
+EDGE = {"DE", "OLB"}
+FIVE = "FIVE_YARD_WAVE_DRILL_SLIDE_AND_SHUFFLE"
+
+
+def _read_table(stem: str) -> pd.DataFrame:
+    parquet = PROC / f"{stem}.parquet"
+    if parquet.exists():
+        return pd.read_parquet(parquet)
+    for folder in (RAW, KAGGLE, Path("/kaggle/input")):
+        csv = folder / f"{stem}.csv"
+        if csv.exists():
+            return pd.read_csv(csv, na_values=["NA"])
+        nested = folder / "nfl-big-data-bowl-2027" / f"{stem}.csv"
+        if nested.exists():
+            return pd.read_csv(nested, na_values=["NA"])
+    raise FileNotFoundError(stem)
+
+
+def num(s):
+    return pd.to_numeric(s, errors="coerce")
+
+
+def pair(df, a, b, min_n=8):
+    d = df[[a, b]].apply(num).dropna()
+    if len(d) < min_n or d[a].nunique() < 3:
+        return {"n": int(len(d)), "rho": None, "p": None}
+    rho, p = spearmanr(d[a], d[b])
+    return {"n": int(len(d)), "rho": float(rho), "p": float(p)}
+
+
+def as_bool(s: pd.Series) -> pd.Series:
+    if s.dtype == bool:
+        return s.fillna(False)
+    return s.astype(str).str.lower().isin(["true", "1", "1.0", "y", "yes"])
+
+
+def forty_time(g: pd.DataFrame) -> float:
+    d = g.sort_values("time")
+    s = d.s.to_numpy(float)
+    x = d.x.to_numpy(float)
+    y = d.y.to_numpy(float)
+    onset = 0
+    hit = np.where(s >= 1.0)[0]
+    if hit.size:
+        onset = int(hit[0])
+    step = np.hypot(np.diff(x[onset:], prepend=x[onset]), np.diff(y[onset:], prepend=y[onset]))
+    step[0] = 0.0
+    dist = np.cumsum(step)
+    for i in range(1, len(dist)):
+        if dist[i] >= 40.0:
+            prev = dist[i - 1]
+            frac = 0.0 if dist[i] == prev else (40.0 - prev) / (dist[i] - prev)
+            return float((i - 1 + frac) * 0.1)
+    return np.nan
+
+
+def wave_burst(g: pd.DataFrame) -> float:
+    d = g.sort_values("time")
+    s = d.s.to_numpy(float)
+    if len(s) <= 10:
+        return np.nan
+    gain = s[10:] - s[:-10]
+    return float(np.nanmax(gain)) if np.isfinite(gain).any() else np.nan
+
+
+def onset_time_to_5(g: pd.DataFrame) -> float:
+    d = g.sort_values("time")
+    s = d.s.to_numpy(float)
+    onset = 0
+    hit = np.where(s >= 1.0)[0]
+    if hit.size:
+        onset = int(hit[0])
+    t5 = np.where(s[onset:] >= 5.0)[0]
+    return float(t5[0] * 0.1) if t5.size else np.nan
+
+
+def load_frames() -> dict[str, pd.DataFrame]:
+    tracking = _read_table("combine_tracking")
+    tracking = tracking[tracking.entity_type == "PLAYER"].copy()
+    return {
+        "tracking": tracking,
+        "players": _read_table("players"),
+        "combine": _read_table("combine_results"),
+        "plays": _read_table("player_play"),
+        "games": _read_table("games"),
+    }
+
+
+def outcome_boards(frames: dict[str, pd.DataFrame]) -> dict[str, pd.DataFrame]:
+    plays = frames["plays"].merge(frames["games"][["game_id", "season", "season_type"]], on="game_id")
+    reg = plays[plays.season_type == "REG"].copy()
+    for c in ["sack_allowed", "player_get_off", "expected_points_added", "sack", "time_to_pressure"]:
+        if c in reg.columns:
+            reg[c] = num(reg[c])
+    ol = reg[reg.pressure_allowed.notna() & reg.lined_up_position.astype(str).isin(OL_POS)].copy()
+    ol["pressure"] = as_bool(ol.pressure_allowed)
+    ol_board = ol.groupby("nfl_id").agg(
+        pass_block_snaps=("play_id", "size"),
+        sack_rate=("sack_allowed", "mean"),
+        pressure_rate=("pressure", "mean"),
+    )
+    rush = reg[reg.player_get_off.notna() & reg.lined_up_position.astype(str).isin(DL_POS)].copy()
+    rush["got_pressure"] = rush.time_to_pressure.notna() | rush.sack.fillna(0).gt(0)
+    dl_board = rush.groupby("nfl_id").agg(
+        rush_snaps=("play_id", "size"),
+        mean_get_off=("player_get_off", "mean"),
+        pressure_rate_def=("got_pressure", "mean"),
+    )
+    cov = reg[
+        reg.lined_up_position.astype(str).isin(CB_POS)
+        & reg.coverage_assignment.notna()
+        & (reg.coverage_assignment.astype(str) != "NO_ASSIGNMENT")
+        & reg.pass_result.notna()
+    ].copy()
+    cb_board = cov.groupby("nfl_id").agg(
+        cov_pass_snaps=("play_id", "size"),
+        coverage_epa=("expected_points_added", "mean"),
+    )
+    return {"reg": reg, "ol": ol_board, "dl": dl_board, "cb": cb_board}
+
+
+def recompute() -> dict:
+    frames = load_frames()
+    boards = outcome_boards(frames)
+    tracking = frames["tracking"]
+    players = frames["players"]
+    combine = frames["combine"]
+
+    forty_events = []
+    for _, g in tracking[tracking.drill_name == "FORTY_YARD_DASH"].groupby("event_id"):
+        forty_events.append({"nfl_id": int(g.nfl_id.iloc[0]), "track_forty": forty_time(g)})
+    forty_player = pd.DataFrame(forty_events).groupby("nfl_id").track_forty.mean().reset_index()
+    forty_board = combine[["nfl_id", "forty"]].merge(forty_player, on="nfl_id").dropna()
+
+    wave = []
+    for _, g in tracking[tracking.drill_name == FIVE].groupby("event_id"):
+        wave.append({"nfl_id": int(g.nfl_id.iloc[0]), "burst_1s": wave_burst(g)})
+    wave_player = pd.DataFrame(wave).groupby("nfl_id").burst_1s.mean().reset_index()
+    ol = (
+        players.merge(combine[["nfl_id", "combine_position", "forty"]], on="nfl_id", how="left")
+        .merge(boards["ol"], on="nfl_id", how="left")
+        .merge(wave_player, on="nfl_id", how="left")
+    )
+    ol40 = ol[(ol.combine_position == "OL") & (ol.pass_block_snaps.fillna(0) >= 40)]
+
+    t90 = []
+    for _, g in tracking[tracking.drill_name == "BACK_PEDAL_AND_90_DEGREE_BREAK_TO_BALL"].groupby("event_id"):
+        t90.append({"nfl_id": int(g.nfl_id.iloc[0]), "t90": onset_time_to_5(g)})
+    t90_player = pd.DataFrame(t90).groupby("nfl_id").t90.mean().reset_index()
+    cb = (
+        players.merge(combine[["nfl_id", "combine_position", "forty"]], on="nfl_id", how="left")
+        .merge(boards["cb"], on="nfl_id", how="left")
+        .merge(t90_player, on="nfl_id", how="left")
+    )
+    # Locked CB board: nfl_position CB and >=40 coverage pass snaps.
+    cb40 = cb[cb.nfl_position.eq("CB") & (cb.cov_pass_snaps.fillna(0) >= 40)]
+
+    report = {
+        "forty_vs_official": pair(forty_board, "track_forty", "forty", min_n=20),
+        "ol40_n": int(len(ol40)),
+        "ol_burst_sack": pair(ol40, "burst_1s", "sack_rate"),
+        "ol_forty_sack": pair(ol40, "forty", "sack_rate"),
+        "ol_years_burst_sack": {str(int(y)): pair(g, "burst_1s", "sack_rate", min_n=6) for y, g in ol40.groupby("draft_year")},
+        "cb40_n": int(len(cb40)),
+        "cb_t90_epa": pair(cb40, "t90", "coverage_epa"),
+        "cb_forty_epa": pair(cb40, "forty", "coverage_epa"),
+        "cb_years_t90_epa": {str(int(y)): pair(g, "t90", "coverage_epa", min_n=6) for y, g in cb40.groupby("draft_year")},
+    }
+
+    kin_path = OUT / "game_play_kinematics.parquet"
+    if kin_path.exists():
+        kin = pd.read_parquet(kin_path)
+        rush = boards["reg"][
+            boards["reg"].player_get_off.notna() & boards["reg"].lined_up_position.astype(str).isin(DL_POS)
+        ]
+        sunday = (
+            kin.merge(rush[["game_id", "play_id", "nfl_id"]], on=["game_id", "play_id", "nfl_id"])
+            .groupby("nfl_id")
+            .disp_1s.mean()
+            .rename("sunday_disp")
+            .reset_index()
+        )
+        dl = (
+            players.merge(combine[["nfl_id", "combine_position", "forty"]], on="nfl_id", how="left")
+            .merge(boards["dl"], on="nfl_id", how="left")
+            .merge(sunday, on="nfl_id", how="left")
+        )
+        dl40 = dl[(dl.combine_position == "DL") & (dl.rush_snaps.fillna(0) >= 40)]
+        edge = dl40[dl40.nfl_position.isin(EDGE)]
+        report["dl40_n"] = int(len(dl40))
+        report["sunday_dl_disp_get_off"] = pair(dl40, "sunday_disp", "mean_get_off")
+        report["sunday_edge_disp_get_off"] = pair(edge, "sunday_disp", "mean_get_off")
+        report["dl_forty_get_off"] = pair(dl40, "forty", "mean_get_off")
+        report["sunday_edge_years_get_off"] = {
+            str(int(y)): pair(g, "sunday_disp", "mean_get_off", min_n=6) for y, g in edge.groupby("draft_year")
+        }
+    return report

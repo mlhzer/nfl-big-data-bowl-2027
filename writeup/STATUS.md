@@ -2,7 +2,7 @@
 
 - Competition entered: yes (`mlhzer`)
 - Kaggle writeup submitted: no
-- Public notebook: local skeleton updated; not yet published on Kaggle
+- Public notebook: local notebook recomputes headline checks; not yet published on Kaggle
 - GitHub: https://github.com/mlhzer/nfl-big-data-bowl-2027
 - Local data downloaded and converted
 - Current research focus: Sunday DL get-off is the usable board; short-zone pressure weakens after the outlier check; no Combine clock is frozen; public notebook still local
