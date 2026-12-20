@@ -48,6 +48,8 @@ CB 45-degree time-to-5 is an early event (median 2.0 s). Pooled time-to-5 vs cov
 
 The 2024 class career link is a year-2 result: 2024-season EPA ρ ≈ −0.01, n=17; 2025-season EPA ρ ≈ −0.69, n=17. Career EPA tracks 2025, not 2024. Sunday translation exists in the pooled sample and in the 2024 class, including 2024 rookies, but movement translation is not a stable EPA ranking.
 
+LINE / LINE_DRILL time-to-5 is more reliable (attempt ρ ≈ 0.50) and tracks career EPA at ρ ≈ −0.46, n=40. 2024 rookies show ρ ≈ −0.42, unlike the pedal clock. 2023 still misses. Unfrozen.
+
 ## WR / DB screens
 
 A large WR/TE/DB increment screen has no FDR survivor. Comeback brake collapsed after a stem-plant detector. Curl throttle is year-unstable and does not translate to Sunday.

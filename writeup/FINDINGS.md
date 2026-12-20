@@ -242,6 +242,12 @@ Pooled OL ≥40 snaps keep a similar sack sign in every NFL season:
 
 Pressure misses the 2023 season (ρ ≈ 0.02) and then holds in 2024 (ρ ≈ −0.41) and 2025 (ρ ≈ −0.40). The position that carries the sack sign still changes: 2023 guards ρ ≈ −0.42 n=10 and tackles ρ ≈ 0.09 n=6; 2024 tackles ρ ≈ −0.03 n=16; 2025 guards ρ ≈ 0.00 n=26 and tackles ρ ≈ −0.45 n=28. Same-season sack stability does not repair the tackle/guard swap or the 2024-class fade. Do not freeze.
 
+## CB LINE drill
+
+2023 uses `LINE`; 2024–2025 use `LINE_DRILL`. Median time-to-5 is 1.6 s in every class. Attempt reliability of time-to-5 is ρ ≈ 0.50, n=99.
+
+Corners overlapping the pedal board, n=40: LINE time-to-5 vs coverage EPA ρ ≈ −0.46, p≈0.003. The clock correlates with pedal time-to-5 (ρ ≈ 0.68). Year split: 2023 ρ ≈ −0.12 n=11; 2024 ρ ≈ −0.63 n=18; 2025 ρ ≈ −0.45 n=11. Unlike the pedal clock, 2024 LINE time-to-5 vs 2024-season EPA is ρ ≈ −0.42, n=17, p≈0.09. 2023 still misses every season. Do not freeze.
+
 ## Next work
 
 1. Keep reporting the pooled OL career and rookie sack links, and state that tackle rookies do not carry that ranking.
