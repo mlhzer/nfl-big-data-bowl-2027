@@ -1,0 +1,13 @@
+{
+  "n_events": 113,
+  "share_reached_5": 0.8849557522123894,
+  "median_duration_s": 7.0,
+  "median_peak_speed": 5.6,
+  "median_time_to_5": 5.7,
+  "share_late_peak": 0.9469026548672567,
+  "share_turn_before_t5": 0.99,
+  "median_turn_s": 4.7,
+  "median_min_speed_at_turn": 1.321425438,
+  "median_t5_minus_turn": 1.0,
+  "note": "RUN_AND_CLUB time-to-5 is a late recovery clock after the club turn."
+}
