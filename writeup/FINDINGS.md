@@ -22,6 +22,8 @@ Sunday tracking still validates inside EDGE (≥40 rush snaps, n=48):
 
 - First-second displacement vs official get-off: ρ ≈ −0.84
 - First-second displacement vs quick pressure: ρ ≈ 0.48
+- Get-off holds in every class: 2023 ρ ≈ −0.92 n=22; 2024 ρ ≈ −0.76 n=14; 2025 ρ ≈ −0.73 n=12
+- Quick pressure keeps a positive sign, but 2025 is ρ ≈ 0.25, n=12
 
 ## OL wave drill
 
@@ -328,6 +330,17 @@ Locked boards:
 
 A Combine tracking claim has to beat these stopwatches. The DL forty already ranks get-off. The OL and CB stopwatches leave more room, and those tracking clocks are still unfrozen.
 
+## Sunday scout boards
+
+Role-filtered Sunday first-second displacement:
+
+- DL ≥40 rush snaps, n=85: vs get-off ρ ≈ −0.89; vs pressure ρ ≈ 0.55. Get-off holds in every class (2023 −0.94, 2024 −0.84, 2025 −0.85). Pressure also holds (2023 0.62, 2024 0.63, 2025 0.40).
+- OL ≥40, n=73: vs sack ρ ≈ 0.29; vs pressure ρ ≈ 0.32. More early movement tracks worse protection. 2025 sack reverses (ρ ≈ −0.01, n=22).
+- CB ≥40, n=41: vs coverage EPA ρ ≈ 0.31. 2023 is ρ ≈ 0.10, n=12. Sunday movement is not a 2023 CB ranking.
+- WR targets ≥20, n=59: first-second displacement vs mean separation ρ ≈ 0.43. Year signs stay positive: 2023 ρ ≈ 0.39, 2024 ρ ≈ 0.21, 2025 ρ ≈ 0.60. Peak speed vs separation is ρ ≈ −0.12.
+
+Sunday DL get-off is the board a scout can use today. Sunday OL displacement is a distress signal and fails the 2025 sack check. Sunday WR displacement is year-same-sign and still needs a detector and football-sense writeup before any freeze.
+
 ## Next work
 
 1. Keep reporting the pooled OL career and rookie sack links, and state that tackle rookies do not carry that ranking.
@@ -338,4 +351,5 @@ A Combine tracking claim has to beat these stopwatches. The DL forty already ran
 6. Keep DL short-zone displacement unfrozen. Pressure residual holds, 2023 pressure misses, and the 2025 inside analogue is n=10 with a weak pressure link. Coverage EPA is a thin football-sense check (n=13).
 7. Remaining WR/TE routes and the 2025 flat-wheel clock do not create a freeze.
 8. Keep stopwatch baselines in the writeup. A tracking claim has to beat forty, and DL get-off is already a forty ranking.
-9. Freeze the writeup only after a holdout that survives year, detector, leave-one-player, position, and football-sense checks.
+9. Keep Sunday DL first-second displacement as the usable get-off and pressure board. Do not treat Sunday OL displacement as a set skill.
+10. Freeze the writeup only after a holdout that survives year, detector, leave-one-player, position, and football-sense checks.
