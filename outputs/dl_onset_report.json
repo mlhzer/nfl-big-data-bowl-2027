@@ -1,0 +1,56 @@
+{
+  "n_events": 457,
+  "links": {
+    "RUN_THE_HOOP_DRILL__onset_time_to_5__mean_get_off": {
+      "n": 77,
+      "rho": 0.6789643514405522,
+      "p": 1.1469640827943534e-11
+    },
+    "RUN_THE_HOOP_DRILL__onset_burst_1s__mean_get_off": {
+      "n": 78,
+      "rho": -0.28384265697954203,
+      "p": 0.011789448506431455
+    },
+    "RUN_THE_HOOP_DRILL__onset_peak_accel__quick_pressure_rate": {
+      "n": 78,
+      "rho": 0.3034126341864766,
+      "p": 0.006926054561254854
+    },
+    "PASS_RUSH_DRILL__onset_time_to_5__mean_get_off": {
+      "n": 85,
+      "rho": 0.3031102174168667,
+      "p": 0.004805022798809509
+    },
+    "PASS_RUSH_DRILL__onset_burst_1s__pressure_rate_def": {
+      "n": 85,
+      "rho": 0.26747055066537956,
+      "p": 0.013334404442374204
+    },
+    "PASS_RUSH_DRILL__onset_peak_accel__quick_pressure_rate": {
+      "n": 85,
+      "rho": 0.2629557909132733,
+      "p": 0.015041000810048364
+    },
+    "PASS_RUSH_DRILL__onset_peak_speed_15__pressure_rate_def": {
+      "n": 85,
+      "rho": 0.2837320200666931,
+      "p": 0.00850180655479303
+    },
+    "RUN_THE_HOOP_DRILL__onset_time_to_5__forty": {
+      "n": 62,
+      "rho": 0.7168255398875841,
+      "p": 5.6578211466545525e-11
+    },
+    "PASS_RUSH_DRILL__onset_time_to_5__sunday_time_to_4": {
+      "n": 85,
+      "rho": 0.294677226941975,
+      "p": 0.006188278191869887
+    }
+  },
+  "quick_pressure_r2_base": 0.28317177391696446,
+  "quick_pressure_r2_plus_onset_accel": 0.33790464326667724,
+  "onset_accel_p": 0.025871489097169267,
+  "get_off_r2_base": 0.5162404613898992,
+  "get_off_r2_plus_onset_hoop": 0.543855771972541,
+  "onset_hoop_p": 0.07088072852749944
+}

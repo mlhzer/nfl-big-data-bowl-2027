@@ -26,6 +26,8 @@ venv/
 outputs/cache/
 outputs/tmp/
 outputs/*.parquet
+outputs/*players*.csv
+outputs/dl_onset_events.csv
 
 # OS / IDE
 .DS_Store

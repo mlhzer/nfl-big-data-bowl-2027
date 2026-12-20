@@ -6,8 +6,8 @@ This is a judged analytics competition. Placement is not a live prediction leade
 
 The stopwatch records that a drill happened. Tracking records *how*. The useful signal is not a generic “Combine athleticism” residual. It is **drill-task matching**:
 
-- DL `PASS_RUSH_DRILL` acceleration vs NFL quick pressure
-- DL hoop / get-off translation
+- DL `PASS_RUSH_DRILL` onset burst vs NFL quick pressure
+- Do not treat hoop-drill clock time as a first-step measure; that drill includes a long setup
 - OL pass-set and shuttle change-of-direction vs pressure allowed
 - WR route-drill burst and path efficiency vs in-game separation
 - DB backpedal-transition speed vs coverage outcomes

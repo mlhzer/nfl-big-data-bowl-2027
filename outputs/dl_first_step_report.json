@@ -1,0 +1,241 @@
+{
+  "pass_rush_peak_accel_attempt_reliability": {
+    "rho": 0.3454787287640314,
+    "p": 0.0002866287563844301,
+    "n": 106
+  },
+  "links": {
+    "PASS_RUSH_DRILL__peak_accel__sunday_burst_1s": {
+      "rho": 0.34090287277701775,
+      "p": 0.0014097694260191427,
+      "n": 85
+    },
+    "PASS_RUSH_DRILL__peak_accel__quick_pressure_rate": {
+      "rho": 0.2649166336135653,
+      "p": 0.014277888928914519,
+      "n": 85
+    },
+    "PASS_RUSH_DRILL__peak_accel__pressure_rate_def": {
+      "rho": 0.2567497582623088,
+      "p": 0.017693200502735693,
+      "n": 85
+    },
+    "RUN_THE_HOOP_DRILL__time_to_5yds__mean_get_off": {
+      "rho": 0.6688445050633962,
+      "p": 2.969719940349305e-11,
+      "n": 77
+    },
+    "RUN_THE_HOOP_DRILL__time_to_5yds__sunday_time_to_4": {
+      "rho": 0.6297369907131447,
+      "p": 8.494585119625003e-10,
+      "n": 77
+    },
+    "sunday_time_to_4__mean_get_off": {
+      "rho": 0.6595122134129279,
+      "p": 6.712214134036623e-12,
+      "n": 85
+    },
+    "sunday_burst_1s__pressure_rate_def": {
+      "rho": 0.47714902743857424,
+      "p": 3.89340307784926e-06,
+      "n": 85
+    },
+    "sunday_disp_1s__quick_pressure_rate": {
+      "rho": 0.5189042174976372,
+      "p": 3.624118870907261e-07,
+      "n": 85
+    },
+    "forty__pressure_rate_def": {
+      "rho": -0.47811985595323686,
+      "p": 3.2544102569884944e-05,
+      "n": 69
+    },
+    "forty__quick_pressure_rate": {
+      "rho": -0.4354344906230952,
+      "p": 0.00018450882317721018,
+      "n": 69
+    },
+    "FORTY_YARD_DASH__forty_peak_speed__best__pressure_rate_def": {
+      "rho": 0.42319841976441447,
+      "p": 0.000323627907785982,
+      "n": 68
+    }
+  },
+  "models": {
+    "quick_pressure_baseline": {
+      "n": 69,
+      "r2": 0.28317177391696446,
+      "adj_r2": 0.2383700097867747,
+      "params": {
+        "const": 0.05664617996503351,
+        "forty": -0.0003235663217080605,
+        "combine_weight": -0.00016579626374686702,
+        "draft_overall_pick": -4.111567604284415e-05,
+        "ngs_athleticism_score": 0.00018621083305755227
+      },
+      "pvalues": {
+        "const": 0.3182726238937565,
+        "forty": 0.9833467034527664,
+        "combine_weight": 0.1652291532576819,
+        "draft_overall_pick": 0.02344415787501816,
+        "ngs_athleticism_score": 0.34593515457030066
+      }
+    },
+    "quick_pressure_plus_pass_rush_accel": {
+      "n": 69,
+      "r2": 0.320898491913282,
+      "adj_r2": 0.2670015468270346,
+      "params": {
+        "const": -0.007822663785715434,
+        "forty": 0.0056187312697779206,
+        "combine_weight": -0.0001680164563963754,
+        "draft_overall_pick": -4.4369667665293287e-05,
+        "ngs_athleticism_score": 0.0002972687773126441,
+        "PASS_RUSH_DRILL__peak_accel": 0.0063636686289432485
+      },
+      "pvalues": {
+        "const": 0.9047562380348003,
+        "forty": 0.7177989629062287,
+        "combine_weight": 0.15202405809494307,
+        "draft_overall_pick": 0.013521521820712827,
+        "ngs_athleticism_score": 0.14480837316549883,
+        "PASS_RUSH_DRILL__peak_accel": 0.06601882715592144
+      }
+    }
+  },
+  "holdout_2025": {
+    "n_train": 56,
+    "n_test": 29,
+    "spearman_pred_vs_actual": 0.38874872431488655,
+    "p": 0.11085316868972539,
+    "n_test_complete": 18,
+    "train_r2": 0.3257024427038422,
+    "baseline_spearman": 0.4297833118814579,
+    "baseline_p": 0.07506112902782727,
+    "baseline_train_r2": 0.31038472686140517
+  },
+  "board_top5": [
+    {
+      "display_name": "Will Anderson",
+      "draft_year": 2023,
+      "nfl_position": "DE",
+      "forty": 4.6,
+      "draft_overall_pick": 3.0,
+      "PASS_RUSH_DRILL__peak_accel": 4.883333333333333,
+      "quick_pressure_rate": 0.05472636815920398,
+      "qp_residual": 0.027350820560179963,
+      "pressure_rate_def": 0.1256218905472637,
+      "mean_get_off": 0.8408482586733292
+    },
+    {
+      "display_name": "Brenton Cox",
+      "draft_year": 2023,
+      "nfl_position": "DE",
+      "forty": 4.82,
+      "draft_overall_pick": 270.0,
+      "PASS_RUSH_DRILL__peak_accel": 5.172222221666667,
+      "quick_pressure_rate": 0.04,
+      "qp_residual": 0.02597218661745946,
+      "pressure_rate_def": 0.095,
+      "mean_get_off": 0.93430999904871
+    },
+    {
+      "display_name": "YaYa Diaby",
+      "draft_year": 2023,
+      "nfl_position": "OLB",
+      "forty": 4.51,
+      "draft_overall_pick": 82.0,
+      "PASS_RUSH_DRILL__peak_accel": 5.105555556666667,
+      "quick_pressure_rate": 0.045229681978798585,
+      "qp_residual": 0.021404563280534052,
+      "pressure_rate_def": 0.10459363957597173,
+      "mean_get_off": 0.9502628966320188
+    },
+    {
+      "display_name": "Cedric Johnson",
+      "draft_year": 2024,
+      "nfl_position": "DE",
+      "forty": 4.63,
+      "draft_overall_pick": 214.0,
+      "PASS_RUSH_DRILL__peak_accel": 4.6833333333333345,
+      "quick_pressure_rate": 0.037037037037037035,
+      "qp_residual": 0.01976439638450321,
+      "pressure_rate_def": 0.125,
+      "mean_get_off": 0.9555648165168585
+    },
+    {
+      "display_name": "Chop Robinson",
+      "draft_year": 2024,
+      "nfl_position": "OLB",
+      "forty": 4.48,
+      "draft_overall_pick": 21.0,
+      "PASS_RUSH_DRILL__peak_accel": 4.894444443333331,
+      "quick_pressure_rate": 0.046089385474860335,
+      "qp_residual": 0.01841231740879798,
+      "pressure_rate_def": 0.11871508379888268,
+      "mean_get_off": 0.8450223466162908
+    }
+  ],
+  "board_bottom5": [
+    {
+      "display_name": "Ty Robinson",
+      "draft_year": 2025,
+      "nfl_position": "DT",
+      "forty": 4.83,
+      "draft_overall_pick": 111.0,
+      "PASS_RUSH_DRILL__peak_accel": 4.173603058333333,
+      "quick_pressure_rate": 0.0,
+      "qp_residual": -0.01684469162490322,
+      "pressure_rate_def": 0.0,
+      "mean_get_off": 1.0931999932635912
+    },
+    {
+      "display_name": "Robert Beal",
+      "draft_year": 2023,
+      "nfl_position": "DE",
+      "forty": 4.48,
+      "draft_overall_pick": 173.0,
+      "PASS_RUSH_DRILL__peak_accel": 5.072222223333332,
+      "quick_pressure_rate": 0.004784688995215311,
+      "qp_residual": -0.017072431922873787,
+      "pressure_rate_def": 0.05263157894736842,
+      "mean_get_off": 0.993143541676006
+    },
+    {
+      "display_name": "Yasir Abdullah",
+      "draft_year": 2023,
+      "nfl_position": "OLB",
+      "forty": 4.47,
+      "draft_overall_pick": 136.0,
+      "PASS_RUSH_DRILL__peak_accel": 3.9833333333333343,
+      "quick_pressure_rate": 0.006756756756756757,
+      "qp_residual": -0.01782584125748626,
+      "pressure_rate_def": 0.05405405405405406,
+      "mean_get_off": 0.9041013488092938
+    },
+    {
+      "display_name": "Tyler Baron",
+      "draft_year": 2025,
+      "nfl_position": "DE",
+      "forty": 4.62,
+      "draft_overall_pick": 176.0,
+      "PASS_RUSH_DRILL__peak_accel": 4.334156513333332,
+      "quick_pressure_rate": 0.0,
+      "qp_residual": -0.019213786610125922,
+      "pressure_rate_def": 0.04411764705882353,
+      "mean_get_off": 1.030470586874906
+    },
+    {
+      "display_name": "Kyle Kennard",
+      "draft_year": 2025,
+      "nfl_position": "OLB",
+      "forty": 4.73,
+      "draft_overall_pick": 125.0,
+      "PASS_RUSH_DRILL__peak_accel": 4.528657596666666,
+      "quick_pressure_rate": 0.0,
+      "qp_residual": -0.020741574883509105,
+      "pressure_rate_def": 0.02040816326530612,
+      "mean_get_off": 0.904387757486227
+    }
+  ]
+}
