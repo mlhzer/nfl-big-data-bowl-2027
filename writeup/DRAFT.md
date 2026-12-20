@@ -8,7 +8,7 @@ The stopwatch records that a drill happened. Tracking records how. This project 
 
 Combine `dis` is metres; game `dis` is yards. Path length is rebuilt from `x`/`y`. Acceleration is unsigned, so braking comes from signed speed change. `dir` is masked below about 1.5 yd/s. Outcomes use regular-season snaps only. The sample is 510 prospects from the 2023–2025 Combines.
 
-Onset-aligned tracking time to 40 yards reconstructs the official forty at ρ ≈ 0.90, n=363. Median absolute error is 0.19 s. Tracking is slower because the clock starts at the first frame ≥1 yd/s. 205 of 793 forty clips end before 40 yards after that onset. Two clips restart. The measurement layer is real. A reconstructed forty is still the official stopwatch, not a new trait.
+Onset-aligned tracking time to 40 yards reconstructs the official forty at ρ ≈ 0.90, n=363. Median absolute error is 0.19 s. Tracking is slower because the clock starts at the first frame ≥1 yd/s. 205 of 793 forty clips end before 40 yards after that onset. Two clips restart. Three-cone time to 20 yards tracks the official cone at ρ ≈ 0.73, n=148. Short-shuttle clips do not cover the official 20-yard path: median span is 7.3 yd, and only 1 of 223 events reaches 20 yards. The measurement layer is real for the forty and incomplete for the shuttle. A reconstructed stopwatch is still the official time, not a new trait.
 
 ## Sunday EDGE tracking is the validation layer
 

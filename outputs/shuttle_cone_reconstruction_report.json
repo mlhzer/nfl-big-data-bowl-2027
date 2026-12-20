@@ -1,0 +1,133 @@
+{
+  "short_shuttle": {
+    "n_events": 223,
+    "n_players": 170,
+    "median_path_yd": 15.056440418752123,
+    "n_events_reaching_needed_path": 1,
+    "n_broken_events": 12,
+    "median_xspan_yd": 7.299999999999997,
+    "n_events_xspan_ge_9": 1,
+    "clip_vs_official": {
+      "n": 160,
+      "rho": 0.4880484651246813,
+      "p": 5.902003218616368e-11
+    },
+    "t20_vs_official": {
+      "n": 1,
+      "rho": null,
+      "p": null
+    },
+    "t22_vs_official": {
+      "n": 1,
+      "rho": null,
+      "p": null
+    },
+    "t20_attempt_reliability": {
+      "n": 0,
+      "rho": null,
+      "p": null
+    },
+    "years_t20": {
+      "2023": {
+        "n": 0,
+        "rho": null,
+        "p": null
+      },
+      "2024": {
+        "n": 1,
+        "rho": null,
+        "p": null
+      },
+      "2025": {
+        "n": 0,
+        "rho": null,
+        "p": null
+      }
+    },
+    "years_clip": {
+      "2023": {
+        "n": 45,
+        "rho": 0.8191499029953933,
+        "p": 6.084544497712461e-12
+      },
+      "2024": {
+        "n": 54,
+        "rho": 0.4396448624447672,
+        "p": 0.0008801875981222719
+      },
+      "2025": {
+        "n": 61,
+        "rho": 0.3709865078749132,
+        "p": 0.003246574215376731
+      }
+    },
+    "median_abs_err_t20": 1.3351122329759955,
+    "median_bias_t20": 1.3351122329759955
+  },
+  "three_cone": {
+    "n_events": 203,
+    "n_players": 160,
+    "median_path_yd": 22.723455873948897,
+    "n_events_reaching_needed_path": 196,
+    "n_broken_events": 3,
+    "median_xspan_yd": 6.166666669999998,
+    "n_events_xspan_ge_9": 0,
+    "clip_vs_official": {
+      "n": 150,
+      "rho": 0.7874773867520698,
+      "p": 6.48430518765121e-33
+    },
+    "t20_vs_official": {
+      "n": 148,
+      "rho": 0.7300922999957726,
+      "p": 6.469636896395814e-26
+    },
+    "t22_vs_official": {
+      "n": 107,
+      "rho": 0.690257905826051,
+      "p": 1.9588007104832865e-16
+    },
+    "t20_attempt_reliability": {
+      "n": 34,
+      "rho": 0.7588999236058059,
+      "p": 1.9762138396271357e-07
+    },
+    "years_t20": {
+      "2023": {
+        "n": 40,
+        "rho": 0.6595355564991325,
+        "p": 3.68050607175145e-06
+      },
+      "2024": {
+        "n": 55,
+        "rho": 0.8112888148750597,
+        "p": 5.886785004954262e-14
+      },
+      "2025": {
+        "n": 53,
+        "rho": 0.6869619632531426,
+        "p": 1.3466626654263746e-08
+      }
+    },
+    "years_clip": {
+      "2023": {
+        "n": 40,
+        "rho": 0.8046364550249975,
+        "p": 3.9381323645082723e-10
+      },
+      "2024": {
+        "n": 56,
+        "rho": 0.886413368993875,
+        "p": 1.0472151255350213e-19
+      },
+      "2025": {
+        "n": 54,
+        "rho": 0.6786494283002371,
+        "p": 1.7046994176872846e-08
+      }
+    },
+    "median_abs_err_t20": 0.22788981024050337,
+    "median_bias_t20": -0.191885172660899
+  },
+  "shuttle_note": "Official shuttle is 20 yards. Tracking reconstruction is withheld unless the path reaches 20 yards."
+}

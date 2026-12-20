@@ -306,6 +306,8 @@ TE in-route speed-drop vs break separation is ρ ≈ −0.04, n=17. TE flat-rout
 
 Onset-aligned tracking time to 40 yards vs the official forty is ρ ≈ 0.90, n=363. Median absolute error is 0.19 s, and tracking is 0.19 s slower because onset starts at the first frame ≥1 yd/s. Attempt reliability is ρ ≈ 0.87, n=225. Year links: 2023 ρ ≈ 0.93, 2024 ρ ≈ 0.85, 2025 ρ ≈ 0.95. 205 of 793 events end before 40 yards after that onset; the median shortfall is 0.25 yd. Two clips restart after onset. This validates the measurement layer. It is not a new ranking.
 
+Short-shuttle tracking does not reconstruct the official 20-yard shuttle. Median path is 15.1 yd, median x-span is 7.3 yd, and only 1 of 223 events reaches 20 yards. Onset-aligned clip time vs official shuttle is ρ ≈ 0.49, n=160, and the year links fall from 0.82 in 2023 to 0.37 in 2025. Three-cone tracking is usable but weaker than the forty: time to 20 yards vs official cone is ρ ≈ 0.73, n=148; onset-aligned clip time is ρ ≈ 0.79, n=150. Attempt reliability of the 20-yard cone clock is ρ ≈ 0.76, n=34.
+
 ## 2025 flat-wheel and short-zone coverage
 
 `SHORT_ZONE_BREAK_FLAT_WHEEL` is a long 2025 clip with a late plant (median 6.65 s). Recovery burst vs get-off is ρ ≈ −0.17, n=11, and vs pressure is ρ ≈ −0.12. The short-zone drill is a drop, so coverage EPA is a football-sense check. DL with the 2023–2024 drill and ≥20 coverage pass snaps, n=13: first-second displacement vs coverage EPA ρ ≈ −0.47, p≈0.10. 2024 has only n=5. Do not freeze.
