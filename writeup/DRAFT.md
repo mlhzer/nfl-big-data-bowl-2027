@@ -50,6 +50,8 @@ The 2024 class career link is a year-2 result: 2024-season EPA ρ ≈ −0.01, n
 
 LINE / LINE_DRILL time-to-5 is more reliable (attempt ρ ≈ 0.50) and tracks career EPA at ρ ≈ −0.46, n=40. 2024 rookies show ρ ≈ −0.42, unlike the pedal clock. 2023 still misses. Unfrozen.
 
+The 90-degree break clock keeps a negative career sign in every class, including 2023 (ρ ≈ −0.43, n=12). Season splits fail: 2023 rookies reverse and 2024 rookies are near zero. Unfrozen.
+
 ## WR / DB screens
 
 A large WR/TE/DB increment screen has no FDR survivor. Comeback brake collapsed after a stem-plant detector. Curl throttle is year-unstable and does not translate to Sunday.

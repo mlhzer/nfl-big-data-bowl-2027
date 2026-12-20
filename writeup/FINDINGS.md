@@ -248,6 +248,14 @@ Pressure misses the 2023 season (ρ ≈ 0.02) and then holds in 2024 (ρ ≈ −
 
 Corners overlapping the pedal board, n=40: LINE time-to-5 vs coverage EPA ρ ≈ −0.46, p≈0.003. The clock correlates with pedal time-to-5 (ρ ≈ 0.68). Year split: 2023 ρ ≈ −0.12 n=11; 2024 ρ ≈ −0.63 n=18; 2025 ρ ≈ −0.45 n=11. Unlike the pedal clock, 2024 LINE time-to-5 vs 2024-season EPA is ρ ≈ −0.42, n=17, p≈0.09. 2023 LINE time-to-5 IQR is 0.25 s, wider than the pedal clock, and 2023 still misses every season. After residualizing on pedal time-to-5, LINE time-to-5 vs EPA is ρ ≈ −0.26, n=40, p≈0.11. Sunday translation is weak pooled (time-to-5 vs first-second coverage displacement ρ ≈ −0.26, n=40) and 2023 reverses (ρ ≈ 0.27). Do not freeze.
 
+## CB 90-degree break
+
+`BACK_PEDAL_AND_90_DEGREE_BREAK_TO_BALL` time-to-5 is early (median 2.3 s). Almost every player has one attempt.
+
+Corners ≥40, n=41: time-to-5 vs coverage EPA ρ ≈ −0.44, p≈0.004, independent of forty (ρ ≈ 0.07). All three classes keep the negative sign: 2023 ρ ≈ −0.43, 2024 ρ ≈ −0.14, 2025 ρ ≈ −0.28. Sunday translation is ρ ≈ −0.31, p≈0.050.
+
+Season splits fail the freeze: 2023 rookies ρ ≈ 0.22, n=9; 2024 rookies ρ ≈ −0.04, n=17; 2025 ρ ≈ −0.28, n=11. 2025 time-to-5 IQR is 0.15 s. Do not freeze.
+
 ## Next work
 
 1. Keep reporting the pooled OL career and rookie sack links, and state that tackle rookies do not carry that ranking.
