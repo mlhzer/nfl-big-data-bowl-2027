@@ -17,7 +17,7 @@ EDGE players with at least 40 rush snaps, n=48:
 - First-second displacement vs official get-off: ρ ≈ −0.84
 - First-second displacement vs quick pressure: ρ ≈ 0.48
 
-That is the clean translation result. EDGE get-off holds in every class: 2023 ρ ≈ −0.92, 2024 ρ ≈ −0.76, 2025 ρ ≈ −0.73. DL ≥40 rush snaps, n=85: Sunday first-second displacement vs get-off is ρ ≈ −0.89 and vs pressure is ρ ≈ 0.55, with the same signs in every class. Combine EDGE hoop and pass-rush features do not currently beat forty, weight, and draft slot. Hoop time-to-5 is a late-finish threshold, not a first-step clock. Thomas Incoom is the only DL who reaches 5 yd/s in the first 4 seconds of the hoop drill; his trace is continuous, and the drill itself is setup plus finish.
+That is the clean translation result. EDGE get-off holds in every class: 2023 ρ ≈ −0.92, 2024 ρ ≈ −0.76, 2025 ρ ≈ −0.73. DL ≥40 rush snaps, n=85: Sunday first-second displacement vs get-off is ρ ≈ −0.89 and vs pressure is ρ ≈ 0.55. Get-off holds inside EDGE (ρ ≈ −0.84, n=48) and interior (ρ ≈ −0.77, n=37). Pressure is weaker inside position, and 2025 EDGE is ρ ≈ 0.16, n=12. Combine EDGE hoop and pass-rush features do not currently beat forty, weight, and draft slot. Hoop time-to-5 is a late-finish threshold, not a first-step clock. Thomas Incoom is the only DL who reaches 5 yd/s in the first 4 seconds of the hoop drill; his trace is continuous, and the drill itself is setup plus finish.
 
 ## OL wave plant-burst is a real but unstable lead
 
@@ -72,7 +72,7 @@ A large WR/TE/DB increment screen has no FDR survivor. Comeback brake collapsed 
 
 ## What a scout can use today
 
-Use Sunday DL first-second displacement as a validated get-off and pressure trait. EDGE get-off holds in every class. The official forty already ranks DL get-off (ρ ≈ 0.71, n=69) and keeps that sign in every class. OL forty vs sack is weaker (ρ ≈ −0.25, n=59) and 2024 reverses. CB forty vs coverage EPA is ρ ≈ 0.16, n=36. Sunday OL first-second displacement tracks distress and fails the 2025 sack check. Sunday WR first-second displacement vs separation is ρ ≈ 0.43, n=59, with a positive sign in every class. That board tracks cushion, and the play-level link is tiny. Do not rank 2025 OL or CB prospects from a single Combine clock until a holdout survives year, detector, position, and football-sense checks. The holdout scoreboard in the public notebook shows why pooled links are not enough.
+Use Sunday DL first-second displacement as a validated get-off trait, including inside EDGE and interior. Do not treat the pooled pressure link as a 2025 EDGE ranking. EDGE get-off holds in every class. The official forty already ranks DL get-off (ρ ≈ 0.71, n=69) and keeps that sign in every class. OL forty vs sack is weaker (ρ ≈ −0.25, n=59) and 2024 reverses. CB forty vs coverage EPA is ρ ≈ 0.16, n=36. Sunday OL first-second displacement tracks distress and fails the 2025 sack check. Sunday WR first-second displacement vs separation is ρ ≈ 0.43, n=59, with a positive sign in every class. That board tracks cushion, and the play-level link is tiny. Do not rank 2025 OL or CB prospects from a single Combine clock until a holdout survives year, detector, position, and football-sense checks. The holdout scoreboard in the public notebook shows why pooled links are not enough.
 
 ## Next work
 

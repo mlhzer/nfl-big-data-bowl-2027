@@ -334,14 +334,16 @@ A Combine tracking claim has to beat these stopwatches. The DL forty already ran
 
 Role-filtered Sunday first-second displacement:
 
-- DL ≥40 rush snaps, n=85: vs get-off ρ ≈ −0.89; vs pressure ρ ≈ 0.55. Get-off holds in every class (2023 −0.94, 2024 −0.84, 2025 −0.85). Pressure also holds (2023 0.62, 2024 0.63, 2025 0.40).
+- DL ≥40 rush snaps, n=85: vs get-off ρ ≈ −0.89; vs pressure ρ ≈ 0.55. Get-off holds in every class (2023 −0.94, 2024 −0.84, 2025 −0.85). Pressure also holds pooled (2023 0.62, 2024 0.63, 2025 0.40).
+- Inside position, get-off still holds: EDGE n=48 ρ ≈ −0.84; interior n=37 ρ ≈ −0.77, and every interior class keeps the negative sign. Pressure is weaker inside position: EDGE ρ ≈ 0.47, with 2025 EDGE ρ ≈ 0.16 n=12; interior ρ ≈ 0.28, p≈0.09.
+- Named sense: Chop Robinson and Will Anderson sit at the fast end with get-off near 0.84 s. Nose tackles Keondre Coburn and P.J. Mustipher sit at the slow end with get-off above 1.19 s.
 - OL ≥40, n=73: vs sack ρ ≈ 0.29; vs pressure ρ ≈ 0.32. More early movement tracks worse protection. 2025 sack reverses (ρ ≈ −0.01, n=22).
 - CB ≥40, n=41: vs coverage EPA ρ ≈ 0.31. 2023 is ρ ≈ 0.10, n=12. Sunday movement is not a 2023 CB ranking.
 - WR targets ≥20, n=59: first-second displacement vs mean separation ρ ≈ 0.43. Year signs stay positive: 2023 ρ ≈ 0.39, 2024 ρ ≈ 0.21, 2025 ρ ≈ 0.60. Peak speed vs separation is ρ ≈ −0.12.
 
 Sunday WR displacement tracks cushion (ρ ≈ 0.54) and cushion tracks separation (ρ ≈ 0.58). After cushion, displacement vs separation is ρ ≈ 0.30, n=59, p≈0.022. Play-level displacement vs separation is only ρ ≈ 0.06, n=33,145. The WR board is partly an alignment trait.
 
-Sunday DL get-off is the board a scout can use today. Sunday OL displacement is a distress signal and fails the 2025 sack check. Sunday WR displacement stays unfrozen after the cushion check.
+Sunday DL get-off is the board a scout can use today, including inside EDGE and interior. Sunday DL pressure is a pooled ranking and fails the 2025 EDGE check. Sunday OL displacement is a distress signal and fails the 2025 sack check. Sunday WR displacement stays unfrozen after the cushion check. OL wave named checks are mixed: Zach Frazier is high-burst and low-sack, and Tate Ratledge is low-burst and low-sack.
 
 ## Next work
 

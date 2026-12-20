@@ -1,0 +1,262 @@
+{
+  "dl_fastest_sunday": [
+    {
+      "display_name": "Chop Robinson",
+      "draft_year": 2024,
+      "nfl_position": "OLB",
+      "sunday_disp": 2.359956472055033,
+      "mean_get_off": 0.8450223466162908,
+      "pressure_rate_def": 0.11871508379888268
+    },
+    {
+      "display_name": "Will Anderson",
+      "draft_year": 2023,
+      "nfl_position": "DE",
+      "sunday_disp": 2.318805331079822,
+      "mean_get_off": 0.8408482586733292,
+      "pressure_rate_def": 0.1256218905472637
+    },
+    {
+      "display_name": "Javon Solomon",
+      "draft_year": 2024,
+      "nfl_position": "DE",
+      "sunday_disp": 2.211810914652955,
+      "mean_get_off": 0.9553507113767459,
+      "pressure_rate_def": 0.11374407582938388
+    },
+    {
+      "display_name": "Isaiah Land",
+      "draft_year": 2023,
+      "nfl_position": "DE",
+      "sunday_disp": 2.1712647997949324,
+      "mean_get_off": 0.8324239150337551,
+      "pressure_rate_def": 0.07608695652173914
+    },
+    {
+      "display_name": "Isaiah McGuire",
+      "draft_year": 2023,
+      "nfl_position": "DE",
+      "sunday_disp": 2.1706993358455446,
+      "mean_get_off": 0.9003118940999787,
+      "pressure_rate_def": 0.0703883495145631
+    }
+  ],
+  "dl_slowest_sunday": [
+    {
+      "display_name": "Keondre Coburn",
+      "draft_year": 2023,
+      "nfl_position": "NT",
+      "sunday_disp": 1.4081061177769205,
+      "mean_get_off": 1.2060357161930628,
+      "pressure_rate_def": 0.044642857142857144
+    },
+    {
+      "display_name": "P.J. Mustipher",
+      "draft_year": 2023,
+      "nfl_position": "NT",
+      "sunday_disp": 1.4550658492565263,
+      "mean_get_off": 1.193108532317849,
+      "pressure_rate_def": 0.03875968992248062
+    },
+    {
+      "display_name": "Nesta Jade Silvera",
+      "draft_year": 2023,
+      "nfl_position": "DT",
+      "sunday_disp": 1.461652702201997,
+      "mean_get_off": 1.0737755043166026,
+      "pressure_rate_def": 0.0
+    },
+    {
+      "display_name": "Zion Logue",
+      "draft_year": 2024,
+      "nfl_position": "DT",
+      "sunday_disp": 1.5250484999777307,
+      "mean_get_off": 1.163413795931586,
+      "pressure_rate_def": 0.017241379310344827
+    },
+    {
+      "display_name": "Nazir Stackhouse",
+      "draft_year": 2025,
+      "nfl_position": "DT",
+      "sunday_disp": 1.5627607337336191,
+      "mean_get_off": 1.1398309905764077,
+      "pressure_rate_def": 0.014084507042253521
+    }
+  ],
+  "dl_best_get_off": [
+    {
+      "display_name": "Isaiah Land",
+      "draft_year": 2023,
+      "nfl_position": "DE",
+      "sunday_disp": 2.1712647997949324,
+      "mean_get_off": 0.8324239150337551
+    },
+    {
+      "display_name": "Will Anderson",
+      "draft_year": 2023,
+      "nfl_position": "DE",
+      "sunday_disp": 2.318805331079822,
+      "mean_get_off": 0.8408482586733292
+    },
+    {
+      "display_name": "Chop Robinson",
+      "draft_year": 2024,
+      "nfl_position": "OLB",
+      "sunday_disp": 2.359956472055033,
+      "mean_get_off": 0.8450223466162908
+    },
+    {
+      "display_name": "Isaiah Foskey",
+      "draft_year": 2023,
+      "nfl_position": "DE",
+      "sunday_disp": 2.1166880892898927,
+      "mean_get_off": 0.8880438582416165
+    },
+    {
+      "display_name": "Isaiah McGuire",
+      "draft_year": 2023,
+      "nfl_position": "DE",
+      "sunday_disp": 2.1706993358455446,
+      "mean_get_off": 0.9003118940999787
+    }
+  ],
+  "dl_worst_get_off": [
+    {
+      "display_name": "Eric Gregory",
+      "draft_year": 2025,
+      "nfl_position": "DT",
+      "sunday_disp": 1.6232437404363516,
+      "mean_get_off": 1.2671587325277782
+    },
+    {
+      "display_name": "Cameron Young",
+      "draft_year": 2023,
+      "nfl_position": "NT",
+      "sunday_disp": 1.5914080457725288,
+      "mean_get_off": 1.222265311041657
+    },
+    {
+      "display_name": "Keondre Coburn",
+      "draft_year": 2023,
+      "nfl_position": "NT",
+      "sunday_disp": 1.4081061177769205,
+      "mean_get_off": 1.2060357161930628
+    },
+    {
+      "display_name": "Tyrion Ingram-Dawkins",
+      "draft_year": 2025,
+      "nfl_position": "DE",
+      "sunday_disp": 1.696048279748263,
+      "mean_get_off": 1.2009115045049552
+    },
+    {
+      "display_name": "P.J. Mustipher",
+      "draft_year": 2023,
+      "nfl_position": "NT",
+      "sunday_disp": 1.4550658492565263,
+      "mean_get_off": 1.193108532317849
+    }
+  ],
+  "ol_burst_col": "burst_1s",
+  "ol_columns": [
+    "nfl_id",
+    "display_name",
+    "draft_year",
+    "nfl_position",
+    "pass_block_snaps",
+    "burst_1s",
+    "plant_burst_max",
+    "forty",
+    "sack_rate",
+    "pressure_rate",
+    "sunday_pass_disp_1s",
+    "draft_pick",
+    "plant_burst_mean",
+    "slide_peak",
+    "finish_peak"
+  ],
+  "ol_highest_burst": [
+    {
+      "display_name": "Zach Frazier",
+      "draft_year": 2024,
+      "nfl_position": "C",
+      "burst_1s": 5.206666667,
+      "sack_rate": 0.0049728752260397,
+      "pressure_rate": 0.0379746835443038
+    },
+    {
+      "display_name": "Ozzy Trapilo",
+      "draft_year": 2025,
+      "nfl_position": "T",
+      "burst_1s": 4.980997165,
+      "sack_rate": 0.0059055118110236,
+      "pressure_rate": 0.0669291338582677
+    },
+    {
+      "display_name": "Jordan McFadden",
+      "draft_year": 2023,
+      "nfl_position": "G",
+      "burst_1s": 4.97,
+      "sack_rate": 0.0105263157894736,
+      "pressure_rate": 0.1052631578947368
+    },
+    {
+      "display_name": "Christian Haynes",
+      "draft_year": 2024,
+      "nfl_position": "G",
+      "burst_1s": 4.956666667,
+      "sack_rate": 0.0088495575221238,
+      "pressure_rate": 0.0619469026548672
+    },
+    {
+      "display_name": "Cody Mauch",
+      "draft_year": 2023,
+      "nfl_position": "G",
+      "burst_1s": 4.883333333,
+      "sack_rate": 0.0098396501457725,
+      "pressure_rate": 0.086734693877551
+    }
+  ],
+  "ol_lowest_burst": [
+    {
+      "display_name": "Asim Richards",
+      "draft_year": 2023,
+      "nfl_position": "T",
+      "burst_1s": 2.5133333330000003,
+      "sack_rate": 0.0158227848101265,
+      "pressure_rate": 0.1329113924050632
+    },
+    {
+      "display_name": "Kelvin Banks",
+      "draft_year": 2025,
+      "nfl_position": "T",
+      "burst_1s": 2.599364876,
+      "sack_rate": 0.0118670886075949,
+      "pressure_rate": 0.0965189873417721
+    },
+    {
+      "display_name": "Tate Ratledge",
+      "draft_year": 2025,
+      "nfl_position": "G",
+      "burst_1s": 2.842263858,
+      "sack_rate": 0.0048622366288492,
+      "pressure_rate": 0.0486223662884927
+    },
+    {
+      "display_name": "Tyler Booker",
+      "draft_year": 2025,
+      "nfl_position": "G",
+      "burst_1s": 2.897429784,
+      "sack_rate": 0.013089005235602,
+      "pressure_rate": 0.0610820244328097
+    },
+    {
+      "display_name": "Peter Skoronski",
+      "draft_year": 2023,
+      "nfl_position": "G",
+      "burst_1s": 2.926666667,
+      "sack_rate": 0.0080552359033371,
+      "pressure_rate": 0.0937859608745684
+    }
+  ]
+}
