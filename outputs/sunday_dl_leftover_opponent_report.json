@@ -1,0 +1,155 @@
+{
+  "n": 85,
+  "n_complete_forty": 69,
+  "disp_opp_get_off": {
+    "n": 85,
+    "rho": -0.8882352941176469,
+    "p": 8.95738681493189e-30
+  },
+  "opp_get_off_after_forty_pos": {
+    "n": 69,
+    "rho": -0.7813299232736575,
+    "p": 2.3626392997774203e-15
+  },
+  "years": {
+    "2023": {
+      "n": 27,
+      "rho": -0.8058608058608058,
+      "p": 3.92664130242609e-07
+    },
+    "2024": {
+      "n": 24,
+      "rho": -0.7469565217391304,
+      "p": 2.7501839192801793e-05
+    },
+    "2025": {
+      "n": 18,
+      "rho": -0.7523219814241485,
+      "p": 0.0003160085731232911
+    }
+  },
+  "EDGE": {
+    "n": 38,
+    "forty_median": 4.665,
+    "hidden": [
+      {
+        "display_name": "Isaiah McGuire",
+        "draft_year": 2023,
+        "nfl_position": "DE",
+        "forty": 4.76,
+        "adj_get_off": -0.111,
+        "resid": -0.105,
+        "sunday_disp": 2.171
+      },
+      {
+        "display_name": "Kyle Kennard",
+        "draft_year": 2025,
+        "nfl_position": "OLB",
+        "forty": 4.73,
+        "adj_get_off": -0.11,
+        "resid": -0.097,
+        "sunday_disp": 2.029
+      },
+      {
+        "display_name": "Brenton Cox",
+        "draft_year": 2023,
+        "nfl_position": "DE",
+        "forty": 4.82,
+        "adj_get_off": -0.071,
+        "resid": -0.081,
+        "sunday_disp": 2.113
+      }
+    ],
+    "bust": [
+      {
+        "display_name": "Tyrus Wheat",
+        "draft_year": 2023,
+        "nfl_position": "DE",
+        "forty": 4.65,
+        "adj_get_off": 0.077,
+        "resid": 0.109,
+        "sunday_disp": 1.694
+      },
+      {
+        "display_name": "Tavius Robinson",
+        "draft_year": 2023,
+        "nfl_position": "OLB",
+        "forty": 4.66,
+        "adj_get_off": 0.07,
+        "resid": 0.1,
+        "sunday_disp": 1.784
+      },
+      {
+        "display_name": "Nick Hampton",
+        "draft_year": 2023,
+        "nfl_position": "OLB",
+        "forty": 4.58,
+        "adj_get_off": 0.032,
+        "resid": 0.083,
+        "sunday_disp": 1.939
+      }
+    ]
+  },
+  "INTERIOR": {
+    "n": 31,
+    "forty_median": 5.09,
+    "hidden": [
+      {
+        "display_name": "Zeek Biggers",
+        "draft_year": 2025,
+        "nfl_position": "DT",
+        "forty": 5.14,
+        "adj_get_off": -0.016,
+        "resid": -0.117,
+        "sunday_disp": 1.966
+      },
+      {
+        "display_name": "Siaki Ika",
+        "draft_year": 2023,
+        "nfl_position": "DT",
+        "forty": 5.39,
+        "adj_get_off": 0.073,
+        "resid": -0.078,
+        "sunday_disp": 1.748
+      },
+      {
+        "display_name": "Elijah Simmons",
+        "draft_year": 2025,
+        "nfl_position": "DT",
+        "forty": 5.37,
+        "adj_get_off": 0.102,
+        "resid": -0.045,
+        "sunday_disp": 1.565
+      }
+    ],
+    "bust": [
+      {
+        "display_name": "Byron Murphy",
+        "draft_year": 2024,
+        "nfl_position": "DT",
+        "forty": 4.87,
+        "adj_get_off": 0.145,
+        "resid": 0.098,
+        "sunday_disp": 1.693
+      },
+      {
+        "display_name": "DeWayne Carter",
+        "draft_year": 2024,
+        "nfl_position": "DT",
+        "forty": 4.99,
+        "adj_get_off": 0.155,
+        "resid": 0.084,
+        "sunday_disp": 1.618
+      },
+      {
+        "display_name": "Zacch Pickens",
+        "draft_year": 2023,
+        "nfl_position": "DT",
+        "forty": 4.89,
+        "adj_get_off": 0.105,
+        "resid": 0.055,
+        "sunday_disp": 1.653
+      }
+    ]
+  }
+}
