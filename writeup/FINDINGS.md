@@ -354,6 +354,18 @@ WR targets ≥20: fade time-to-5 vs mean separation is ρ ≈ −0.13, n=54. 202
 
 2023 is the only class with `SKILL_DRILLS_LB` tracking. Four players appear. Drill samples are 3–4 players, except short-zone with 14 events from those same four players. Do not rank linebackers from those boards.
 
+## CB man and zone companions
+
+Locked CB primary stays career coverage EPA vs 90-degree time-to-5, ρ ≈ −0.44, n=41. Man and zone EPA are companion splits. Man snaps ≥20, n=37: time-to-5 vs man EPA is ρ ≈ −0.30, p≈0.07. 2023 reverses (ρ ≈ 0.09, n=11). Zone snaps ≥20, n=41: time-to-5 vs zone EPA is ρ ≈ −0.37, p≈0.016. 2024 is ρ ≈ −0.12 and 2025 is ρ ≈ −0.02. Neither split repairs the season-split failure. Do not switch the locked primary. Do not freeze.
+
+## DL blitz companion
+
+Blitz snaps are regular-season DL snaps with `blitzing` true. DL ≥40 blitz snaps, n=81. Sunday first-second displacement vs get-off is ρ ≈ −0.91, and every class keeps that sign. That remains a first-movement measurement check.
+
+Displacement vs blitz pressure is ρ ≈ 0.72. All three classes keep a positive sign above 0.70. After forty, weight, height, and draft, residual ρ ≈ 0.47, n=65. After get-off, ρ ≈ 0.34. EDGE pressure is ρ ≈ 0.58, n=46. 2025 EDGE is ρ ≈ 0.32, n=11, p≈0.34.
+
+This is not a separate blitz role. 76% of get-off snaps are flagged blitz, 91% of blitz snaps have a get-off, and blitz snap counts track rush snap counts at ρ ≈ 0.99. The blitz pressure link is a cleaner pass-rush subset of the same Sunday board. 2025 EDGE still does not clear. Do not replace the get-off primary. Do not freeze.
+
 ## Safety run-support companion
 
 Run snaps are regular-season HIGH_SAFETY / BOX_SAFETY snaps with no pass result, after dropping nullified plays. Locked outcomes are tackle rate and assist rate. The locked board is nfl_position FS or SS with ≥40 run snaps, n=28.
@@ -442,5 +454,5 @@ Sunday DL get-off is the board a scout can use today, including inside EDGE and 
 7. Remaining WR/TE routes, the 2025 flat-wheel clock, and DL back-pedal clocks do not create a freeze. Interior front-start early peak stays unfrozen after the 2025 miss. 2025 clips rarely reach 5 yd/s in the first 4 seconds, so that year is a different speed pattern. PASS_RUSH_DRILL time-to-5 is a real rush clock and still fails EDGE, 2024, reliability, and the residual after forty. WR stem clocks and slot-strike year mix do not create a freeze. Post-corner time-to-5 is stem acceleration, the clock IQR is one tracking frame, and 2025 right-route stems are diagonal. Slot-sail time-to-5 is diagonal stem acceleration with a one-frame IQR. Red-zone fade time-to-5 is continuous diagonal acceleration, and 2023 does not keep the separation sign. TE route samples stay too small to rank.
 8. Keep stopwatch baselines in the writeup. A tracking claim has to beat forty, and DL get-off is already a forty ranking.
 9. Keep Sunday DL first-second displacement as the usable get-off and pressure board. The run-snap tackle-for-loss companion is EDGE-led, rare, and weaker after team adjustment. Do not treat Sunday OL displacement as a set skill. Do not treat the OL run-success companion as a player ranking after the team-adjustment miss.
-10. Keep CB 90 time-to-5 as the locked primary. The onset-aligned break clock explains that primary and still fails 2023 rookie and 2024 season checks. Do not switch clocks after seeing outcomes.
+10. Keep CB 90 time-to-5 as the locked primary. The onset-aligned break clock explains that primary and still fails 2023 rookie and 2024 season checks. Man and zone EPA splits do not repair that failure. Do not switch clocks after seeing outcomes.
 11. Freeze the writeup only after a holdout that survives year, detector, leave-one-player, position, and football-sense checks.
