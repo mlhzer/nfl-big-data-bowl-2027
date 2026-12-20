@@ -92,10 +92,19 @@ Corners with ≥40 coverage pass snaps, n=41:
 - Train 2023–24 / test 2025 model: plus test ρ ≈ 0.62, p≈0.054
 - Year split: 2024 ρ ≈ −0.69, n=18; 2025 ρ ≈ −0.50, n=11; 2023 ρ ≈ −0.06, n=12
 
-The sign is not “faster is better.” Slower time-to-5 currently tracks lower, better coverage EPA. Fast-half mean EPA is +0.054; slow-half mean EPA is −0.081. Time-to-5 is almost the same measure as speed at 2.0 s (ρ ≈ −0.94). Speed at 2.0 s vs coverage EPA is ρ ≈ 0.53. Safeties do not show the link. 2023 corners still show no link. Do not freeze until the 2023 miss and a Sunday pedal translation are resolved.
+The sign is not “faster is better.” Slower time-to-5 currently tracks lower, better coverage EPA. Fast-half mean EPA is +0.054; slow-half mean EPA is −0.081. Time-to-5 is almost the same measure as speed at 2.0 s (ρ ≈ −0.94). Speed at 2.0 s vs coverage EPA is ρ ≈ 0.53. Safeties do not show the link.
+
+Sunday translation, same 41 corners:
+
+- Combine time-to-5 vs Sunday first-second coverage displacement: ρ ≈ −0.46, p≈0.002
+- Combine speed at 2.0 s vs Sunday first-second displacement: ρ ≈ 0.34, p≈0.030
+- Sunday first-second displacement vs coverage EPA: ρ ≈ 0.31, p≈0.049
+- Play-level Sunday displacement vs EPA is tiny (ρ ≈ 0.03), so the player-level link is a trait, not a one-snap chase artifact
+
+2023 corners still show no Combine-to-EPA link and no Combine-to-Sunday translation. 2024 carries both. The 2023 miss tracks range restriction: time-to-5 IQR is 0.11 s in 2023 versus 0.42 s in 2024 and 0.35 s in 2025. Without Kelee Ringo, 2023 time-to-5 only spans 1.75–2.05 s and the EPA link is ρ ≈ 0.00, n=11. Do not freeze.
 
 ## Next work
 
-1. Translate CB Combine pedal speed to Sunday coverage movement.
-2. Test whether the 2023 CB miss is sample, scheme, or tracking.
+1. Test a CB pedal metric with more 2023 spread than time-to-5, such as continuous 2.0 s speed.
+2. Keep OL wave plant-burst as the OL lead until a holdout survives.
 3. Freeze the writeup only after a holdout that survives year, detector, leave-one-player, and football-sense checks.
