@@ -244,9 +244,9 @@ Pressure misses the 2023 season (ρ ≈ 0.02) and then holds in 2024 (ρ ≈ −
 
 ## CB LINE drill
 
-2023 uses `LINE`; 2024–2025 use `LINE_DRILL`. Median time-to-5 is 1.6 s in every class. Attempt reliability of time-to-5 is ρ ≈ 0.50, n=99.
+2023 uses `LINE`; 2024–2025 use `LINE_DRILL`. Median time-to-5 is 1.6 s in every class. Attempt reliability of time-to-5 is ρ ≈ 0.50, n=99, from 2024–2025 only. The 11 corners with 2023 LINE tracking each have one attempt, so 2023 reliability is unavailable.
 
-Corners overlapping the pedal board, n=40: LINE time-to-5 vs coverage EPA ρ ≈ −0.46, p≈0.003. The clock correlates with pedal time-to-5 (ρ ≈ 0.68). Year split: 2023 ρ ≈ −0.12 n=11; 2024 ρ ≈ −0.63 n=18; 2025 ρ ≈ −0.45 n=11. Unlike the pedal clock, 2024 LINE time-to-5 vs 2024-season EPA is ρ ≈ −0.42, n=17, p≈0.09. 2023 still misses every season. Do not freeze.
+Corners overlapping the pedal board, n=40: LINE time-to-5 vs coverage EPA ρ ≈ −0.46, p≈0.003. The clock correlates with pedal time-to-5 (ρ ≈ 0.68). Year split: 2023 ρ ≈ −0.12 n=11; 2024 ρ ≈ −0.63 n=18; 2025 ρ ≈ −0.45 n=11. Unlike the pedal clock, 2024 LINE time-to-5 vs 2024-season EPA is ρ ≈ −0.42, n=17, p≈0.09. 2023 LINE time-to-5 IQR is 0.25 s, wider than the pedal clock, and 2023 still misses every season. After residualizing on pedal time-to-5, LINE time-to-5 vs EPA is ρ ≈ −0.26, n=40, p≈0.11. Sunday translation is weak pooled (time-to-5 vs first-second coverage displacement ρ ≈ −0.26, n=40) and 2023 reverses (ρ ≈ 0.27). Do not freeze.
 
 ## Next work
 

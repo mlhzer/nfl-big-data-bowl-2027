@@ -8,6 +8,7 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
+import statsmodels.api as sm
 from scipy.stats import spearmanr
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -100,6 +101,10 @@ def main() -> None:
             "peak_epa": pair(board, "peak_speed", "coverage_epa"),
             "t5_vs_pedal_t5": pair(board, "time_to_5", "time_to_5yds"),
             "t5_forty": pair(board, "time_to_5", "forty"),
+            "iqr_time_to_5_by_year": {
+                str(int(y)): float(g.time_to_5.quantile(0.75) - g.time_to_5.quantile(0.25))
+                for y, g in board.groupby("draft_year")
+            },
         },
         "years": {
             str(int(y)): {
@@ -118,6 +123,34 @@ def main() -> None:
     for (draft, seas), g in merged.groupby(["draft_year", "season"]):
         use = g[g.snaps >= 40]
         report["season_links"][f"{int(draft)}_{int(seas)}"] = pair(use, "time_to_5", "coverage_epa", min_n=6)
+
+    use = board.dropna(subset=["time_to_5", "coverage_epa", "time_to_5yds"])
+    report["residual_after_pedal"] = {"n": int(len(use)), "rho": None, "p": None}
+    if len(use) >= 15:
+        def resid(col):
+            return sm.OLS(use[col], sm.add_constant(use[["time_to_5yds"]], has_constant="add")).fit().resid
+
+        rho, p = spearmanr(resid("time_to_5"), resid("coverage_epa"))
+        report["residual_after_pedal"] = {"n": int(len(use)), "rho": float(rho), "p": float(p)}
+
+    plays = pd.read_parquet(PROC / "player_play.parquet")
+    games = pd.read_parquet(PROC / "games.parquet")
+    kin = pd.read_parquet(OUT / "game_play_kinematics.parquet")
+    plays = plays.merge(games[["game_id", "season_type"]], on="game_id")
+    reg = plays[plays.season_type == "REG"]
+    cov = reg[
+        reg.lined_up_position.astype(str).isin(DB_POS)
+        & reg.coverage_assignment.notna()
+        & (reg.coverage_assignment.astype(str) != "NO_ASSIGNMENT")
+        & reg.pass_result.notna()
+    ]
+    sunday = kin.merge(cov[["game_id", "play_id", "nfl_id"]], on=["game_id", "play_id", "nfl_id"])
+    sunday = sunday.groupby("nfl_id").disp_1s.mean().rename("sunday_disp").reset_index()
+    board_s = board.merge(sunday, on="nfl_id", how="left")
+    report["sunday"] = {
+        "t5_disp": pair(board_s, "time_to_5", "sunday_disp"),
+        "years": {str(int(y)): pair(g, "time_to_5", "sunday_disp", min_n=6) for y, g in board_s.groupby("draft_year")},
+    }
 
     with open(OUT / "cb_line_drill_report.json", "w", encoding="utf-8") as f:
         json.dump(report, f, indent=2)
