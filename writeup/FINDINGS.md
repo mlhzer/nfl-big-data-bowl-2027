@@ -138,7 +138,7 @@ OL ≥40 snaps, n=73: burst vs sack ρ ≈ −0.41. All three classes keep the n
 ## All-class sign scan
 
 - OL burst vs sack keeps a negative sign in 2023, 2024, and 2025.
-- OL burst vs pressure keeps a negative sign in all three classes.
+- OL burst vs career pressure keeps a negative sign in all three classes. Rookie-season pressure does not: 2023 is ρ ≈ +0.02.
 - CB time-to-5 vs EPA keeps a negative sign in all three classes, but 2023 is only ρ ≈ −0.06.
 - CB speed-at-2 s fails the sign rule because 2023 is ρ ≈ −0.03.
 
@@ -158,10 +158,38 @@ Same NFL season 2025, all draft classes with ≥40 snaps, n=62: ρ ≈ −0.31, 
 
 The 2023 class keeps about ρ ≈ −0.32 in 2023, 2024, and 2025. The 2025 rookie holdout is still ρ ≈ −0.29, p≈0.19, n=22.
 
-The 2024-class fade is an outcome-stability problem. Among 2024 OL with ≥40 snaps in both seasons, n=15, 2024 sack rate vs 2025 sack rate is ρ ≈ −0.05. The same players keep a 2024 burst-sack link of ρ ≈ −0.38 and a 2025 link of ρ ≈ −0.02. Pressure fades less: 2024 class burst vs pressure is ρ ≈ −0.51 in 2024 and ρ ≈ −0.26 in 2025. Do not freeze. CB time-to-5 stays unfrozen.
+The 2024-class fade is an outcome-stability problem. Among 2024 OL with ≥40 snaps in both seasons, n=15, 2024 sack rate vs 2025 sack rate is ρ ≈ −0.05. The same players keep a 2024 burst-sack link of ρ ≈ −0.38 and a 2025 link of ρ ≈ −0.02. Pressure fades less: 2024 class burst vs pressure is ρ ≈ −0.51 in 2024 and ρ ≈ −0.26 in 2025.
+
+## OL pressure and multi-season rates
+
+Pressure stays a co-outcome. It does not replace sack rate after the fade was seen.
+
+Career pressure, OL ≥40, n=73: ρ ≈ −0.34. All three classes keep a negative career-pressure sign: 2023 ρ ≈ −0.26, 2024 ρ ≈ −0.45, 2025 ρ ≈ −0.20.
+
+Rookie-season pressure, n=61: ρ ≈ −0.22, p≈0.09. 2023 rookies miss (ρ ≈ +0.02, n=18). 2024 rookies hold (ρ ≈ −0.51, n=21). 2025 rookies are ρ ≈ −0.20, n=22.
+
+Same NFL season 2025, n=62: burst vs pressure ρ ≈ −0.40, p≈0.001, stronger than the 2025 sack link. Inside that season the 2023 class is ρ ≈ −0.61, the 2024 class is ρ ≈ −0.26, and 2025 rookies are ρ ≈ −0.20.
+
+2024 class two-season pooled rates, n=27: sack ρ ≈ −0.44, p≈0.023; pressure ρ ≈ −0.45, p≈0.019. 2024 tackles still miss on that two-season board (sack ρ ≈ 0.05, n=13). 2023 class pressure strengthens after the rookie year: 2024 ρ ≈ −0.38, 2025 ρ ≈ −0.61.
+
+Sack-rate year-to-year stability is modest even in the 2023 class: 2023→2024 ρ ≈ 0.39, n=16; 2024→2025 ρ ≈ 0.44, n=18. Pressure is more stable for that class: 2023→2024 ρ ≈ 0.54; 2024→2025 ρ ≈ 0.64. Do not freeze.
+
+## CB season split and 2023 measurement
+
+Career reconstruction of the CB coverage board matches exactly.
+
+The 2024 class career EPA link is a year-2 result. 2024 CBs with ≥40 coverage snaps: time-to-5 vs EPA is ρ ≈ −0.01 in the 2024 season, n=17, and ρ ≈ −0.69 in the 2025 season, n=17. Same 16 players: 2024 ρ ≈ 0.00, 2025 ρ ≈ −0.71. Among those 16, 2024→2025 coverage EPA is ρ ≈ −0.23. Career EPA for this class tracks 2025 EPA (ρ ≈ 0.85, n=17) and not 2024 EPA (ρ ≈ 0.08, n=18).
+
+2023 corners miss every season: 2023 ρ ≈ 0.10, n=9; 2024 ρ ≈ −0.23, n=10; 2025 ρ ≈ −0.14, n=10. High career snaps do not rescue 2023 (ρ ≈ 0.02 at ≥200 snaps, n=10).
+
+2023 time-to-5 is not reliable across attempts: attempt-1 vs attempt-2 ρ ≈ −0.30, n=12. 2024 reliability is ρ ≈ 0.66; 2025 is ρ ≈ 0.64. Median absolute attempt difference is 0.25 s in 2023, larger than the 2023 mean time-to-5 IQR of 0.11 s. That measurement failure is enough to block a CB freeze even before the outcome checks.
+
+Sunday translation for the 2024 class is already negative in 2024 (time-to-5 vs first-second displacement ρ ≈ −0.44, n=17) and stronger in 2025 (ρ ≈ −0.62, n=17). Movement translation is not the same as a stable EPA ranking.
+
+Do not freeze. CB time-to-5 stays unfrozen.
 
 ## Next work
 
-1. Prefer pressure or multi-season rates over one-season sack rate when the outcome itself is unstable.
-2. Do not treat CB time-to-5 as frozen while 2023 remains near zero.
+1. Keep sack rate as the OL primary. Use pressure and multi-season rates as robustness, including the 2023 rookie pressure miss and the surviving 2024 tackle miss.
+2. Treat the 2024 CB career link as year-2 until a rookie-season EPA check survives.
 3. Freeze the writeup only after a holdout that survives year, detector, leave-one-player, and football-sense checks.
