@@ -3,6 +3,7 @@
 Kaggle stores the cover near 1080x540 and also uses a centered square crop.
 The card is drawn at 3360x1680 so the stored downsample stays sharp.
 Title, scatter, and axis labels stay inside the centered square.
+The cover uses a light report background so it reads as an official entry.
 """
 
 from __future__ import annotations
@@ -57,24 +58,25 @@ def leftover_board() -> pd.DataFrame:
 
 def main() -> None:
     complete = leftover_board()
-    fig = plt.figure(figsize=(16.8, 8.4), dpi=200, facecolor="#081522")
+    fig = plt.figure(figsize=(16.8, 8.4), dpi=200, facecolor="#F4F1EA")
     canvas = fig.add_axes([0, 0, 1, 1])
     canvas.set_xlim(0, 3360)
     canvas.set_ylim(0, 1680)
     canvas.axis("off")
     canvas.add_patch(
-        FancyBboxPatch((0, 0), 3360, 1680, boxstyle="square,pad=0", facecolor="#081522", edgecolor="none")
+        FancyBboxPatch((0, 0), 3360, 1680, boxstyle="square,pad=0", facecolor="#F4F1EA", edgecolor="none")
     )
-    canvas.add_patch(plt.Rectangle((0, 1644), 3360, 36, color="#C8102E", lw=0))
-    canvas.add_patch(plt.Rectangle((0, 0), 3360, 24, color="#C8102E", lw=0))
+    canvas.add_patch(plt.Rectangle((0, 1644), 3360, 36, color="#0B1F33", lw=0))
+    canvas.add_patch(plt.Rectangle((0, 1608), 3360, 36, color="#C8102E", lw=0))
+    canvas.add_patch(plt.Rectangle((0, 0), 3360, 28, color="#0B1F33", lw=0))
 
-    canvas.text(1680, 1548, "LEFTOVER DL GET-OFF", color="#F4F7FA", fontsize=42, fontweight="bold", ha="center", va="center")
-    canvas.text(1680, 1474, "AFTER THE FORTY", color="#F4F7FA", fontsize=42, fontweight="bold", ha="center", va="center")
+    canvas.text(1680, 1536, "MATCH THE CLOCK", color="#0B1F33", fontsize=36, fontweight="bold", ha="center", va="center")
+    canvas.text(1680, 1448, "TO THE DRILL", color="#0B1F33", fontsize=36, fontweight="bold", ha="center", va="center")
     canvas.text(
         1680,
-        1394,
-        "Match the clock to the drill.",
-        color="#C5D6E4",
+        1376,
+        "Residual DL get-off after the forty",
+        color="#3D4C5C",
         fontsize=22,
         ha="center",
         va="center",
@@ -85,14 +87,15 @@ def main() -> None:
         1560,
         1040,
         boxstyle="round,pad=0,rounding_size=18",
-        facecolor="#F7F4EE",
-        edgecolor="#E4DDD0",
+        facecolor="#FFFFFF",
+        edgecolor="#D7D0C4",
         mutation_aspect=0.6,
+        linewidth=2,
     )
     canvas.add_patch(panel)
 
     scatter = fig.add_axes([0.355, 0.24, 0.30, 0.48])
-    scatter.set_facecolor("#F7F4EE")
+    scatter.set_facecolor("#FFFFFF")
     for spine in scatter.spines.values():
         spine.set_color("#D7D0C4")
     colors = {1: "#0B3D5C", 0: "#C45C26"}
@@ -112,8 +115,8 @@ def main() -> None:
     scatter.axvline(0, color="#B7B1A6", lw=1.2, zorder=1)
     scatter.set_xlim(float(complete.disp_resid_pos.min()) - 0.07, float(complete.disp_resid_pos.max()) + 0.09)
     scatter.set_ylim(float(complete.get_off_resid_pos.min()) - 0.035, float(complete.get_off_resid_pos.max()) + 0.03)
-    scatter.set_xlabel("Sunday leftover displacement (yd)", fontsize=16, color="#1B2430", labelpad=8)
-    scatter.set_ylabel("Get-off leftover (s)", fontsize=16, color="#1B2430", labelpad=10)
+    scatter.set_xlabel("Sunday residual displacement (yd)", fontsize=16, color="#1B2430", labelpad=8)
+    scatter.set_ylabel("Get-off residual (s)", fontsize=16, color="#1B2430", labelpad=10)
     scatter.tick_params(axis="both", labelsize=13, colors="#1B2430")
     scatter.legend(frameon=False, fontsize=13, loc="upper right")
     for _, row in complete[complete.display_name.isin(NAMED)].iterrows():
@@ -127,7 +130,16 @@ def main() -> None:
             textcoords="offset points",
         )
 
-    canvas.text(1680, 168, "Spearman ρ ≈ −0.84     n = 69     ·     Open Track", color="#F2C14E", fontsize=22, fontweight="bold", ha="center", va="center")
+    canvas.text(
+        1680,
+        168,
+        "Spearman ρ ≈ −0.84     n = 69     ·     Open Track",
+        color="#0B1F33",
+        fontsize=22,
+        fontweight="bold",
+        ha="center",
+        va="center",
+    )
 
     fig.savefig(OUT, dpi=200, facecolor=fig.get_facecolor())
     plt.close(fig)

@@ -48,7 +48,7 @@ def main() -> None:
     )
     fig, axes = plt.subplots(1, 3, figsize=(13.2, 4.4), sharey=True)
     panels = [
-        (axes[0], complete, "disp_resid", report["sunday_leftover_get_off"], "Sunday leftover displacement"),
+        (axes[0], complete, "disp_resid", report["sunday_leftover_get_off"], "Sunday residual displacement"),
         (
             axes[1],
             complete.dropna(subset=["PASS_RUSH_DRILL__time_to_5yds"]),
@@ -82,7 +82,7 @@ def main() -> None:
         n = rec["n"]
         ax.set_title(f"{title}\nρ = {rho:.2f}, n = {n}")
         if x == "disp_resid":
-            ax.set_xlabel("Sunday leftover displacement (yd)")
+            ax.set_xlabel("Sunday residual displacement (yd)")
         else:
             ax.set_xlabel(f"{title} (s)")
         if "hoop" in title:
@@ -98,7 +98,7 @@ def main() -> None:
                 )
     axes[0].set_ylabel("Get-off residual after forty and position (s)")
     axes[0].legend(frameon=False, loc="upper right")
-    fig.suptitle("Sunday tracking recovers leftover get-off; locked Combine clocks do not", y=1.03)
+    fig.suptitle("Sunday tracking recovers residual get-off; locked Combine clocks do not", y=1.03)
     fig.tight_layout()
     fig.savefig(FIG / "combine_leftover_get_off.png", dpi=180, bbox_inches="tight")
     plt.close(fig)

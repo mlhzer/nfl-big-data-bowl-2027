@@ -62,7 +62,7 @@ print('Year splits are the holdout, not decoration.')
     nb = {
         "cells": [
             md(
-                """# Leftover DL Get-Off After the Forty
+                """# Match the Clock to the Drill: Residual DL Get-Off After Forty
 
 Public notebook for the NFL Big Data Bowl 2027 writeup.
 
@@ -98,7 +98,7 @@ Onset-aligned tracking time to 40 yards reconstructs the official forty. A recon
             md(
                 """## Sunday DL get-off is the usable board
 
-Sunday first-second displacement ranks EDGE and DL get-off in every draft class. Get-off is itself a first-movement clock, so that link is partly a measurement check. After forty, Sunday displacement still ranks DL get-off. The printed JSON recomputes leftover get-off after forty and EDGE/interior, plus the year splits and the named leftovers inside position. Leave-one-player get-off rho stays tight. Team-adjusted get-off is ρ ≈ −0.74. Opponent-adjusted get-off, rookie-season get-off, and early-down and passing-down splits keep the same sign. Named leftovers are ranked inside position: Isaiah McGuire and Zeek Biggers get off faster than their forties, and Tyrus Wheat and Byron Murphy get off slower. Those leftovers are a get-off board, not a pressure ranking. After team-season get-off adjustment, leftover residual after forty and position stays negative in every class, and some named leftovers move. Locked Combine DL clocks do not recover that leftover get-off. Pass-rush time-to-5 is near zero, and hoop time-to-5 is year-unstable. After get-off, Sunday displacement still ranks pressure in the pooled DL board. The 2025 EDGE pressure link fails. 2025 leftover pressure also fails. Sunday OL displacement fails the 2025 sack check and team adjustment. Sunday WR separation fails the 2024 leftover check. Sunday CB coverage EPA fails 2023."""
+Sunday first-second displacement ranks EDGE and DL get-off in every draft class. Get-off is itself a first-movement clock, so that link is partly a measurement check. After forty, Sunday displacement still ranks DL get-off. The printed JSON recomputes residual get-off after forty and EDGE/interior, plus the year splits and the named residuals inside position. Leave-one-player get-off rho stays tight. Team-adjusted get-off is ρ ≈ −0.74. Opponent-adjusted get-off, rookie-season get-off, and early-down and passing-down splits keep the same sign. Named residuals are ranked inside position: Isaiah McGuire and Zeek Biggers get off faster than their forties, and Tyrus Wheat and Byron Murphy get off slower. Those residuals are a get-off board, not a pressure ranking. After team-season get-off adjustment, residual get-off after forty and position stays negative in every class, and some named residuals move. Locked Combine DL clocks do not recover that residual get-off. Pass-rush time-to-5 is near zero, and hoop time-to-5 is year-unstable. After get-off, Sunday displacement still ranks pressure in the pooled DL board. The 2025 EDGE pressure link fails. 2025 residual pressure also fails. Sunday OL displacement fails the 2025 sack check and team adjustment. Sunday WR separation fails the 2024 residual check. Sunday CB coverage EPA fails 2023."""
             ),
             md(
                 """## Combine clocks on the holdout board
@@ -114,7 +114,7 @@ Pass-pro time-to-2 waits for a later shuffle cycle in 62% of events. BODY_CONTRO
 The official forty already ranks DL get-off. OL forty vs sack is weaker and 2024 reverses. CB forty does not rank coverage EPA."""
             ),
             code(plots),
-            md("Sunday DL leftover get-off is the scout board. Combine clocks that fail year, detector, leave-one-player, position, or football-sense checks stay off the ranking board."),
+            md("Sunday DL residual get-off is the scout board. Combine clocks that fail year, detector, leave-one-player, position, or football-sense checks stay off the ranking board."),
         ],
         "metadata": {
             "kernelspec": {"display_name": "Python 3", "language": "python", "name": "python3"},

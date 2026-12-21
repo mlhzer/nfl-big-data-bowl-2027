@@ -163,7 +163,7 @@ def main() -> None:
         )
     axes[0].axhline(0, color="0.7", lw=0.8)
     axes[0].axvline(0, color="0.7", lw=0.8)
-    axes[0].set_title(f"Sunday tracking still ranks leftover get-off\nSpearman ρ = {rho:.2f}, n = {n}")
+    axes[0].set_title(f"Sunday tracking still ranks residual get-off\nSpearman ρ = {rho:.2f}, n = {n}")
     axes[0].set_xlabel("Displacement residual after forty and position (yd)")
     axes[0].set_ylabel("Get-off residual after forty and position (s)")
     axes[0].legend(frameon=False, loc="upper right")
@@ -202,7 +202,7 @@ def main() -> None:
             label=label,
         )
     axes[1].axhline(0, color="0.7", lw=0.8)
-    axes[1].set_title("Get-off leftovers, ranked inside position")
+    axes[1].set_title("Get-off residuals, ranked inside position")
     axes[1].set_xlabel("Official forty (s)")
     axes[1].set_ylabel("Get-off residual after forty (s)")
     axes[1].legend(frameon=False, loc="upper right")

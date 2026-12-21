@@ -1,8 +1,8 @@
-# Leftover DL Get-Off After the Forty
+# Match the Clock to the Drill: Residual DL Get-Off After Forty
 
 The Combine stopwatch records that a drill happened. Tracking records the movement inside it: a plant, a stem sprint, a first step, or a late finish. Scouts already have forty, size, and draft slot. This submission asks whether 10 Hz Combine traces add a regular-season ranking after those inputs, and where Sunday tracking still finds get-off the forty does not finish.
 
-A club can use three products this spring. First, a measurement audit that stops a reconstructed forty, a stem sprint, or a late finish from being treated as a new trait. Second, a Sunday defensive-line get-off board that still ranks leftover get-off after the forty, with named leftovers inside EDGE and interior. Third, a year-and-position holdout that keeps a pooled Combine hit from becoming a draft ranking.
+A club can use three products this spring. First, a measurement audit that stops a reconstructed forty, a stem sprint, or a late finish from being treated as a new trait. Second, a Sunday defensive-line get-off board that still ranks residual get-off after the forty, with named residuals inside EDGE and interior. Third, a year-and-position holdout that keeps a pooled Combine hit from becoming a draft ranking.
 
 ## How the traces were used
 
@@ -28,26 +28,26 @@ DL with at least 40 rush snaps, n=85: Sunday first-second displacement vs get-of
 
 ![Sunday DL first-second displacement vs get-off and pressure](../figures/sunday_dl_first_second.png)
 
-After forty, Sunday displacement still ranks leftover get-off at ρ ≈ −0.82. After forty and EDGE/interior, residual ρ ≈ −0.84, n=69. That leftover sign holds in every class: 2023 −0.82 n=27, 2024 −0.85 n=24, 2025 −0.71 n=18. Leave-one-player leftover residual stays between −0.87 and −0.83.
+After forty, Sunday displacement still ranks residual get-off at ρ ≈ −0.82. After forty and EDGE/interior, residual ρ ≈ −0.84, n=69. A player bootstrap 95% interval for that residual is −0.90 to −0.73. That residual sign holds in every class: 2023 −0.82 n=27, 2024 −0.85 n=24, 2025 −0.71 n=18. Leave-one-player residual stays between −0.87 and −0.83.
 
-The leftover sign also holds after team adjustment (ρ ≈ −0.74), opponent adjustment (ρ ≈ −0.78), weight (ρ ≈ −0.82), and in the rookie season (ρ ≈ −0.81, n=59). Down, score-state, quarter, and week leftovers stay between −0.89 and −0.76. The 0.8 s and 1.2 s windows track the locked 1.0 s clock at ρ ≈ 0.98 and 0.99. Displacement IQR is 0.35 yd. Median speed at snap is 0.23 yd/s, so the locked window starts near rest. The public notebook recomputes this leftover residual from the attached competition data.
+The residual sign also holds after team adjustment (ρ ≈ −0.74), opponent adjustment (ρ ≈ −0.78), weight (ρ ≈ −0.82), and in the rookie season (ρ ≈ −0.81, n=59). Down, score-state, quarter, and week residuals stay between −0.89 and −0.76. The 0.8 s and 1.2 s windows track the locked 1.0 s clock at ρ ≈ 0.98 and 0.99. Displacement IQR is 0.35 yd. Median speed at snap is 0.23 yd/s, so the locked window starts near rest. The public notebook recomputes this residual from the attached competition data.
 
-![Sunday DL leftover get-off after the official forty](../figures/sunday_dl_forty_residual.png)
+![Sunday DL residual get-off after the official forty](../figures/sunday_dl_forty_residual.png)
 
-Named leftovers are ranked inside position. EDGE median forty is 4.67 s. Interior median forty is 5.09 s.
+Named residuals are ranked inside position. EDGE median forty is 4.67 s. Interior median forty is 5.09 s.
 
-| Player | Role | Forty (s) | Get-off (s) | 1s (yd) | Pressure | Scout use |
+| Player | Role | Forty (s) | Get-off (s) | Sunday 1s (yd) | Pressure | Scout use |
 | --- | --- | --- | --- | --- | --- | --- |
-| Isaiah McGuire | EDGE | 4.76 | 0.90 | 2.17 | 0.070 | slow forty, leftover-fast |
-| Tyrus Wheat | EDGE | 4.65 | 1.13 | 1.69 | 0.056 | fast forty, leftover-slow |
-| Zeek Biggers | Interior | 5.14 | 0.99 | 1.97 | 0.049 | slow forty, leftover-fast |
-| Byron Murphy | Interior | 4.87 | 1.15 | 1.69 | 0.089 | fast forty, leftover-slow |
+| Isaiah McGuire | EDGE | 4.76 | 0.90 | 2.17 | 0.070 | slower forty, residual-fast get-off |
+| Tyrus Wheat | EDGE | 4.65 | 1.13 | 1.69 | 0.056 | faster forty, residual-slow get-off |
+| Zeek Biggers | Interior | 5.14 | 0.99 | 1.97 | 0.049 | slower forty, residual-fast get-off |
+| Byron Murphy | Interior | 4.87 | 1.15 | 1.69 | 0.089 | faster forty, residual-slow get-off |
 
-Those leftovers are a get-off board. They are not a pressure ranking: Kyle Kennard is a leftover-fast EDGE get-off with pressure rate 0.020, and Byron Young is a leftover-slow EDGE get-off with pressure rate 0.109. After forty and position, leftover pressure is ρ ≈ 0.33, n=69, and 2025 leftover pressure is ρ ≈ 0.03, n=18. Team adjustment keeps the leftover get-off sign in every class and moves some names: McGuire and Wheat leave the top lists, while Kennard and Javon Solomon become leftover-fast EDGE names. Opponent-adjusted leftovers stay closer to the raw board.
+Those residuals are a get-off board. They are not a pressure ranking: Kyle Kennard is a residual-fast EDGE get-off with pressure rate 0.020, and Byron Young is a residual-slow EDGE get-off with pressure rate 0.109. After forty and position, residual pressure is ρ ≈ 0.33, n=69, and 2025 residual pressure is ρ ≈ 0.03, n=18. Team adjustment keeps the residual get-off sign in every class and moves some names: McGuire and Wheat leave the top lists, while Kennard and Javon Solomon become residual-fast EDGE names. Opponent-adjusted residuals stay closer to the raw board.
 
-Locked Combine DL clocks do not recover that leftover get-off. Pass-rush time-to-5 is ρ ≈ −0.12, n=69, and body-control displacement is ρ ≈ −0.10, n=66. Hoop time-to-5 is ρ ≈ 0.27, n=62; 2023 and 2025 miss, and the hoop drill is still a late finish. Thomas Incoom remains the known hoop outlier.
+Locked Combine DL clocks do not recover that residual get-off. Pass-rush time-to-5 is ρ ≈ −0.12, n=69, and body-control displacement is ρ ≈ −0.10, n=66. Hoop time-to-5 is ρ ≈ 0.27, n=62; 2023 and 2025 miss, and the hoop drill is still a late finish. Thomas Incoom remains the known hoop outlier.
 
-![Sunday leftover get-off versus locked Combine DL clocks](../figures/combine_leftover_get_off.png)
+![Sunday residual get-off versus locked Combine DL clocks](../figures/combine_leftover_get_off.png)
 
 ## Combine clocks on the holdout board
 
@@ -57,7 +57,7 @@ A pooled Combine hit is not a ranking. The holdout scoreboard is the year check 
 
 ### OL wave plant-burst
 
-OL with at least 40 pass-block snaps, n=73: burst vs sack rate ρ ≈ −0.41. Burst vs official forty is near zero. Residual burst vs sack after forty, weight, and draft is ρ ≈ −0.36, n=54. Career tackles carry the sack link (ρ ≈ −0.41, n=30). Guards do not clear p=0.05. The 2025 class is ρ ≈ −0.29, n=22. The season-split board shows the same players across NFL seasons: 2023 draftees keep a negative sack sign, while the 2024 class fades from ρ ≈ −0.43 in 2024 to ρ ≈ −0.12 in 2025. Year-by-position signs swap: 2024 tackles are near zero, and 2025 guards are near zero. After team-season sack adjustment, ρ ≈ −0.19, p≈0.11. Complete-forty leftover sack after forty is ρ ≈ −0.37, n=59, and no class clears p=0.05. The wave drill has one attempt per player, so reliability is unknown. Named sense stays mixed: Zach Frazier is high-burst and low-sack, and Tate Ratledge is low-burst and low-sack. Sunday OL first-second displacement is a distress signal, fails the 2025 sack check, and Combine wave burst does not translate to that Sunday quantity.
+OL with at least 40 pass-block snaps, n=73: burst vs sack rate ρ ≈ −0.41. Burst vs official forty is near zero. Residual burst vs sack after forty, weight, and draft is ρ ≈ −0.36, n=54. Career tackles carry the sack link (ρ ≈ −0.41, n=30). Guards do not clear p=0.05. The 2025 class is ρ ≈ −0.29, n=22. The season-split board shows the same players across NFL seasons: 2023 draftees keep a negative sack sign, while the 2024 class fades from ρ ≈ −0.43 in 2024 to ρ ≈ −0.12 in 2025. Year-by-position signs swap: 2024 tackles are near zero, and 2025 guards are near zero. After team-season sack adjustment, ρ ≈ −0.19, p≈0.11. Complete-forty residual sack after forty is ρ ≈ −0.37, n=59, and no class clears p=0.05. The wave drill has one attempt per player, so reliability is unknown. Named sense stays mixed: Zach Frazier is high-burst and low-sack, and Tate Ratledge is low-burst and low-sack. Sunday OL first-second displacement is a distress signal, fails the 2025 sack check, and Combine wave burst does not translate to that Sunday quantity.
 
 ![OL wave burst links by draft class and NFL season](../figures/ol_season_split_links.png)
 
@@ -69,7 +69,7 @@ CB 45-degree time-to-5 vs coverage EPA is ρ ≈ −0.53, n=41. 2023 is ρ ≈ �
 
 ![2024 CB class career link is a year-2 result](../figures/cb_2024_season_split.png)
 
-LINE time-to-5 tracks career EPA at ρ ≈ −0.46, n=40, and is the same stem-acceleration family. 2023 still misses. The 90-degree break clock keeps a negative career sign in every class, including 2023 (ρ ≈ −0.43, n=12). Complete cases, n=36: residual after forty, size, and draft ρ ≈ −0.45. Time-to-5 tracks break time at ρ ≈ 0.91. Season splits still fail: 2023 rookies reverse and 2024 rookies are near zero. Complete-forty leftover EPA after forty is ρ ≈ −0.42, n=36, and no class clears p=0.05. Named sense stays mixed: Quinyon Mitchell is fast-break and negative-EPA.
+LINE time-to-5 tracks career EPA at ρ ≈ −0.46, n=40, and is the same stem-acceleration family. 2023 still misses. The 90-degree break clock keeps a negative career sign in every class, including 2023 (ρ ≈ −0.43, n=12). Complete cases, n=36: residual after forty, size, and draft ρ ≈ −0.45. Time-to-5 tracks break time at ρ ≈ 0.91. Season splits still fail: 2023 rookies reverse and 2024 rookies are near zero. Complete-forty residual EPA after forty is ρ ≈ −0.42, n=36, and no class clears p=0.05. Named sense stays mixed: Quinyon Mitchell is fast-break and negative-EPA.
 
 ### Remaining position drills
 
@@ -77,9 +77,9 @@ Combine EDGE hoop and pass-rush features do not currently beat forty, weight, an
 
 ## What a club should do
 
-Monday board: take Combine DL with at least 40 regular-season rush snaps and a complete forty. Rank leftover get-off inside EDGE and interior. Use Sunday first-second displacement as the tracking check. Then inspect pressure and role before any grade. Chop Robinson and Will Anderson sit at the fast end with get-off near 0.84 s. Keondre Coburn and P.J. Mustipher sit at the slow end with get-off above 1.19 s. Hidden-talent names on the leftover board are McGuire and Biggers. Forty-risk names are Wheat and Murphy. Do not treat the pooled Sunday pressure link as a 2025 EDGE ranking.
+Monday board: take Combine DL with at least 40 regular-season rush snaps and a complete forty. Rank residual get-off inside EDGE and interior. Use Sunday first-second displacement as the tracking check. Then inspect pressure and role before any grade. Chop Robinson and Will Anderson sit at the fast end with get-off near 0.84 s. Keondre Coburn and P.J. Mustipher sit at the slow end with get-off above 1.19 s. Hidden-talent names on the residual board are McGuire and Biggers. Forty-risk names are Wheat and Murphy. Do not treat the pooled Sunday pressure link as a 2025 EDGE ranking.
 
-OL forty vs sack is weaker (ρ ≈ −0.25, n=59) and 2024 reverses. CB forty vs coverage EPA is ρ ≈ 0.16, n=36. Sunday WR first-second displacement vs separation is ρ ≈ 0.43, n=59; that board tracks cushion, the play-level link is tiny, and 2024 leftover separation after cushion and forty reverses. Sunday CB displacement vs coverage EPA is ρ ≈ 0.31, n=41, and 2023 is ρ ≈ 0.10.
+OL forty vs sack is weaker (ρ ≈ −0.25, n=59) and 2024 reverses. CB forty vs coverage EPA is ρ ≈ 0.16, n=36. Sunday WR first-second displacement vs separation is ρ ≈ 0.43, n=59; that board tracks cushion, the play-level link is tiny, and 2024 residual separation after cushion and forty reverses. Sunday CB displacement vs coverage EPA is ρ ≈ 0.31, n=41, and 2023 is ρ ≈ 0.10.
 
 Development cue: match the clock to the named drill task. On the OL wave, coach the plant-and-go from a near-stop, not the late finish sprint. On CB breaks, coach when the corner leaves the stem, not stem acceleration. On DL Combine drills, separate setup, first movement, and finish. A late finish, a stem sprint, or a reconstructed forty is not a first-step or break ranking.
 
