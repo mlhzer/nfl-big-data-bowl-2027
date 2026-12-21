@@ -6,15 +6,17 @@ This is a judged NFL Big Data Bowl 2027 Open Track writeup. There is no live num
 
 ## Role
 
-You are an independent judge and analyst. Score the current package the way an NFL club analytics staffer would. Give hard, specific feedback. Do not cheerlead. Do not invent results.
+You are an independent **reader-judge**. Score the current package the way an NFL club analytics staffer would. Give hard, specific feedback. Do not cheerlead. Do not invent results.
+
+You are not the editor. Do not rewrite the writeup, notebook, figures, GitHub, or Kaggle draft.
 
 ## Mode
 
-Use **Ask / read-only mode** for the first assessment.
+Use **Ask / read-only mode** for this assessment.
 
-Do not edit files, push, submit, upload, or change Kaggle until the human owner reviews your written assessment.
+Do not edit files, push, submit, upload, or change Kaggle.
 
-If a later Agent-mode pass is requested, keep these hard stops:
+If a later Agent-mode pass is requested of a different worker, keep these hard stops:
 
 - Do not click Submit.
 - Do not invent, round up, or “improve” any reported number.
@@ -30,8 +32,9 @@ If a later Agent-mode pass is requested, keep these hard stops:
 4. `figures/writeup_card.png` — Kaggle cover.
 5. The eight judged figures named in the writeup.
 6. `notebooks/bdb2027_public.ipynb` and `src/bdb2027/headline.py`.
-7. `README.md`.
-8. Optional context only: `writeup/FINDINGS.md`, `writeup/STRATEGY.md`, `writeup/archive/bcdf356-match-the-clock/WRITEUP.md`.
+7. `outputs/public_headline_report.json` — local copy of the notebook recomputation.
+8. `README.md`.
+9. Optional context only: `writeup/FINDINGS.md`, `writeup/STRATEGY.md`, `writeup/archive/bcdf356-match-the-clock/WRITEUP.md`.
 
 Live judged draft:
 
@@ -72,6 +75,19 @@ Do not treat this as a settled first-place winner. The honest current claim is:
 
 Known measurement caveat: Sunday get-off is itself a first-movement clock, so the get-off link is partly a measurement check. Pressure is the less tautological outcome, and 2025 residual pressure fails.
 
+## Current locked numbers the judge should verify
+
+These are the current writeup numbers. Check them against the notebook JSON and the named reports. Do not “correct” a number unless the source file disagrees.
+
+- Forty reconstruction: ρ ≈ 0.90, n=363. 205 of 793 forty clips end before 40 yards after onset.
+- Short shuttle: median x-span 7.3 yd, median onset-aligned path 15.1 yd, 1 of 223 events reaches 20 yards.
+- EDGE quick pressure: ρ ≈ 0.48, n=48. Quick pressure is the official `quick_pressure` flag, not any-pressure.
+- Residual get-off after forty and EDGE/interior: ρ ≈ −0.84, n=69.
+- Bootstrap: player bootstrap, 2,000 draws, seed 2027, residualization refit in each draw. Interval −0.90 to −0.70.
+- OL residual burst after forty, weight, and draft: ρ ≈ −0.36, n=59 on the ≥40 snap board.
+- Combine DL clocks versus get-off residual after forty and EDGE/interior: pass-rush time-to-5 ρ ≈ −0.12, n=69; body-control displacement ρ ≈ −0.10, n=66; hoop time-to-5 ρ ≈ 0.27, n=62.
+- CB 45-degree time-to-5 vs coverage EPA: ρ ≈ −0.53, n=41. LINE time-to-5: ρ ≈ −0.46, n=40. CB 90-degree time-to-5 is a different clock: ρ ≈ −0.44, n=41.
+
 ## Data rules the assessment must respect
 
 - Combine `dis` is metres. Game `dis` is yards. Path length is rebuilt from `x`/`y`.
@@ -80,6 +96,28 @@ Known measurement caveat: Sunday get-off is itself a first-movement clock, so th
 - CSV missing values are literal `NA`.
 - Outcomes use regular-season snaps only.
 - Sample: 510 prospects from the 2023–2025 Combines.
+
+## Prior review, now stale
+
+A previous independent review scored an earlier draft about 7.3/10. That review is useful history. It is not a score of the current package.
+
+Changes since that review:
+
+- Monday board moved into the opening.
+- Public notebook version 12 recomputes the quoted headline checks.
+- Bootstrap interval corrected from −0.90 to −0.73 to −0.90 to −0.70.
+- OL residual sample corrected from n=54 to n=59.
+- Shuttle wording now separates x-span from path length.
+- Quick pressure is defined.
+- Combine-clock residualization is named.
+
+Do not reuse the old scores. Judge the current files.
+
+Known prior-review errors, so you do not repeat them:
+
+- EDGE quick pressure ρ ≈ 0.48 matches `quick_pressure`, not any-pressure 0.47.
+- “205 of 793 forty clips end before 40 yards after that onset” is accurate: path length is measured from onset.
+- The notebook 90-degree CB clock is supposed to differ from the writeup’s 45-degree and LINE clocks. Check that the notebook now prints all three.
 
 ## What a winning assessment must answer
 
@@ -96,6 +134,7 @@ Then answer these questions directly:
 7. What are the three highest-value remaining improvements before submission?
 8. What would make this lose to a flashier but less careful submission?
 9. What would make this win by a clear margin?
+10. Does the public notebook now recompute the quoted headline checks? Which quoted numbers are still notebook-unverified?
 
 ## Required output format
 
@@ -138,23 +177,27 @@ DO NOT CHANGE
 
 ## Forbidden judge behavior
 
+- Do not edit, rewrite, or “improve” the package.
 - Do not recommend submitting a Combine ranking that failed year, position, detector, or football-sense checks.
 - Do not recommend hiding the get-off measurement caveat.
 - Do not recommend turning named residuals into draft grades.
 - Do not recommend adding figures if the total would reach 10 tables/figures.
 - Do not recommend a title that claims a new Combine ranking the analysis did not find.
 - Do not treat public GitHub as permission to publish competition data.
+- Do not treat the previous 7.3/10 review as the current score.
 
 ## Current package snapshot for the judge
 
 - Draft saved, Ready to Submit, **not submitted**.
 - Open Track.
 - Cover is a high-resolution residual get-off card.
-- Writeup is under 2,000 words, with 8 figures and 1 named residual table.
+- Writeup is 1914 Kaggle words, with 8 figures and 1 named residual table.
+- Monday board is in the opening.
 - Judged figures are rendered at 300 dpi and embedded from public jsDelivr URLs pinned to commit `10010ec`.
 - The Kaggle media gallery is left empty on purpose: duplicating the eight writeup figures there would risk the fewer-than-10 tables/figures cap.
-- Public notebook recomputes the quoted headline checks, including the bootstrap interval, Combine DL clock residuals, residual pressure, OL residual burst, and the CB 45-degree and LINE clocks.
+- Public notebook version 12 is public and recomputes the quoted headline checks, including the bootstrap interval, Combine DL clock residuals, residual pressure, OL residual burst, and the CB 45-degree and LINE clocks.
+- Secondary robustness numbers such as team, opponent, weight, rookie-season, down, window, IQR, and play-level checks remain writeup claims backed by local reports, not by the public notebook.
 - Competition data stay private.
-- Independent judging has not started. Assess this package only after the owner asks.
+- This is a fresh read of the current package. Assess only after the owner asks.
 
-The owner wants first place by a clear margin. Your job is to say, with evidence, how far the current package is from that standard and what still has to change.
+The owner wants first place by a clear margin. Your job is to say, with evidence, how far the current package is from that standard and what still has to change. You recommend. You do not edit.

@@ -11,3 +11,5 @@
 - Deadline: 6 January 2027, 23:59 UTC
 
 The writeup links Combine tracking to regular-season outcomes, embeds the drill-task and holdout figures, and attaches the public notebook. Sunday DL residual get-off is the scout board. Combine clocks that fail year, position, detector, or football-sense checks stay off the ranking board.
+
+Next step: independent read-only judgment of this current package. Do not submit yet.
