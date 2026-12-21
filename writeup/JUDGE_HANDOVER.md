@@ -151,7 +151,7 @@ DO NOT CHANGE
 - Open Track.
 - Cover is a high-resolution residual get-off card.
 - Writeup is under 2,000 words, with 8 figures and 1 named residual table.
-- Judged figures are rendered at 300 dpi and embedded from the public GitHub figure URLs.
+- Judged figures are rendered at 300 dpi and embedded from public jsDelivr URLs pinned to commit `10010ec`.
 - The Kaggle media gallery is left empty on purpose: duplicating the eight writeup figures there would risk the fewer-than-10 tables/figures cap.
 - Public notebook is attached and public.
 - Competition data stay private.
