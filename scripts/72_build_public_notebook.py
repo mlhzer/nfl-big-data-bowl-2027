@@ -62,7 +62,7 @@ print('Year splits are the holdout, not decoration.')
     nb = {
         "cells": [
             md(
-                """# Match the clock to the drill
+                """# Leftover DL Get-Off After the Forty
 
 Public notebook for the NFL Big Data Bowl 2027 writeup.
 

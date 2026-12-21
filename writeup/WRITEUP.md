@@ -1,4 +1,4 @@
-# Match the clock to the drill
+# Leftover DL Get-Off After the Forty
 
 The Combine stopwatch records that a drill happened. Tracking records the movement inside it: a plant, a stem sprint, a first step, or a late finish. Scouts already have forty, size, and draft slot. This submission asks whether 10 Hz Combine traces add a regular-season ranking after those inputs, and where Sunday tracking still finds get-off the forty does not finish.
 
@@ -28,18 +28,20 @@ DL with at least 40 rush snaps, n=85: Sunday first-second displacement vs get-of
 
 ![Sunday DL first-second displacement vs get-off and pressure](https://raw.githubusercontent.com/mlhzer/nfl-big-data-bowl-2027/main/figures/sunday_dl_first_second.png)
 
-After forty, Sunday displacement still ranks leftover get-off at ρ ≈ −0.82. After forty and EDGE/interior, residual ρ ≈ −0.84, n=69. That leftover sign holds in every class: 2023 −0.82 n=27, 2024 −0.85 n=24, 2025 −0.71 n=18. Leave-one-player leftover residual stays between −0.87 and −0.83. The leftover sign also holds after team adjustment (ρ ≈ −0.74), opponent adjustment (ρ ≈ −0.78), weight (ρ ≈ −0.82), and in the rookie season (ρ ≈ −0.81, n=59). Down, score-state, quarter, and week leftovers stay between −0.89 and −0.76. The 0.8 s and 1.2 s windows track the locked 1.0 s clock at ρ ≈ 0.98 and 0.99. Displacement IQR is 0.35 yd. Median speed at snap is 0.23 yd/s, so the locked window starts near rest. The public notebook recomputes this leftover residual from the attached competition data.
+After forty, Sunday displacement still ranks leftover get-off at ρ ≈ −0.82. After forty and EDGE/interior, residual ρ ≈ −0.84, n=69. That leftover sign holds in every class: 2023 −0.82 n=27, 2024 −0.85 n=24, 2025 −0.71 n=18. Leave-one-player leftover residual stays between −0.87 and −0.83.
+
+The leftover sign also holds after team adjustment (ρ ≈ −0.74), opponent adjustment (ρ ≈ −0.78), weight (ρ ≈ −0.82), and in the rookie season (ρ ≈ −0.81, n=59). Down, score-state, quarter, and week leftovers stay between −0.89 and −0.76. The 0.8 s and 1.2 s windows track the locked 1.0 s clock at ρ ≈ 0.98 and 0.99. Displacement IQR is 0.35 yd. Median speed at snap is 0.23 yd/s, so the locked window starts near rest. The public notebook recomputes this leftover residual from the attached competition data.
 
 ![Sunday DL leftover get-off after the official forty](https://raw.githubusercontent.com/mlhzer/nfl-big-data-bowl-2027/main/figures/sunday_dl_forty_residual.png)
 
 Named leftovers are ranked inside position. EDGE median forty is 4.67 s. Interior median forty is 5.09 s.
 
-| Player | Role | Forty (s) | Get-off (s) | Sunday 1s (yd) | Pressure | Scout use |
+| Player | Role | Forty (s) | Get-off (s) | 1s (yd) | Pressure | Scout use |
 | --- | --- | --- | --- | --- | --- | --- |
-| Isaiah McGuire | EDGE | 4.76 | 0.90 | 2.17 | 0.070 | slower forty, leftover-fast get-off |
-| Tyrus Wheat | EDGE | 4.65 | 1.13 | 1.69 | 0.056 | faster forty, leftover-slow get-off |
-| Zeek Biggers | Interior | 5.14 | 0.99 | 1.97 | 0.049 | slower forty, leftover-fast get-off |
-| Byron Murphy | Interior | 4.87 | 1.15 | 1.69 | 0.089 | faster forty, leftover-slow get-off |
+| Isaiah McGuire | EDGE | 4.76 | 0.90 | 2.17 | 0.070 | slow forty, leftover-fast |
+| Tyrus Wheat | EDGE | 4.65 | 1.13 | 1.69 | 0.056 | fast forty, leftover-slow |
+| Zeek Biggers | Interior | 5.14 | 0.99 | 1.97 | 0.049 | slow forty, leftover-fast |
+| Byron Murphy | Interior | 4.87 | 1.15 | 1.69 | 0.089 | fast forty, leftover-slow |
 
 Those leftovers are a get-off board. They are not a pressure ranking: Kyle Kennard is a leftover-fast EDGE get-off with pressure rate 0.020, and Byron Young is a leftover-slow EDGE get-off with pressure rate 0.109. After forty and position, leftover pressure is ρ ≈ 0.33, n=69, and 2025 leftover pressure is ρ ≈ 0.03, n=18. Team adjustment keeps the leftover get-off sign in every class and moves some names: McGuire and Wheat leave the top lists, while Kennard and Javon Solomon become leftover-fast EDGE names. Opponent-adjusted leftovers stay closer to the raw board.
 

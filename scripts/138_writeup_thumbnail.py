@@ -1,4 +1,9 @@
-"""Write the Kaggle writeup card at 1120x560 so the 2:1 cover and 1:1 crop stay readable."""
+"""Write a high-resolution Kaggle writeup card.
+
+Kaggle stores the cover near 1080x540 and also uses a centered square crop.
+The card is drawn at 3360x1680 so the stored downsample stays sharp.
+Title, scatter, and axis labels stay inside the centered square.
+"""
 
 from __future__ import annotations
 
@@ -6,6 +11,8 @@ import sys
 from pathlib import Path
 
 import matplotlib.pyplot as plt
+import pandas as pd
+import statsmodels.api as sm
 from matplotlib.patches import FancyBboxPatch
 from PIL import Image
 
@@ -13,92 +20,126 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from _bootstrap import ROOT  # noqa: E402
 
 OUT = ROOT / "figures" / "writeup_card.png"
-SRC = ROOT / "figures" / "sunday_dl_forty_residual.png"
+SQUARE = ROOT / "figures" / "writeup_card_square.png"
+BOARD = ROOT / "outputs" / "dl_burst_window_players.csv"
+EDGE = {"DE", "OLB"}
+NAMED = {
+    "Isaiah McGuire": "McGuire",
+    "Tyrus Wheat": "Wheat",
+    "Zeek Biggers": "Biggers",
+    "Byron Murphy": "Murphy",
+}
+OFFSETS = {
+    "McGuire": (-86, 12),
+    "Wheat": (14, 14),
+    "Biggers": (10, -20),
+    "Murphy": (12, 12),
+}
 
 
-def crop_left_panel(path: Path) -> Image.Image:
-    im = Image.open(path).convert("RGB")
-    w, h = im.size
-    return im.crop((int(w * 0.02), int(h * 0.12), int(w * 0.50), int(h * 0.96)))
+def num(s):
+    return pd.to_numeric(s, errors="coerce")
+
+
+def leftover_board() -> pd.DataFrame:
+    board = pd.read_csv(BOARD)
+    for col in ["rush_snaps", "sunday_disp_1s", "mean_get_off", "forty"]:
+        board[col] = num(board[col])
+    complete = board[(board.combine_position == "DL") & (board.rush_snaps >= 40)].dropna(
+        subset=["sunday_disp_1s", "mean_get_off", "forty"]
+    ).copy()
+    complete["edge"] = complete.nfl_position.isin(EDGE).astype(int)
+    design = sm.add_constant(complete[["forty", "edge"]], has_constant="add")
+    complete["disp_resid_pos"] = sm.OLS(complete["sunday_disp_1s"], design).fit().resid
+    complete["get_off_resid_pos"] = sm.OLS(complete["mean_get_off"], design).fit().resid
+    return complete
 
 
 def main() -> None:
-    fig = plt.figure(figsize=(11.2, 5.6), dpi=100, facecolor="#081522")
-    ax = fig.add_axes([0, 0, 1, 1])
-    ax.set_xlim(0, 1120)
-    ax.set_ylim(0, 560)
-    ax.axis("off")
-    ax.add_patch(
-        FancyBboxPatch(
-            (0, 0),
-            1120,
-            560,
-            boxstyle="square,pad=0",
-            facecolor="#081522",
-            edgecolor="none",
-        )
+    complete = leftover_board()
+    fig = plt.figure(figsize=(16.8, 8.4), dpi=200, facecolor="#081522")
+    canvas = fig.add_axes([0, 0, 1, 1])
+    canvas.set_xlim(0, 3360)
+    canvas.set_ylim(0, 1680)
+    canvas.axis("off")
+    canvas.add_patch(
+        FancyBboxPatch((0, 0), 3360, 1680, boxstyle="square,pad=0", facecolor="#081522", edgecolor="none")
     )
-    ax.add_patch(plt.Rectangle((0, 548), 1120, 12, color="#C8102E", lw=0))
-    ax.add_patch(plt.Rectangle((0, 0), 1120, 8, color="#C8102E", lw=0))
+    canvas.add_patch(plt.Rectangle((0, 1644), 3360, 36, color="#C8102E", lw=0))
+    canvas.add_patch(plt.Rectangle((0, 0), 3360, 24, color="#C8102E", lw=0))
 
-    if SRC.exists():
-        panel = crop_left_panel(SRC)
-        inset = fig.add_axes([0.055, 0.14, 0.32, 0.70])
-        inset.imshow(panel)
-        inset.axis("off")
-        inset.set_facecolor("#081522")
-
-    ax.text(
-        430,
-        392,
-        "MATCH THE CLOCK",
-        color="#F4F7FA",
-        fontsize=28,
-        fontweight="bold",
-        fontname="DejaVu Sans",
-        va="center",
-    )
-    ax.text(
-        430,
-        334,
-        "TO THE DRILL",
-        color="#F4F7FA",
-        fontsize=28,
-        fontweight="bold",
-        fontname="DejaVu Sans",
-        va="center",
-    )
-    ax.text(
-        430,
-        268,
-        "Sunday tracking still ranks leftover get-off\nafter the official forty.",
+    canvas.text(1680, 1548, "LEFTOVER DL GET-OFF", color="#F4F7FA", fontsize=42, fontweight="bold", ha="center", va="center")
+    canvas.text(1680, 1474, "AFTER THE FORTY", color="#F4F7FA", fontsize=42, fontweight="bold", ha="center", va="center")
+    canvas.text(
+        1680,
+        1394,
+        "Match the clock to the drill.",
         color="#C5D6E4",
-        fontsize=13,
-        va="center",
-        linespacing=1.35,
-    )
-    ax.text(
-        430,
-        168,
-        "NFL Big Data Bowl 2027   ·   Open Track",
-        color="#8FB4CC",
-        fontsize=11,
-        va="center",
-    )
-    ax.text(
-        430,
-        118,
-        "Spearman ρ ≈ −0.84    n = 69",
-        color="#F2C14E",
-        fontsize=13,
-        fontweight="bold",
+        fontsize=22,
+        ha="center",
         va="center",
     )
 
-    fig.savefig(OUT, dpi=100, facecolor=fig.get_facecolor())
+    panel = FancyBboxPatch(
+        (900, 250),
+        1560,
+        1040,
+        boxstyle="round,pad=0,rounding_size=18",
+        facecolor="#F7F4EE",
+        edgecolor="#E4DDD0",
+        mutation_aspect=0.6,
+    )
+    canvas.add_patch(panel)
+
+    scatter = fig.add_axes([0.355, 0.24, 0.30, 0.48])
+    scatter.set_facecolor("#F7F4EE")
+    for spine in scatter.spines.values():
+        spine.set_color("#D7D0C4")
+    colors = {1: "#0B3D5C", 0: "#C45C26"}
+    for edge_flag, label in ((1, "EDGE"), (0, "INTERIOR")):
+        g = complete[complete.edge == edge_flag]
+        scatter.scatter(
+            g.disp_resid_pos,
+            g.get_off_resid_pos,
+            s=78,
+            c=colors[edge_flag],
+            alpha=0.94,
+            linewidths=0,
+            label=label,
+            zorder=3,
+        )
+    scatter.axhline(0, color="#B7B1A6", lw=1.2, zorder=1)
+    scatter.axvline(0, color="#B7B1A6", lw=1.2, zorder=1)
+    scatter.set_xlim(float(complete.disp_resid_pos.min()) - 0.07, float(complete.disp_resid_pos.max()) + 0.09)
+    scatter.set_ylim(float(complete.get_off_resid_pos.min()) - 0.035, float(complete.get_off_resid_pos.max()) + 0.03)
+    scatter.set_xlabel("Sunday leftover displacement (yd)", fontsize=16, color="#1B2430", labelpad=8)
+    scatter.set_ylabel("Get-off leftover (s)", fontsize=16, color="#1B2430", labelpad=10)
+    scatter.tick_params(axis="both", labelsize=13, colors="#1B2430")
+    scatter.legend(frameon=False, fontsize=13, loc="upper right")
+    for _, row in complete[complete.display_name.isin(NAMED)].iterrows():
+        label = NAMED[str(row.display_name)]
+        scatter.annotate(
+            label,
+            (row.disp_resid_pos, row.get_off_resid_pos),
+            fontsize=13,
+            color="#1B2430",
+            xytext=OFFSETS[label],
+            textcoords="offset points",
+        )
+
+    canvas.text(1680, 168, "Spearman ρ ≈ −0.84     n = 69     ·     Open Track", color="#F2C14E", fontsize=22, fontweight="bold", ha="center", va="center")
+
+    fig.savefig(OUT, dpi=200, facecolor=fig.get_facecolor())
     plt.close(fig)
-    im = Image.open(OUT)
+    im = Image.open(OUT).convert("RGB")
+    if im.size != (3360, 1680):
+        im = im.resize((3360, 1680), Image.Resampling.LANCZOS)
+    im.save(OUT, optimize=True)
+    w, h = im.size
+    left = (w - h) // 2
+    im.crop((left, 0, left + h, h)).save(SQUARE)
     print(f"wrote {OUT} {im.size} {OUT.stat().st_size} bytes")
+    print(f"wrote {SQUARE}")
 
 
 if __name__ == "__main__":

@@ -43,6 +43,8 @@ Thumbs.db
 
 # Large generated artifacts
 figures/tmp/
+figures/writeup_card_square.png
+writeup/archive/
 figures/dl_first_step_panel.png
 figures/dl_pressure_board.png
 *.log
@@ -57,6 +59,11 @@ outputs/kaggle_kernel_v7/
 outputs/kaggle_kernel_v8/
 outputs/kaggle_kernel_v9/
 outputs/writeup_card.b64
+outputs/writeup_card_1080.png
+outputs/writeup_card_1080_yaxis.png
+outputs/writeup_card_2160.png
+outputs/writeup_fill.md
+outputs/writeup_json.txt
 outputs/writeup_card_chunks/
 outputs/post_corner_holdouts.json
 outputs/ol_run_board.json

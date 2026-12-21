@@ -81,7 +81,10 @@ def main() -> None:
         rho = rec["rho"]
         n = rec["n"]
         ax.set_title(f"{title}\nρ = {rho:.2f}, n = {n}")
-        ax.set_xlabel(title)
+        if x == "disp_resid":
+            ax.set_xlabel("Sunday leftover displacement (yd)")
+        else:
+            ax.set_xlabel(f"{title} (s)")
         if "hoop" in title:
             incoom = df[df.display_name.eq("Thomas Incoom")]
             if len(incoom):
