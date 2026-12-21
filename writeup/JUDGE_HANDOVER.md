@@ -64,7 +64,7 @@ Do not treat this as a settled first-place winner. The honest current claim is:
 
 1. Match each Combine clock to the drill task before linking it to Sunday.
 2. A reconstructed forty is still the official forty.
-3. Sunday DL first-second displacement ranks get-off, and residual get-off after the official forty and EDGE/interior remains about ρ ≈ −0.84, n=69, with a player bootstrap 95% interval of −0.90 to −0.73.
+3. Sunday DL first-second displacement ranks get-off, and residual get-off after the official forty and EDGE/interior remains about ρ ≈ −0.84, n=69, with a player bootstrap 95% interval of −0.90 to −0.70.
 4. Named residuals are a get-off board, not a pressure ranking and not draft grades.
 5. Locked Combine DL clocks do not recover that residual get-off.
 6. Several Combine clocks keep a pooled sign and still fail year, position, detector, reliability, or football-sense checks.
@@ -153,7 +153,7 @@ DO NOT CHANGE
 - Writeup is under 2,000 words, with 8 figures and 1 named residual table.
 - Judged figures are rendered at 300 dpi and embedded from public jsDelivr URLs pinned to commit `10010ec`.
 - The Kaggle media gallery is left empty on purpose: duplicating the eight writeup figures there would risk the fewer-than-10 tables/figures cap.
-- Public notebook is attached and public.
+- Public notebook recomputes the quoted headline checks, including the bootstrap interval, Combine DL clock residuals, residual pressure, OL residual burst, and the CB 45-degree and LINE clocks.
 - Competition data stay private.
 - Independent judging has not started. Assess this package only after the owner asks.
 

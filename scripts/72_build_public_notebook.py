@@ -45,8 +45,8 @@ years = ['2023', '2024', '2025']
 fig, axes = plt.subplots(1, 3, figsize=(12, 3.6))
 series = [
     (axes[0], report.get('ol_years_burst_sack', {}), 'OL wave burst vs sack'),
-    (axes[1], report.get('cb_years_t90_epa', {}), 'CB 90 time-to-5 vs EPA'),
-    (axes[2], report.get('sunday_edge_years_get_off', {}), 'Sunday EDGE disp vs get-off'),
+    (axes[1], report.get('cb_years_t90_epa', {}), 'CB 90-degree time-to-5 vs EPA'),
+    (axes[2], report.get('sunday_residual_years', {}), 'Sunday residual get-off after forty and position'),
 ]
 for ax, data, title in series:
     vals = [data.get(y, {}).get('rho') for y in years]
@@ -58,6 +58,11 @@ for ax, data, title in series:
 fig.tight_layout()
 plt.show()
 print('Year splits are the holdout, not decoration.')
+print('CB 45-degree time-to-5 vs EPA:', report.get('cb_t45_epa'))
+print('CB LINE time-to-5 vs EPA:', report.get('cb_line_epa'))
+print('Residual get-off bootstrap:', report.get('sunday_residual_get_off_bootstrap'))
+print('Pass-rush t5 vs residual get-off:', report.get('pass_rush_t5_vs_get_off_resid_pos'))
+print('Hoop t5 vs residual get-off:', report.get('hoop_t5_vs_get_off_resid_pos'))
 '''
     nb = {
         "cells": [
@@ -68,7 +73,7 @@ Public notebook for the NFL Big Data Bowl 2027 writeup.
 
 Competition data must be attached from Kaggle; this repo does not redistribute the CSVs.
 
-This notebook recomputes the headline checks. A clock is taken from the drill before the outcome link. Year, detector, leave-one-player, position, and football-sense checks decide whether a pooled hit becomes a ranking.
+This notebook recomputes the quoted headline checks from Combine tracking and regular-season outcomes. A clock is taken from the drill before the outcome link. Year, detector, leave-one-player, position, and football-sense checks decide whether a pooled hit becomes a ranking.
 
 Deadline: 6 January 2027, 23:59 UTC."""
             ),
@@ -78,7 +83,8 @@ Deadline: 6 January 2027, 23:59 UTC."""
 - Combine `dis` is metres; game `dis` is yards. Path length is rebuilt from `x`/`y`.
 - Combine and game `a` are unsigned. Braking comes from signed speed change.
 - `dir` is masked below about 1.5 yd/s.
-- Outcomes use regular-season snaps only (`season_type == REG`)."""
+- Outcomes use regular-season snaps only (`season_type == REG`).
+- Quick pressure is the official `quick_pressure` flag."""
             ),
             code(
                 "from pathlib import Path\n"
@@ -93,25 +99,23 @@ Deadline: 6 January 2027, 23:59 UTC."""
             md(
                 """## Measurement layer
 
-Onset-aligned tracking time to 40 yards reconstructs the official forty. A reconstructed forty is still the official stopwatch, not a new trait. Short-shuttle tracking does not cover the official 20-yard path."""
+Onset-aligned tracking time to 40 yards reconstructs the official forty. A reconstructed forty is still the official stopwatch, not a new trait. The printed JSON counts forty clips that end before 40 yards after onset. Short-shuttle tracking does not cover the official 20-yard path: the JSON prints median x-span, median onset-aligned path, and the count of events that reach 20 yards."""
             ),
             md(
                 """## Sunday DL get-off is the usable board
 
-Sunday first-second displacement ranks EDGE and DL get-off in every draft class. Get-off is itself a first-movement clock, so that link is partly a measurement check. After forty, Sunday displacement still ranks DL get-off. The printed JSON recomputes residual get-off after forty and EDGE/interior, plus the year splits and the named residuals inside position. Leave-one-player get-off rho stays tight. Team-adjusted get-off is ρ ≈ −0.74. Opponent-adjusted get-off, rookie-season get-off, and early-down and passing-down splits keep the same sign. Named residuals are ranked inside position: Isaiah McGuire and Zeek Biggers get off faster than their forties, and Tyrus Wheat and Byron Murphy get off slower. Those residuals are a get-off board, not a pressure ranking. After team-season get-off adjustment, residual get-off after forty and position stays negative in every class, and some named residuals move. Locked Combine DL clocks do not recover that residual get-off. Pass-rush time-to-5 is near zero, and hoop time-to-5 is year-unstable. After get-off, Sunday displacement still ranks pressure in the pooled DL board. The 2025 EDGE pressure link fails. 2025 residual pressure also fails. Sunday OL displacement fails the 2025 sack check and team adjustment. Sunday WR separation fails the 2024 residual check. Sunday CB coverage EPA fails 2023."""
+Sunday first-second displacement ranks EDGE and DL get-off in every draft class. Get-off is itself a first-movement clock, so that link is partly a measurement check. Quick pressure is the official `quick_pressure` flag. After forty, Sunday displacement still ranks DL get-off. The printed JSON recomputes residual get-off after forty and EDGE/interior, the player bootstrap interval, leave-one-player range, year splits, residual pressure, and the named residuals inside position. Locked Combine DL clocks are scored against get-off residual after forty and EDGE/interior. Pass-rush time-to-5 is near zero, body-control displacement is near zero, and hoop time-to-5 is year-unstable. Named residuals are a get-off board, not a pressure ranking. 2025 residual pressure fails."""
             ),
             md(
                 """## Combine clocks on the holdout board
 
-OL wave `burst_1s` keeps a negative sack sign in every class and is nearly independent of forty. The 2025 holdout does not clear p=0.05, and tackle/guard year signs swap.
+The holdout board is the product that stops a stem sprint, a late finish, or a reconstructed forty from becoming a ranking.
 
-CB 90-degree time-to-5 keeps a negative career EPA sign, including 2023. Every event reaches 5 yd/s after the stem break, so the clock is delayed break timing. Season splits still fail.
+OL wave `burst_1s` keeps a negative sack sign in every class and is nearly independent of forty. Residual burst vs sack after forty, weight, and draft is printed on the ≥40 snap board. The 2025 holdout does not clear p=0.05.
 
-CB 45-degree time-to-5 is straight-stem acceleration. The named transition happens about 2 seconds later, and the later break clocks do not rank coverage EPA. LINE time-to-5 is the same stem-acceleration family.
+CB 90-degree time-to-5 is delayed break timing and is the clock in the middle panel below. CB 45-degree time-to-5 is straight-stem acceleration; the JSON prints the career link, the 2023 miss, and the 2024 class season split. LINE time-to-5 is the same stem-acceleration family.
 
-Pass-pro time-to-2 waits for a later shuffle cycle in 62% of events. BODY_CONTROL and FOUR_BAG peaks are late finishes. Long-pull time-to-5 is finish acceleration after the pull turn. Short-zone first-second displacement is the opening drop from rest. 2023–2024 traces mix one-way and return paths. Interior front-start 2025 clips rarely reach 5 yd/s in the first 4 seconds. Pass-rush time-to-5 is a real rush clock and still fails EDGE, 2024, and the residual after forty. WR go, dagger, speed-out, comeback, curl, post-corner, sail, and fade time-to-5 clocks are stem acceleration. Slot-strike time-to-5 mixes stem speed and post-plant recovery by year. 2025 post-corner right stems are diagonal.
-
-The official forty already ranks DL get-off. OL forty vs sack is weaker and 2024 reverses. CB forty does not rank coverage EPA."""
+The official forty already ranks DL get-off. OL forty vs sack is weaker. CB forty does not rank coverage EPA."""
             ),
             code(plots),
             md("Sunday DL residual get-off is the scout board. Combine clocks that fail year, detector, leave-one-player, position, or football-sense checks stay off the ranking board."),

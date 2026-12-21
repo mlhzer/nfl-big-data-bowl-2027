@@ -4,16 +4,36 @@
     "rho": 0.8973714214685699,
     "p": 2.5707232204947097e-130
   },
+  "forty_short_clips": {
+    "n_events": 793,
+    "n_short_of_40": 205
+  },
+  "shuttle_coverage": {
+    "n_events": 223,
+    "median_xspan_yd": 7.299999999999997,
+    "median_path_yd": 15.056440418752123,
+    "n_reach_20": 1
+  },
   "ol40_n": 73,
   "ol_burst_sack": {
     "n": 73,
     "rho": -0.41327656165729976,
     "p": 0.0002790838639811434
   },
+  "ol_burst_forty": {
+    "n": 59,
+    "rho": 0.010309130354698975,
+    "p": 0.9382308148437347
+  },
   "ol_forty_sack": {
     "n": 59,
     "rho": -0.24558382278189125,
     "p": 0.06081638424818672
+  },
+  "ol_burst_sack_after_forty_weight_draft": {
+    "n": 59,
+    "rho": -0.3575686732904734,
+    "p": 0.005430227906712761
   },
   "ol_years_burst_sack": {
     "2023": {
@@ -37,6 +57,62 @@
     "n": 41,
     "rho": -0.438885877974964,
     "p": 0.004097417015279242
+  },
+  "cb_t45_epa": {
+    "n": 41,
+    "rho": -0.5343173609162003,
+    "p": 0.0003202365730516232
+  },
+  "cb_t45_years_epa": {
+    "2023": {
+      "n": 12,
+      "rho": -0.06039848153856435,
+      "p": 0.8520837075160527
+    },
+    "2024": {
+      "n": 18,
+      "rho": -0.6911160712619183,
+      "p": 0.0014920740876202918
+    },
+    "2025": {
+      "n": 11,
+      "rho": -0.5000210433282222,
+      "p": 0.11728890398099656
+    }
+  },
+  "cb_line_epa": {
+    "n": 40,
+    "rho": -0.4646486461300861,
+    "p": 0.0025229210744270817
+  },
+  "cb_line_years_epa": {
+    "2023": {
+      "n": 11,
+      "rho": -0.11603458160191397,
+      "p": 0.7340481123130388
+    },
+    "2024": {
+      "n": 18,
+      "rho": -0.627066450307899,
+      "p": 0.005348127974796956
+    },
+    "2025": {
+      "n": 11,
+      "rho": -0.44600647517555186,
+      "p": 0.1691407231635222
+    }
+  },
+  "cb_2024_t45_season_epa": {
+    "2024": {
+      "n": 17,
+      "rho": -0.006134973943299524,
+      "p": 0.9813563865362864
+    },
+    "2025": {
+      "n": 17,
+      "rho": -0.689147891640385,
+      "p": 0.002213136579466466
+    }
   },
   "cb_forty_epa": {
     "n": 36,
@@ -66,10 +142,20 @@
     "rho": -0.891655266757866,
     "p": 2.64883593295744e-30
   },
+  "sunday_dl_disp_pressure": {
+    "n": 85,
+    "rho": 0.553230991961137,
+    "p": 3.999586727546995e-08
+  },
   "sunday_edge_disp_get_off": {
     "n": 48,
     "rho": -0.8398827616152845,
     "p": 8.561081353502107e-14
+  },
+  "sunday_edge_disp_quick_pressure": {
+    "n": 48,
+    "rho": 0.475399222920801,
+    "p": 0.0006385696073489623
   },
   "dl_forty_get_off": {
     "n": 69,
@@ -92,5 +178,245 @@
       "rho": -0.7342657342657343,
       "p": 0.006543490146837884
     }
-  }
+  },
+  "dl_complete_forty_n": 69,
+  "sunday_residual_get_off_after_forty": {
+    "n": 69,
+    "rho": -0.8164413591523566,
+    "p": 1.2377571791011859e-17
+  },
+  "sunday_residual_get_off_after_forty_pos": {
+    "n": 69,
+    "rho": -0.8361709901351847,
+    "p": 3.8503514045443e-19
+  },
+  "sunday_residual_get_off_bootstrap": {
+    "n": 69,
+    "n_boot": 2000,
+    "seed": 2027,
+    "lo": -0.9012660724887481,
+    "hi": -0.6971453441534532
+  },
+  "sunday_residual_get_off_leave_one": {
+    "n": 69,
+    "lo": -0.8703286635874337,
+    "hi": -0.8296369813337404
+  },
+  "sunday_residual_pressure_after_forty_pos": {
+    "n": 69,
+    "rho": 0.3299963463646328,
+    "p": 0.005621031530868448
+  },
+  "sunday_residual_pressure_2025": {
+    "n": 18,
+    "rho": 0.025799793601651185,
+    "p": 0.9190604851409846
+  },
+  "sunday_residual_years": {
+    "2023": {
+      "n": 27,
+      "rho": -0.8217338217338217,
+      "p": 1.4821050081581866e-07
+    },
+    "2024": {
+      "n": 24,
+      "rho": -0.8504347826086956,
+      "p": 1.4210625789641298e-07
+    },
+    "2025": {
+      "n": 18,
+      "rho": -0.7069143446852425,
+      "p": 0.001036757704756385
+    }
+  },
+  "pass_rush_t5_vs_get_off_resid_pos": {
+    "n": 69,
+    "rho": -0.12357006884964054,
+    "p": 0.3117382167551871
+  },
+  "hoop_t5_vs_get_off_resid_pos": {
+    "n": 62,
+    "rho": 0.27323044409317726,
+    "p": 0.031657856132994336
+  },
+  "body_disp_vs_get_off_resid_pos": {
+    "n": 66,
+    "rho": -0.10072017534704104,
+    "p": 0.42101032413410805
+  },
+  "sunday_residual_names": [
+    {
+      "display_name": "Isaiah McGuire",
+      "role": "EDGE",
+      "kind": "residual-fast",
+      "forty": 4.76,
+      "mean_get_off": 0.9,
+      "sunday_disp": 2.17,
+      "get_off_resid": -0.114
+    },
+    {
+      "display_name": "Kyle Kennard",
+      "role": "EDGE",
+      "kind": "residual-fast",
+      "forty": 4.73,
+      "mean_get_off": 0.904,
+      "sunday_disp": 2.03,
+      "get_off_resid": -0.101
+    },
+    {
+      "display_name": "Tyrus Wheat",
+      "role": "EDGE",
+      "kind": "residual-slow",
+      "forty": 4.65,
+      "mean_get_off": 1.128,
+      "sunday_disp": 1.69,
+      "get_off_resid": 0.147
+    },
+    {
+      "display_name": "Tavius Robinson",
+      "role": "EDGE",
+      "kind": "residual-slow",
+      "forty": 4.66,
+      "mean_get_off": 1.092,
+      "sunday_disp": 1.78,
+      "get_off_resid": 0.108
+    },
+    {
+      "display_name": "Zeek Biggers",
+      "role": "Interior",
+      "kind": "residual-fast",
+      "forty": 5.14,
+      "mean_get_off": 0.995,
+      "sunday_disp": 1.97,
+      "get_off_resid": -0.124
+    },
+    {
+      "display_name": "Siaki Ika",
+      "role": "Interior",
+      "kind": "residual-fast",
+      "forty": 5.39,
+      "mean_get_off": 1.064,
+      "sunday_disp": 1.75,
+      "get_off_resid": -0.106
+    },
+    {
+      "display_name": "Byron Murphy",
+      "role": "Interior",
+      "kind": "residual-slow",
+      "forty": 4.87,
+      "mean_get_off": 1.155,
+      "sunday_disp": 1.69,
+      "get_off_resid": 0.091
+    },
+    {
+      "display_name": "DeWayne Carter",
+      "role": "Interior",
+      "kind": "residual-slow",
+      "forty": 4.99,
+      "mean_get_off": 1.137,
+      "sunday_disp": 1.62,
+      "get_off_resid": 0.048
+    }
+  ],
+  "sunday_leftover_get_off_after_forty": {
+    "n": 69,
+    "rho": -0.8164413591523566,
+    "p": 1.2377571791011859e-17
+  },
+  "sunday_leftover_get_off_after_forty_pos": {
+    "n": 69,
+    "rho": -0.8361709901351847,
+    "p": 3.8503514045443e-19
+  },
+  "sunday_leftover_years": {
+    "2023": {
+      "n": 27,
+      "rho": -0.8217338217338217,
+      "p": 1.4821050081581866e-07
+    },
+    "2024": {
+      "n": 24,
+      "rho": -0.8504347826086956,
+      "p": 1.4210625789641298e-07
+    },
+    "2025": {
+      "n": 18,
+      "rho": -0.7069143446852425,
+      "p": 0.001036757704756385
+    }
+  },
+  "sunday_leftover_names": [
+    {
+      "display_name": "Isaiah McGuire",
+      "role": "EDGE",
+      "kind": "residual-fast",
+      "forty": 4.76,
+      "mean_get_off": 0.9,
+      "sunday_disp": 2.17,
+      "get_off_resid": -0.114
+    },
+    {
+      "display_name": "Kyle Kennard",
+      "role": "EDGE",
+      "kind": "residual-fast",
+      "forty": 4.73,
+      "mean_get_off": 0.904,
+      "sunday_disp": 2.03,
+      "get_off_resid": -0.101
+    },
+    {
+      "display_name": "Tyrus Wheat",
+      "role": "EDGE",
+      "kind": "residual-slow",
+      "forty": 4.65,
+      "mean_get_off": 1.128,
+      "sunday_disp": 1.69,
+      "get_off_resid": 0.147
+    },
+    {
+      "display_name": "Tavius Robinson",
+      "role": "EDGE",
+      "kind": "residual-slow",
+      "forty": 4.66,
+      "mean_get_off": 1.092,
+      "sunday_disp": 1.78,
+      "get_off_resid": 0.108
+    },
+    {
+      "display_name": "Zeek Biggers",
+      "role": "Interior",
+      "kind": "residual-fast",
+      "forty": 5.14,
+      "mean_get_off": 0.995,
+      "sunday_disp": 1.97,
+      "get_off_resid": -0.124
+    },
+    {
+      "display_name": "Siaki Ika",
+      "role": "Interior",
+      "kind": "residual-fast",
+      "forty": 5.39,
+      "mean_get_off": 1.064,
+      "sunday_disp": 1.75,
+      "get_off_resid": -0.106
+    },
+    {
+      "display_name": "Byron Murphy",
+      "role": "Interior",
+      "kind": "residual-slow",
+      "forty": 4.87,
+      "mean_get_off": 1.155,
+      "sunday_disp": 1.69,
+      "get_off_resid": 0.091
+    },
+    {
+      "display_name": "DeWayne Carter",
+      "role": "Interior",
+      "kind": "residual-slow",
+      "forty": 4.99,
+      "mean_get_off": 1.137,
+      "sunday_disp": 1.62,
+      "get_off_resid": 0.048
+    }
+  ]
 }
