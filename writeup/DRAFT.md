@@ -1,6 +1,6 @@
 # Match the Clock to the Drill: Residual DL Get-Off After Forty
 
-The Combine stopwatch records that a drill happened. Tracking records the movement inside it: a plant, a stem sprint, a first step, or a late finish. Scouts already have forty, size, and draft slot. This submission asks whether 10 Hz Combine traces add a regular-season ranking after those inputs, and where Sunday tracking still finds get-off the forty does not finish.
+The Combine stopwatch records that a drill happened. Tracking records the movement inside it: a plant, a stem sprint, a first step, or a late finish. Scouts already have forty, size, and draft slot. This submission asks whether 10 Hz Combine traces add a regular-season ranking after those inputs. It also asks where Sunday tracking still finds get-off the forty does not finish.
 
 A club can use three products this spring. First, a measurement audit that stops a reconstructed forty, a stem sprint, or a late finish from being treated as a new trait. Second, a Sunday defensive-line get-off board that still ranks residual get-off after the forty, with named residuals inside EDGE and interior. Third, a year-and-position holdout that keeps a pooled Combine hit from becoming a draft ranking.
 
@@ -8,7 +8,7 @@ A club can use three products this spring. First, a measurement audit that stops
 
 Combine `dis` is metres. Game `dis` is yards. Path length is rebuilt from `x`/`y`. Acceleration is unsigned, so braking comes from signed speed change. Direction is masked below about 1.5 yd/s. Outcomes use regular-season snaps only. The sample is 510 prospects from the 2023–2025 Combines.
 
-A clock is taken from the drill before the outcome link. On the OL five-yard wave, peak speed always arrives in the last 2 seconds, so finish speed is the wrong quantity; the useful quantity is a one-second burst from a near-stop. On the CB 45-degree reaction, 99.6% of events reach 5 yd/s before the 1.0-yard y-break, so time-to-5 is stem acceleration. On the CB 90-degree break, every event reaches 5 yd/s after that y-break, so time-to-5 is delayed break timing. On the DL hoop drill, 5 yd/s is a late finish after setup. The shaded band on the traces below is the last 2 seconds of each typical clip.
+A clock is taken from the drill before the outcome link. On the OL five-yard wave, peak speed always arrives in the last 2 seconds, so finish speed is the wrong quantity. The useful quantity is a one-second burst from a near-stop. On the CB 45-degree reaction, 99.6% of events reach 5 yd/s before the 1.0-yard y-break, so time-to-5 is stem acceleration. On the CB 90-degree break, every event reaches 5 yd/s after that y-break, so time-to-5 is delayed break timing. On the DL hoop drill, 5 yd/s is a late finish after setup. The shaded band on the traces below is the last 2 seconds of each typical clip.
 
 ![Typical Combine speed traces show which movement each clock measures](../figures/drill_task_traces.png)
 
@@ -57,7 +57,9 @@ A pooled Combine hit is not a ranking. The holdout scoreboard is the year check 
 
 ### OL wave plant-burst
 
-OL with at least 40 pass-block snaps, n=73: burst vs sack rate ρ ≈ −0.41. Burst vs official forty is near zero. Residual burst vs sack after forty, weight, and draft is ρ ≈ −0.36, n=54. Career tackles carry the sack link (ρ ≈ −0.41, n=30). Guards do not clear p=0.05. The 2025 class is ρ ≈ −0.29, n=22. The season-split board shows the same players across NFL seasons: 2023 draftees keep a negative sack sign, while the 2024 class fades from ρ ≈ −0.43 in 2024 to ρ ≈ −0.12 in 2025. Year-by-position signs swap: 2024 tackles are near zero, and 2025 guards are near zero. After team-season sack adjustment, ρ ≈ −0.19, p≈0.11. Complete-forty residual sack after forty is ρ ≈ −0.37, n=59, and no class clears p=0.05. The wave drill has one attempt per player, so reliability is unknown. Named sense stays mixed: Zach Frazier is high-burst and low-sack, and Tate Ratledge is low-burst and low-sack. Sunday OL first-second displacement is a distress signal, fails the 2025 sack check, and Combine wave burst does not translate to that Sunday quantity.
+OL with at least 40 pass-block snaps, n=73: burst vs sack rate ρ ≈ −0.41. Burst vs official forty is near zero. Residual burst vs sack after forty, weight, and draft is ρ ≈ −0.36, n=54. Career tackles carry the sack link (ρ ≈ −0.41, n=30). Guards do not clear p=0.05. The 2025 class is ρ ≈ −0.29, n=22.
+
+The season-split board shows the same players across NFL seasons. 2023 draftees keep a negative sack sign. The 2024 class fades from ρ ≈ −0.43 in 2024 to ρ ≈ −0.12 in 2025. Year-by-position signs swap: 2024 tackles are near zero, and 2025 guards are near zero. After team-season sack adjustment, ρ ≈ −0.19, p≈0.11. Complete-forty residual sack after forty is ρ ≈ −0.37, n=59, and no class clears p=0.05. The wave drill has one attempt per player, so reliability is unknown. Named sense stays mixed: Zach Frazier is high-burst and low-sack, and Tate Ratledge is low-burst and low-sack. Sunday OL first-second displacement is a distress signal, fails the 2025 sack check, and Combine wave burst does not translate to that Sunday quantity.
 
 ![OL wave burst links by draft class and NFL season](../figures/ol_season_split_links.png)
 

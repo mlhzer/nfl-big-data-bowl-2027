@@ -109,7 +109,7 @@ def main() -> None:
             ax.text(j, i, annot[i][j], ha="center", va="center", color=shade, fontsize=8)
     fig.colorbar(im, ax=ax, fraction=0.046, pad=0.04, label="Spearman ρ")
     fig.tight_layout()
-    fig.savefig(FIG / "holdout_scoreboard.png", dpi=180)
+    fig.savefig(FIG / "holdout_scoreboard.png", dpi=300)
     plt.close(fig)
     print("wrote", FIG / "holdout_scoreboard.png")
 

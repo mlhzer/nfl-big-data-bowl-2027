@@ -125,7 +125,7 @@ def main() -> None:
     )
     fig.tight_layout()
     out = FIG / "drill_task_traces.png"
-    fig.savefig(out, dpi=180)
+    fig.savefig(out, dpi=300)
     plt.close(fig)
     print("wrote", out)
 

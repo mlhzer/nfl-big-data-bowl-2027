@@ -100,7 +100,7 @@ def main() -> None:
     axes[0].legend(frameon=False, loc="upper right")
     fig.suptitle("Sunday tracking recovers residual get-off; locked Combine clocks do not", y=1.03)
     fig.tight_layout()
-    fig.savefig(FIG / "combine_leftover_get_off.png", dpi=180, bbox_inches="tight")
+    fig.savefig(FIG / "combine_leftover_get_off.png", dpi=300, bbox_inches="tight")
     plt.close(fig)
     print("wrote", FIG / "combine_leftover_get_off.png")
 

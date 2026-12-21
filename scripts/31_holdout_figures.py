@@ -109,7 +109,7 @@ def main() -> None:
     heatmap(axes[0], ol_rep["sack_by_draft_and_season"], "OL burst vs sack rate")
     im = heatmap(axes[1], ol_rep["pressure_by_draft_and_season"], "OL burst vs pressure rate")
     fig.colorbar(im, ax=axes, shrink=0.82, label="Spearman ρ")
-    fig.savefig(FIG / "ol_season_split_links.png", dpi=160)
+    fig.savefig(FIG / "ol_season_split_links.png", dpi=300)
     plt.close(fig)
 
     cb = cb_season()
@@ -126,7 +126,7 @@ def main() -> None:
         ax.set_xlabel("Combine time-to-5 (s)")
         ax.axhline(0, color="#999", lw=0.8)
     axes[0].set_ylabel("Coverage EPA / pass snap")
-    fig.savefig(FIG / "cb_2024_season_split.png", dpi=160)
+    fig.savefig(FIG / "cb_2024_season_split.png", dpi=300)
     plt.close(fig)
     print("wrote figures")
 

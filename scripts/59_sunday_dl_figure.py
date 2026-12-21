@@ -63,7 +63,7 @@ def main() -> None:
         ax.set_title(f"{title}\nSpearman ρ = {rho:.2f}, n = {len(use)}")
         ax.legend(frameon=False, title="Draft class")
     fig.tight_layout()
-    fig.savefig(FIG / "sunday_dl_first_second.png", dpi=180)
+    fig.savefig(FIG / "sunday_dl_first_second.png", dpi=300)
     plt.close(fig)
     print("wrote", FIG / "sunday_dl_first_second.png", "n", len(board))
 

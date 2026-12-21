@@ -74,7 +74,7 @@ def main() -> None:
     ax.set_title(f"Tracking reconstructs the official forty\nSpearman ρ = {rho:.2f}, n = {len(board)}")
     ax.legend(frameon=False, title="Draft class")
     fig.tight_layout()
-    fig.savefig(FIG / "forty_tracking_reconstruction.png", dpi=180)
+    fig.savefig(FIG / "forty_tracking_reconstruction.png", dpi=300)
     plt.close(fig)
     print("wrote", FIG / "forty_tracking_reconstruction.png", "n", len(board), "rho", round(float(rho), 3))
 

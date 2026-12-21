@@ -64,13 +64,13 @@ Do not treat this as a settled first-place winner. The honest current claim is:
 
 1. Match each Combine clock to the drill task before linking it to Sunday.
 2. A reconstructed forty is still the official forty.
-3. Sunday DL first-second displacement ranks get-off, and leftover get-off after the official forty and EDGE/interior remains about ρ ≈ −0.84, n=69.
-4. Named leftovers are a get-off board, not a pressure ranking and not draft grades.
-5. Locked Combine DL clocks do not recover that leftover get-off.
+3. Sunday DL first-second displacement ranks get-off, and residual get-off after the official forty and EDGE/interior remains about ρ ≈ −0.84, n=69, with a player bootstrap 95% interval of −0.90 to −0.73.
+4. Named residuals are a get-off board, not a pressure ranking and not draft grades.
+5. Locked Combine DL clocks do not recover that residual get-off.
 6. Several Combine clocks keep a pooled sign and still fail year, position, detector, reliability, or football-sense checks.
 7. Combine tracking is currently stronger as a task audit and development cue than as a replacement ranking.
 
-Known measurement caveat: Sunday get-off is itself a first-movement clock, so the get-off link is partly a measurement check. Pressure is the less tautological outcome, and 2025 leftover pressure fails.
+Known measurement caveat: Sunday get-off is itself a first-movement clock, so the get-off link is partly a measurement check. Pressure is the less tautological outcome, and 2025 residual pressure fails.
 
 ## Data rules the assessment must respect
 
@@ -140,7 +140,7 @@ DO NOT CHANGE
 
 - Do not recommend submitting a Combine ranking that failed year, position, detector, or football-sense checks.
 - Do not recommend hiding the get-off measurement caveat.
-- Do not recommend turning named leftovers into draft grades.
+- Do not recommend turning named residuals into draft grades.
 - Do not recommend adding figures if the total would reach 10 tables/figures.
 - Do not recommend a title that claims a new Combine ranking the analysis did not find.
 - Do not treat public GitHub as permission to publish competition data.
@@ -149,9 +149,12 @@ DO NOT CHANGE
 
 - Draft saved, Ready to Submit, **not submitted**.
 - Open Track.
-- Cover is a high-resolution leftover get-off card.
-- Writeup is under 2,000 words, with 8 figures and 1 named leftover table.
+- Cover is a high-resolution residual get-off card.
+- Writeup is under 2,000 words, with 8 figures and 1 named residual table.
+- Judged figures are rendered at 300 dpi and embedded from the public GitHub figure URLs.
+- The Kaggle media gallery is left empty on purpose: duplicating the eight writeup figures there would risk the fewer-than-10 tables/figures cap.
 - Public notebook is attached and public.
 - Competition data stay private.
+- Independent judging has not started. Assess this package only after the owner asks.
 
 The owner wants first place by a clear margin. Your job is to say, with evidence, how far the current package is from that standard and what still has to change.

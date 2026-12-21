@@ -233,7 +233,7 @@ def main() -> None:
             textcoords="offset points",
         )
     fig.tight_layout()
-    fig.savefig(FIG / "sunday_dl_forty_residual.png", dpi=180)
+    fig.savefig(FIG / "sunday_dl_forty_residual.png", dpi=300)
     plt.close(fig)
 
     (OUT / "sunday_dl_forty_residual_report.json").write_text(
